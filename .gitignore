@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+data/cache/*
+!data/cache/.gitkeep
+# Keep dated research snapshots; ignore only ephemeral unnamed dumps
+data/scans/.tmp*
+data/prizepicks/.tmp*
+.DS_Store
+*.html

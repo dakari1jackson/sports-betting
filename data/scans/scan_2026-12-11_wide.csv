@@ -1,0 +1,30 @@
+asof,category,side,reason,player,team,opponent,player_metric,player_rank,opp_metric_allowed,opp_soft_rank,opp_tough_rank,strength,status,line,board_category,odds_type
+2026-12-11,3-PT Attempted,UNDER,bottom_player_vs_tough_defense,Neemias Queta,BOS,SAS,0.4,223,35.4,26,5,31.0,candidate,,,
+2026-12-11,3-PT Attempted,UNDER,bottom_player_vs_tough_defense,Mitchell Robinson,BOS,SAS,0.0,240,35.4,26,5,31.0,candidate,,,
+2026-12-11,3-PT Made,UNDER,bottom_player_vs_tough_defense,Neemias Queta,BOS,SAS,0.3,220,12.7,21,10,26.0,candidate,,,
+2026-12-11,3-PT Made,UNDER,bottom_player_vs_tough_defense,Mitchell Robinson,BOS,SAS,0.0,240,12.7,21,10,26.0,candidate,,,
+2026-12-11,Assists,UNDER,bottom_player_vs_tough_defense,Sam Hauser,BOS,SAS,1.1,221,25.6,21,10,26.0,candidate,,,
+2026-12-11,Assists,UNDER,bottom_player_vs_tough_defense,Mitchell Robinson,BOS,SAS,0.7,233,25.6,21,10,26.0,candidate,,,
+2026-12-11,Blks+Stls,UNDER,bottom_player_vs_tough_defense,Payton Pritchard,BOS,SAS,0.7,220,10.9,30,1,35.0,candidate,,,
+2026-12-11,Blks+Stls,UNDER,bottom_player_vs_tough_defense,Keldon Johnson,SAS,BOS,0.7,226,11.8,27,4,32.0,candidate,,,
+2026-12-11,Blocked Shots,UNDER,bottom_player_vs_tough_defense,Keldon Johnson,SAS,BOS,0.0,235,4.3,25,6,30.0,candidate,,,
+2026-12-11,Blocked Shots,UNDER,bottom_player_vs_tough_defense,Baylor Scheierman,BOS,SAS,0.0,239,4.0,28,3,33.0,candidate,,,
+2026-12-11,FG Attempted,OVER,top_player_vs_soft_defense,Jayson Tatum,BOS,SAS,19.8,7,89.7,6,25,24.0,candidate,19.0,FG Attempted,standard
+2026-12-11,Fantasy Score,UNDER,bottom_player_vs_tough_defense,Sam Hauser,BOS,SAS,15.15,221,216.38,29,2,34.0,candidate,,,
+2026-12-11,Fantasy Score,UNDER,bottom_player_vs_tough_defense,Baylor Scheierman,BOS,SAS,13.72,230,216.38,29,2,34.0,candidate,,,
+2026-12-11,Free Throws Attempted,UNDER,bottom_player_vs_tough_defense,Baylor Scheierman,BOS,SAS,0.8,219,19.2,30,1,35.0,candidate,,,
+2026-12-11,Free Throws Attempted,UNDER,bottom_player_vs_tough_defense,Sam Hauser,BOS,SAS,0.2,240,19.2,30,1,35.0,candidate,,,
+2026-12-11,Free Throws Made,UNDER,bottom_player_vs_tough_defense,Sam Hauser,BOS,SAS,0.1,240,15.0,30,1,35.0,candidate,,,
+2026-12-11,Minutes Played,UNDER,bottom_player_vs_tough_defense,Baylor Scheierman,BOS,SAS,18.6,231,241.0,21,10,26.0,candidate,,,
+2026-12-11,Minutes Played,UNDER,bottom_player_vs_tough_defense,Mitchell Robinson,BOS,SAS,18.2,238,241.0,21,10,26.0,candidate,,,
+2026-12-11,Points,UNDER,bottom_player_vs_tough_defense,Baylor Scheierman,BOS,SAS,5.8,230,106.8,26,5,31.0,candidate,4.5,Points,standard
+2026-12-11,Points,UNDER,bottom_player_vs_tough_defense,Mitchell Robinson,BOS,SAS,5.0,234,106.8,26,5,31.0,candidate,4.5,Points,standard
+2026-12-11,Pts+Asts,UNDER,bottom_player_vs_tough_defense,Baylor Scheierman,BOS,SAS,7.2,232,132.4,26,5,31.0,candidate,,,
+2026-12-11,Pts+Asts,UNDER,bottom_player_vs_tough_defense,Mitchell Robinson,BOS,SAS,5.7,238,132.4,26,5,31.0,candidate,,,
+2026-12-11,Pts+Rebs,UNDER,bottom_player_vs_tough_defense,Baylor Scheierman,BOS,SAS,9.4,226,150.7,23,8,28.0,candidate,7.0,Pts+Rebs,standard
+2026-12-11,Pts+Rebs+Asts,UNDER,bottom_player_vs_tough_defense,Sam Hauser,BOS,SAS,11.7,216,176.3,21,10,26.0,candidate,,,
+2026-12-11,Pts+Rebs+Asts,UNDER,bottom_player_vs_tough_defense,Baylor Scheierman,BOS,SAS,10.8,226,176.3,21,10,26.0,candidate,,,
+2026-12-11,Steals,UNDER,bottom_player_vs_tough_defense,Neemias Queta,BOS,SAS,0.3,232,6.9,27,4,32.0,candidate,,,
+2026-12-11,Turnovers,UNDER,bottom_player_vs_tough_defense,Mitchell Robinson,BOS,SAS,0.8,216,14.2,21,10,26.0,candidate,0.5,Turnovers,standard
+2026-12-11,Turnovers,UNDER,bottom_player_vs_tough_defense,Sam Hauser,BOS,SAS,0.1,239,14.2,21,10,26.0,candidate,,,
+2026-12-11,Two Pointers Made,UNDER,bottom_player_vs_tough_defense,Julian Champagnie,SAS,BOS,0.9,228,22.5,30,1,35.0,candidate,,,
