@@ -1,1 +1,7 @@
 pick_id,asof,recorded_at_et,player,team,opponent,category,side,line,player_metric,player_rank,opp_soft_rank,opp_tough_rank,strength,reason,stake,placed,actual,result,notes
+20261211-001,2026-12-11,2026-12-11 16:43:02 EST,Jayson Tatum,BOS,SAS,FG Attempted,OVER,19.0,19.8,7,6,25,24.0,top_player_vs_soft_defense,0.0,False,,OPEN,
+20261211-002,2026-12-11,2026-12-11 16:43:02 EST,Baylor Scheierman,BOS,SAS,Points,UNDER,4.5,5.8,230,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,
+20261211-003,2026-12-11,2026-12-11 16:43:02 EST,Mitchell Robinson,BOS,SAS,Points,UNDER,4.5,5.0,234,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,
+20261211-004,2026-12-11,2026-12-11 16:43:02 EST,Baylor Scheierman,BOS,SAS,Pts+Rebs,UNDER,7.0,9.4,226,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,
+20261211-005,2026-12-11,2026-12-11 16:43:02 EST,Mitchell Robinson,BOS,SAS,Turnovers,UNDER,0.5,0.8,216,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,
+20261211-006,2026-12-11,2026-12-11 16:43:02 EST,Julian Champagnie,SAS,BOS,Two Pointers Made,UNDER,0.5,0.9,228,30,1,35.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,

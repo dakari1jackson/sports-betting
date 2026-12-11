@@ -6,9 +6,8 @@ venv/
 .env
 data/cache/*
 !data/cache/.gitkeep
-data/scans/*
-!data/scans/.gitkeep
-data/prizepicks/board_*.csv
-!data/prizepicks/board_template.csv
+# Keep dated research snapshots; ignore only ephemeral unnamed dumps
+data/scans/.tmp*
+data/prizepicks/.tmp*
 .DS_Store
 *.html
