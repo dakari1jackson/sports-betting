@@ -4,10 +4,11 @@
 # higher_opp_is_softer: true means high opp value = soft matchup for overs
 
 defaults:
-  top_n_players: 5
-  bottom_n_players: 5
-  soft_n_teams: 5
-  tough_n_teams: 5
+  # Research window: collect more candidates before tightening.
+  top_n_players: 25
+  bottom_n_players: 25
+  soft_n_teams: 10
+  tough_n_teams: 10
   min_games: 8
   min_minutes: 18.0
 

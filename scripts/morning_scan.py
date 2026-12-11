@@ -130,8 +130,11 @@ def main() -> int:
     out_dir.mkdir(parents=True, exist_ok=True)
     out_path = out_dir / f"scan_{asof.isoformat()}.csv"
     signals.to_csv(out_path, index=False)
-    lined_n = int(signals["line"].notna().sum()) if "line" in signals.columns else 0
-    print(f"wrote {out_path} rows={len(signals)} with_lines={lined_n}")
+    lined = signals[signals["line"].notna()] if "line" in signals.columns else signals.iloc[0:0]
+    lined_n = len(lined)
+    lined_path = out_dir / f"scan_{asof.isoformat()}_lined.csv"
+    lined.to_csv(lined_path, index=False)
+    print(f"wrote {out_path} rows={len(signals)} with_lines={lined_n} ({lined_path.name})")
 
     if not signals.empty:
         show = signals.copy()

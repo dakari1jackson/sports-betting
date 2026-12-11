@@ -32,8 +32,8 @@ Payton Pritchard,BOS,G,Pts+Rebs,16.5,17977572,2026-12-11T20:00:00.000-05:00,stan
 Devin Vassell,SAS,G-F,Pts+Rebs,16.5,17977729,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,BOS
 De'Aaron Fox,SAS,G,Pts+Rebs,16.5,17977999,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,BOS
 Derrick White,BOS,G,Pts+Rebs,16.0,17977573,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
+Julian Champagnie,SAS,F,Pts+Rebs+Asts,16.0,18001199,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,BOS
 Neemias Queta,BOS,C,Pts+Rebs,15.5,17977730,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
-Julian Champagnie,SAS,F,Pts+Rebs+Asts,15.5,18001199,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,BOS
 Victor Wembanyama,SAS,F-C,Rebs+Asts,15.0,17976652,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,BOS
 Devin Vassell,SAS,G-F,Pts+Asts,14.5,17977934,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,BOS
 Victor Wembanyama,SAS,F-C,Two Pointers Attempted,14.0,18031576,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,BOS
@@ -64,29 +64,29 @@ Stephon Castle,SAS,G,Two Pointers Attempted,8.0,18031583,2026-12-11T20:00:00.000
 Victor Wembanyama,SAS,F-C,Free Throws Attempted,8.0,18031617,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,BOS
 Julian Champagnie,SAS,F,FG Attempted,8.0,18044977,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,BOS
 Mitchell Robinson,BOS,C-F,Rebs+Asts,7.5,18001173,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
+Jayson Tatum,BOS,F-G,3-PT Attempted,7.5,18031452,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
 Jayson Tatum,BOS,F-G,Rebounds,7.0,17977361,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
 Mitchell Robinson,BOS,C-F,Rebounds,7.0,18001198,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
 Payton Pritchard,BOS,G,Rebs+Asts,7.0,18030312,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
-Jayson Tatum,BOS,F-G,3-PT Attempted,7.0,18031452,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
 Paul George,BOS,F,3-PT Attempted,7.0,18031461,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
 Victor Wembanyama,SAS,F-C,Free Throws Made,7.0,18031606,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,BOS
 Baylor Scheierman,BOS,G,Pts+Rebs,7.0,18042291,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
 Neemias Queta,BOS,C,Rebounds,6.5,17976693,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
 Dylan Harper,SAS,G,FG Made,6.5,17977712,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,BOS
 Devin Vassell,SAS,G-F,Rebs+Asts,6.5,18031207,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,BOS
+Julian Champagnie,SAS,F,3-PT Attempted,6.5,18031596,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,BOS
+Jayson Tatum,BOS,F-G,Free Throws Attempted,6.0,18031431,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
 Neemias Queta,BOS,C,Two Pointers Attempted,6.0,18031475,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
 De'Aaron Fox,SAS,G,Two Pointers Attempted,6.0,18031592,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,BOS
-Julian Champagnie,SAS,F,3-PT Attempted,6.0,18031596,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,BOS
 Stephon Castle,SAS,G,3-PT Attempted,6.0,18031597,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,BOS
 Devin Vassell,SAS,G-F,3-PT Attempted,6.0,18031603,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,BOS
 De'Aaron Fox,SAS,G,Assists,5.5,17977241,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,BOS
 Sam Hauser,BOS,F,Points,5.5,18001176,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
-Jayson Tatum,BOS,F-G,Free Throws Attempted,5.5,18031431,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
+Payton Pritchard,BOS,G,Two Pointers Attempted,5.5,18031449,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
 Derrick White,BOS,G,Two Pointers Attempted,5.5,18031472,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
 Paul George,BOS,F,Rebounds,5.0,17977408,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
-Payton Pritchard,BOS,G,Two Pointers Attempted,5.0,18031449,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
+Jayson Tatum,BOS,F-G,Free Throws Made,5.0,17977587,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
 Dylan Harper,SAS,G,Rebounds,4.5,17977266,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,BOS
-Jayson Tatum,BOS,F-G,Free Throws Made,4.5,17977587,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
 De'Aaron Fox,SAS,G,FG Made,4.5,17977638,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,BOS
 Derrick White,BOS,G,FG Made,4.5,17977700,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
 Mitchell Robinson,BOS,C-F,Points,4.5,18001182,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
@@ -107,67 +107,61 @@ Jordan Walsh,BOS,G,FG Attempted,3.5,18031446,2026-12-11T20:00:00.000-05:00,stand
 Dylan Harper,SAS,G,3-PT Attempted,3.5,18044966,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,BOS
 Jordan Walsh,BOS,G,Points,3.5,18048922,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
 Payton Pritchard,BOS,G,Rebounds,3.0,17977119,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
+De'Aaron Fox,SAS,G,Free Throws Attempted,3.0,18031607,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,BOS
 Dylan Harper,SAS,G,Free Throws Attempted,3.0,18031609,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,BOS
 Jordan Walsh,BOS,G,Rebounds,3.0,18042691,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
 Victor Wembanyama,SAS,F-C,Turnovers,2.5,17977591,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,BOS
 Stephon Castle,SAS,G,Turnovers,2.5,17977607,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,BOS
+De'Aaron Fox,SAS,G,Free Throws Made,2.5,17977774,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,BOS
 Paul George,BOS,F,Free Throws Attempted,2.5,18031435,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
 Baylor Scheierman,BOS,G,3-PT Attempted,2.5,18031459,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
-Dylan Harper,SAS,G,Personal Fouls,2.5,18031590,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,BOS
-De'Aaron Fox,SAS,G,Free Throws Attempted,2.5,18031607,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,BOS
 Devin Vassell,SAS,G-F,Assists,2.5,18048901,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,BOS
 Sam Hauser,BOS,F,Rebounds,2.5,18054832,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
+Derrick White,BOS,G,Free Throws Attempted,2.0,18031429,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
 Devin Vassell,SAS,G-F,Free Throws Made,1.5,17977602,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,BOS
 Jordan Walsh,BOS,G,FG Made,1.5,17977635,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
 Baylor Scheierman,BOS,G,FG Made,1.5,17977639,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
 Paul George,BOS,F,Steals,1.5,17977733,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
 Sam Hauser,BOS,F,3-PT Made,1.5,18001189,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
 Derrick White,BOS,G,Blks+Stls,1.5,18030577,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
-Jordan Walsh,BOS,G,Personal Fouls,1.5,18031456,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
 Jordan Walsh,BOS,G,Two Pointers Attempted,1.5,18031462,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
-Derrick White,BOS,G,Free Throws Made,1.5,18031476,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
-Mitchell Robinson,BOS,C-F,Free Throws Attempted,1.5,18044985,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
 Dylan Harper,SAS,G,Turnovers,1.5,18045000,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,BOS
 Jayson Tatum,BOS,F-G,Blks+Stls,1.5,18046805,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
 Neemias Queta,BOS,C,Assists,1.5,18051838,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
 Mitchell Robinson,BOS,C-F,Turnovers,0.5,17977609,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
 Baylor Scheierman,BOS,G,Two Pointers Made,0.5,17977619,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
-Julian Champagnie,SAS,F,Two Pointers Made,0.5,17977632,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,BOS
 Payton Pritchard,BOS,G,Steals,0.5,17977702,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
 Baylor Scheierman,BOS,G,Blks+Stls,0.5,17977713,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
 Payton Pritchard,BOS,G,Free Throws Made,0.5,17986370,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
 Jordan Walsh,BOS,G,3-PT Made,0.5,18001190,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
 Derrick White,BOS,G,Blocked Shots,0.5,18030785,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
 Sam Hauser,BOS,F,Two Pointers Attempted,0.5,18031450,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS
-Julian Champagnie,SAS,F,Turnovers,0.5,18044990,2026-12-11T20:00:00.000-05:00,standard,Single Stat,pre_game,False,BOS
 Victor Wembanyama,SAS,F-C,Fantasy Score,60.5,18040385,2026-12-11T20:10:00.000-05:00,standard,Fantasy Score,pre_game,False,BOS
 Jayson Tatum,BOS,F-G,Fantasy Score,46.5,18040386,2026-12-11T20:10:00.000-05:00,standard,Fantasy Score,pre_game,False,SAS
 Stephon Castle,SAS,G,Fantasy Score,37.5,18040387,2026-12-11T20:10:00.000-05:00,standard,Fantasy Score,pre_game,False,BOS
 Paul George,BOS,F,Fantasy Score,31.5,18040389,2026-12-11T20:10:00.000-05:00,standard,Fantasy Score,pre_game,False,SAS
 Dylan Harper,SAS,G,Fantasy Score,30.5,18040388,2026-12-11T20:10:00.000-05:00,standard,Fantasy Score,pre_game,False,BOS
 De'Aaron Fox,SAS,G,Fantasy Score,29.5,18040390,2026-12-11T20:10:00.000-05:00,standard,Fantasy Score,pre_game,False,BOS
-Derrick White,BOS,G,Fantasy Score,27.0,18040391,2026-12-11T20:10:00.000-05:00,standard,Fantasy Score,pre_game,False,SAS
+Derrick White,BOS,G,Fantasy Score,27.5,18040391,2026-12-11T20:10:00.000-05:00,standard,Fantasy Score,pre_game,False,SAS
 Devin Vassell,SAS,G-F,Fantasy Score,26.0,18040393,2026-12-11T20:10:00.000-05:00,standard,Fantasy Score,pre_game,False,BOS
 Payton Pritchard,BOS,G,Fantasy Score,24.5,18040397,2026-12-11T20:10:00.000-05:00,standard,Fantasy Score,pre_game,False,SAS
 Neemias Queta,BOS,C,Fantasy Score,23.5,18040399,2026-12-11T20:10:00.000-05:00,standard,Fantasy Score,pre_game,False,SAS
 Jayson Tatum,BOS,F-G,FG Attempted,19.0,18044322,2026-12-11T20:10:00.000-05:00,standard,Single Stat,pre_game,False,SAS
 Paul George,BOS,F,FG Attempted,15.5,18043998,2026-12-11T20:10:00.000-05:00,standard,Single Stat,pre_game,False,SAS
 Stephon Castle,SAS,G,FG Attempted,13.5,18043999,2026-12-11T20:10:00.000-05:00,standard,Single Stat,pre_game,False,BOS
-Payton Pritchard,BOS,G,FG Attempted,11.0,18044323,2026-12-11T20:10:00.000-05:00,standard,Single Stat,pre_game,False,SAS
+Payton Pritchard,BOS,G,FG Attempted,11.5,18044323,2026-12-11T20:10:00.000-05:00,standard,Single Stat,pre_game,False,SAS
 De'Aaron Fox,SAS,G,FG Attempted,10.0,18044324,2026-12-11T20:10:00.000-05:00,standard,Single Stat,pre_game,False,BOS
 Victor Wembanyama,SAS,F-C,Defensive Rebounds,9.5,18040552,2026-12-11T20:10:00.000-05:00,standard,Single Stat,pre_game,False,BOS
 Victor Wembanyama,SAS,F-C,Two Pointers Made,8.5,18044342,2026-12-11T20:10:00.000-05:00,standard,Single Stat,pre_game,False,BOS
-Paul George,BOS,F,Two Pointers Attempted,7.0,18044460,2026-12-11T20:10:00.000-05:00,standard,Single Stat,pre_game,False,SAS
+Paul George,BOS,F,Two Pointers Attempted,7.5,18044460,2026-12-11T20:10:00.000-05:00,standard,Single Stat,pre_game,False,SAS
 Paul George,BOS,F,FG Made,6.5,18044318,2026-12-11T20:10:00.000-05:00,standard,Single Stat,pre_game,False,SAS
 Stephon Castle,SAS,G,FG Made,6.5,18044319,2026-12-11T20:10:00.000-05:00,standard,Single Stat,pre_game,False,BOS
 Jayson Tatum,BOS,F-G,Two Pointers Made,6.0,18044341,2026-12-11T20:10:00.000-05:00,standard,Single Stat,pre_game,False,SAS
 Payton Pritchard,BOS,G,3-PT Attempted,6.0,18044479,2026-12-11T20:10:00.000-05:00,standard,Single Stat,pre_game,False,SAS
 Stephon Castle,SAS,G,Defensive Rebounds,4.5,18040553,2026-12-11T20:10:00.000-05:00,standard,Single Stat,pre_game,False,BOS
 Mitchell Robinson,BOS,C-F,Defensive Rebounds,4.5,18047916,2026-12-11T20:10:00.000-05:00,standard,Single Stat,pre_game,False,SAS
-Neemias Queta,BOS,C,Defensive Rebounds,4.0,18040551,2026-12-11T20:10:00.000-05:00,standard,Single Stat,pre_game,False,SAS
 Devin Vassell,SAS,G-F,Rebounds,4.0,18040721,2026-12-11T20:10:00.000-05:00,standard,Single Stat,pre_game,False,BOS
 Stephon Castle,SAS,G,Two Pointers Made,4.0,18044072,2026-12-11T20:10:00.000-05:00,standard,Single Stat,pre_game,False,BOS
-Dylan Harper,SAS,G,Defensive Rebounds,4.0,18047917,2026-12-11T20:10:00.000-05:00,standard,Single Stat,pre_game,False,BOS
 Victor Wembanyama,SAS,F-C,Dunks,3.5,18040718,2026-12-11T20:10:00.000-05:00,standard,Single Stat,pre_game,False,BOS
 Dylan Harper,SAS,G,Assists,3.5,18040722,2026-12-11T20:10:00.000-05:00,standard,Single Stat,pre_game,False,BOS
 Victor Wembanyama,SAS,F-C,Assists,3.0,18040723,2026-12-11T20:10:00.000-05:00,standard,Single Stat,pre_game,False,BOS
@@ -175,15 +169,79 @@ Stephon Castle,SAS,G,Free Throws Made,3.0,18044466,2026-12-11T20:10:00.000-05:00
 Victor Wembanyama,SAS,F-C,Offensive Rebounds,2.5,18040550,2026-12-11T20:10:00.000-05:00,standard,Single Stat,pre_game,False,BOS
 Mitchell Robinson,BOS,C-F,Offensive Rebounds,2.5,18047913,2026-12-11T20:10:00.000-05:00,standard,Single Stat,pre_game,False,SAS
 Derrick White,BOS,G,Defensive Rebounds,2.5,18047915,2026-12-11T20:10:00.000-05:00,standard,Single Stat,pre_game,False,SAS
-Stephon Castle,SAS,G,Offensive Rebounds,1.5,18047914,2026-12-11T20:10:00.000-05:00,standard,Single Stat,pre_game,False,BOS
 Paul George,BOS,F,Offensive Rebounds,0.5,18040531,2026-12-11T20:10:00.000-05:00,standard,Single Stat,pre_game,False,SAS
 De'Aaron Fox,SAS,G,Offensive Rebounds,0.5,18040533,2026-12-11T20:10:00.000-05:00,standard,Single Stat,pre_game,False,BOS
-Dylan Harper,SAS,G,Dunks,0.5,18040716,2026-12-11T20:10:00.000-05:00,standard,Single Stat,pre_game,False,BOS
 Payton Pritchard,BOS,G,FG Made,5.0,18043996,2026-12-11T20:10:00.000-05:00,standard,Single Stat,pre_game,False,SAS
+Cedric Coward,MEM,G,Pts+Rebs+Asts,31.5,18055821,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MIL
+Tyler Herro,MIL,G,Pts+Rebs+Asts,31.5,18055860,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Cam Spencer,MEM,G,Pts+Rebs+Asts,29.5,18055876,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MIL
+Cedric Coward,MEM,G,Pts+Rebs,26.5,18055857,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MIL
+Tyler Herro,MIL,G,Pts+Asts,26.5,18055858,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Cam Spencer,MEM,G,Pts+Asts,25.5,18055756,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MIL
+Tyler Herro,MIL,G,Pts+Rebs,25.5,18055884,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Kel'el Ware,MIL,C,Pts+Rebs+Asts,24.5,18055844,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Cedric Coward,MEM,G,Pts+Asts,23.5,18055751,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MIL
+Kel'el Ware,MIL,C,Pts+Rebs,23.5,18055786,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Ryan Rollins,MIL,G,Pts+Rebs+Asts,22.5,18055814,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Jaime Jaquez Jr.,MIL,G,Pts+Rebs+Asts,22.5,18055887,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Tyler Herro,MIL,G,Points,21.5,18055828,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Cam Spencer,MEM,G,Pts+Rebs,21.5,18055859,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MIL
+Cedric Coward,MEM,G,Points,19.5,18055872,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MIL
+Brayden Burries,MIL,G,Pts+Rebs+Asts,18.5,18055807,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Zach Edey,MEM,C,Pts+Rebs+Asts,18.5,18055852,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MIL
+Cam Spencer,MEM,G,Points,17.5,18055816,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MIL
+Isaiah Stewart,MEM,F-C,Pts+Rebs+Asts,16.5,18055880,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MIL
+Taylor Hendricks,MEM,F,Pts+Rebs+Asts,15.5,18055870,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MIL
+Jaylen Wells,MEM,F,Pts+Rebs+Asts,15.5,18055885,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MIL
+Kris Murray,MEM,F,Pts+Rebs+Asts,13.5,18055793,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MIL
+Ryan Rollins,MIL,G,Points,13.5,18055802,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Jaime Jaquez Jr.,MIL,G,Points,13.5,18055841,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Nate Ament,MIL,F,Pts+Rebs+Asts,13.5,18057027,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Kel'el Ware,MIL,C,Points,12.5,18055799,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Ousmane Dieng,MIL,F,Pts+Rebs+Asts,12.5,18057029,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Cam Spencer,MEM,G,Rebs+Asts,11.5,18055775,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MIL
+Kel'el Ware,MIL,C,Rebs+Asts,11.5,18055856,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Cedric Coward,MEM,G,Rebs+Asts,11.5,18055871,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MIL
+Kel'el Ware,MIL,C,Rebounds,10.5,18055792,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Brayden Burries,MIL,G,Points,10.5,18055803,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Zach Edey,MEM,C,Points,10.5,18055813,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MIL
+Jaylen Wells,MEM,F,Points,10.5,18055835,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MIL
+Isaiah Stewart,MEM,F-C,Points,10.5,18055838,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MIL
+Pete Nance,MIL,F,Pts+Rebs+Asts,10.5,18057021,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Tyler Herro,MIL,G,Rebs+Asts,9.5,18055768,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Taylor Hendricks,MEM,F,Points,9.5,18055804,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MIL
+Jaime Jaquez Jr.,MIL,G,Rebs+Asts,8.5,18055770,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Zach Edey,MEM,C,Rebs+Asts,8.5,18055773,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MIL
+Ryan Rollins,MIL,G,Rebs+Asts,8.5,18055846,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Nate Ament,MIL,F,Points,8.5,18057007,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Zach Edey,MEM,C,Rebounds,7.5,18055750,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MIL
+Cedric Coward,MEM,G,Rebounds,7.5,18055769,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MIL
+Cam Spencer,MEM,G,Assists,7.5,18055777,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MIL
+Brayden Burries,MIL,G,Rebs+Asts,7.5,18055863,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Kris Murray,MEM,F,Points,7.5,18055865,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MIL
+Ousmane Dieng,MIL,F,Points,6.5,18057038,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Pete Nance,MIL,F,Points,5.5,18057015,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+AJ Green,MIL,G,Points,5.5,18057039,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Brayden Burries,MIL,G,Rebounds,4.5,18055746,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Jaime Jaquez Jr.,MIL,G,Rebounds,4.5,18055778,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Ryan Rollins,MIL,G,Assists,4.5,18055869,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Taylor Hendricks,MEM,F,Rebounds,4.5,18057032,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MIL
+Cam Spencer,MEM,G,Rebounds,3.5,18055763,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MIL
+Jaylen Wells,MEM,F,Rebounds,3.5,18057003,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MIL
+Jaime Jaquez Jr.,MIL,G,Assists,3.5,18057011,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Ryan Rollins,MIL,G,Rebounds,3.5,18057025,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Pete Nance,MIL,F,Rebounds,3.5,18057035,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MEM
 Kel'el Ware,MIL,C,Blks+Stls,2.5,18055468,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Cedric Coward,MEM,G,3-PT Made,2.5,18055749,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MIL
+Tyler Herro,MIL,G,3-PT Made,2.5,18055754,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Brayden Burries,MIL,G,Assists,2.5,18055812,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Cam Spencer,MEM,G,3-PT Made,2.5,18055849,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MIL
 Ryan Rollins,MIL,G,Blks+Stls,1.5,18055447,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MEM
 Isaiah Stewart,MEM,F-C,Blks+Stls,1.5,18055535,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MIL
 Kel'el Ware,MIL,C,Blocked Shots,1.5,18055554,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Ryan Rollins,MIL,G,3-PT Made,1.5,18055784,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Jaime Jaquez Jr.,MIL,G,3-PT Made,1.5,18057008,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+AJ Green,MIL,G,3-PT Made,1.5,18057017,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MEM
 Kris Murray,MEM,F,Blocked Shots,0.5,18055540,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MIL
 Jaime Jaquez Jr.,MIL,G,Steals,0.5,18055557,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MEM
 Pete Nance,MIL,F,Turnovers,0.5,18056732,2026-12-12T17:00:00.000-05:00,standard,Single Stat,pre_game,False,MEM
