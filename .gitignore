@@ -8,5 +8,7 @@ data/cache/*
 !data/cache/.gitkeep
 data/scans/*
 !data/scans/.gitkeep
+data/prizepicks/board_*.csv
+!data/prizepicks/board_template.csv
 .DS_Store
 *.html

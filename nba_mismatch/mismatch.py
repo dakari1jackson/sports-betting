@@ -132,17 +132,23 @@ def attach_prizepicks_lines(signals: pd.DataFrame, board: pd.DataFrame) -> pd.Da
         out = signals.copy()
         out["line"] = pd.NA
         out["board_category"] = pd.NA
+        out["odds_type"] = pd.NA
         return out
 
-    b = board.copy()
+    from nba_mismatch.data_sources.prizepicks import prefer_standard_lines
+
+    b = prefer_standard_lines(board.copy())
     if "category_resolved" not in b.columns:
         b["category_resolved"] = b["category"]
     b = b[b["category_resolved"].notna()].copy()
     b["player_key"] = b["player"].astype(str).str.casefold().str.strip()
     s = signals.copy()
     s["player_key"] = s["player"].astype(str).str.casefold().str.strip()
+    keep = ["player_key", "category_resolved", "line", "category"]
+    if "odds_type" in b.columns:
+        keep.append("odds_type")
     merged = s.merge(
-        b[["player_key", "category_resolved", "line", "category"]].rename(
+        b[keep].rename(
             columns={"category": "board_category", "category_resolved": "category"}
         ),
         on=["player_key", "category"],

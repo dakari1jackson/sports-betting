@@ -15,6 +15,8 @@ from datetime import date, datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+import pandas as pd
+
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
@@ -25,9 +27,12 @@ from nba_mismatch.data_sources.basketball_reference import (
 )
 from nba_mismatch.data_sources.espn_schedule import fetch_slate
 from nba_mismatch.data_sources.prizepicks import (
+    fetch_board,
+    filter_board_for_date,
     load_board_file,
     normalize_board,
-    try_fetch_board,
+    prefer_standard_lines,
+    save_board,
 )
 from nba_mismatch.ledger import append_signals, default_ledger_path, load_ledger, save_ledger
 from nba_mismatch.mismatch import attach_prizepicks_lines, generate_signals
@@ -99,29 +104,43 @@ def main() -> int:
 
     board = None
     if args.board:
-        board = normalize_board(load_board_file(Path(args.board)), categories)
+        board = prefer_standard_lines(load_board_file(Path(args.board)))
         print(f"loaded board file rows={len(board)}")
     else:
-        board = try_fetch_board()
-        if board is not None:
-            board = normalize_board(board, categories)
-            print(f"fetched PrizePicks board rows={len(board)}")
-        else:
-            print(
-                "PrizePicks live board unavailable (often Cloudflare-blocked). "
-                "Scan will still emit mismatches; pass --board path/to/export.csv to attach lines."
-            )
+        try:
+            board = fetch_board(standard_only=True)
+            board_path = ROOT / "data" / "prizepicks" / f"board_{asof.isoformat()}.csv"
+            save_board(board, board_path)
+            print(f"fetched PrizePicks board rows={len(board)} cached={board_path}")
+        except RuntimeError as exc:
+            print(f"PrizePicks live board unavailable: {exc}")
+            print("Scan will still emit mismatches without lines.")
 
     if board is not None:
+        board = filter_board_for_date(board, asof)
+        board = normalize_board(board, categories)
+        matched = int(board["category_resolved"].notna().sum())
+        print(
+            f"board rows={len(board)} mapped={matched} "
+            f"players={board['player'].nunique() if not board.empty else 0}"
+        )
         signals = attach_prizepicks_lines(signals, board)
 
     out_dir = ROOT / "data" / "scans"
     out_dir.mkdir(parents=True, exist_ok=True)
     out_path = out_dir / f"scan_{asof.isoformat()}.csv"
     signals.to_csv(out_path, index=False)
-    print(f"wrote {out_path} rows={len(signals)}")
+    lined_n = int(signals["line"].notna().sum()) if "line" in signals.columns else 0
+    print(f"wrote {out_path} rows={len(signals)} with_lines={lined_n}")
 
     if not signals.empty:
+        show = signals.copy()
+        if lined_n:
+            # Surface bettable rows first when lines are available.
+            show = pd.concat(
+                [show[show["line"].notna()], show[show["line"].isna()]],
+                ignore_index=True,
+            )
         show_cols = [
             c
             for c in [
@@ -136,9 +155,9 @@ def main() -> int:
                 "strength",
                 "reason",
             ]
-            if c in signals.columns
+            if c in show.columns
         ]
-        print(signals[show_cols].to_string(index=False))
+        print(show[show_cols].to_string(index=False))
     else:
         print("No mismatches for current slate/filters.")
 

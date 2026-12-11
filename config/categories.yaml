@@ -62,6 +62,11 @@ categories:
     team_opp_stat: FT
     prizepicks_names: [Free Throws Made, FTM]
 
+  Free Throws Attempted:
+    player_stat: FTA
+    team_opp_stat: FTA
+    prizepicks_names: [Free Throws Attempted, FTA]
+
   FG Attempted:
     player_stat: FGA
     team_opp_stat: FGA
@@ -71,6 +76,16 @@ categories:
     player_stat: FG
     team_opp_stat: FG
     prizepicks_names: [FG Made, FGM]
+
+  Two Pointers Made:
+    player_stat: 2P
+    team_opp_stat: 2P
+    prizepicks_names: [Two Pointers Made, 2PM, "2-PT Made"]
+
+  3-PT Attempted:
+    player_stat: 3PA
+    team_opp_stat: 3PA
+    prizepicks_names: ["3-PT Attempted", "3PA", "3-Pointers Attempted"]
 
   Personal Fouls:
     player_stat: PF

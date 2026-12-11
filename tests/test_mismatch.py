@@ -3,6 +3,7 @@ from __future__ import annotations
 import pandas as pd
 
 from nba_mismatch.categories import Category, StrategyDefaults
+from nba_mismatch.data_sources.prizepicks import prefer_standard_lines
 from nba_mismatch.ledger import append_signals, grade_row, summarize
 from nba_mismatch.mismatch import generate_signals
 
@@ -55,6 +56,21 @@ def test_over_signal_top_vs_soft():
     assert over["opponent"] == "ORL"
     assert under["player"] == "Bench Guy"
     assert under["opponent"] == "MIN"
+
+
+def test_prefer_standard_lines():
+    board = pd.DataFrame(
+        [
+            {"player": "A", "category": "Points", "line": 20.5, "odds_type": "demon"},
+            {"player": "A", "category": "Points", "line": 24.5, "odds_type": "standard"},
+            {"player": "B", "category": "Assists", "line": 5.5, "odds_type": "goblin"},
+        ]
+    )
+    out = prefer_standard_lines(board)
+    assert len(out) == 2
+    a = out[out["player"] == "A"].iloc[0]
+    assert a["odds_type"] == "standard"
+    assert a["line"] == 24.5
 
 
 def test_grade_and_summary():

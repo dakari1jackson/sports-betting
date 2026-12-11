@@ -24,19 +24,19 @@ Points, Rebounds, Assists, 3-PT Made, Blocks, Steals, Turnovers, ORB, DRB, FTM, 
 ## Quick start
 
 ```bash
-python -m pip install -r requirements.txt
+python3 -m pip install -r requirements.txt
 
-# Morning / whenever the slate is up
-python scripts/morning_scan.py
+# Pull live PrizePicks NBA lines (no upload)
+python3 scripts/fetch_prizepicks.py
 
-# Same scan + attach a PrizePicks export
-python scripts/morning_scan.py --board data/prizepicks/today.csv --log-candidates
+# Morning scan: mismatches + auto-joined PrizePicks lines
+python3 scripts/morning_scan.py --log-candidates
 
-# After games, score results CSV into the ledger
-python scripts/score_ledger.py --results data/ledger/results_YYYY-MM-DD.csv
+# After games, score results into the ledger
+python3 scripts/score_ledger.py --results data/ledger/results_YYYY-MM-DD.csv
 
-# Mark a logged pick as a real (play-money) bet
-python scripts/mark_placed.py --pick-id 20261211-001 --stake 1
+# Mark a logged pick as a play-money bet
+python3 scripts/mark_placed.py --pick-id 20261211-001 --stake 1
 ```
 
 Outputs:
@@ -47,14 +47,15 @@ Outputs:
 
 ## PrizePicks lines
 
-Live PrizePicks board pulls are often blocked by Cloudflare from servers. Export the board (or copy lines) into CSV:
+No upload needed. The scanner pulls the live NBA board from PrizePicks’ partner API:
 
-```csv
-player,team,category,line
-Victor Wembanyama,SAS,Blocked Shots,3.5
+```bash
+python3 scripts/fetch_prizepicks.py
+# or just run the morning scan — it fetches + caches automatically
+python3 scripts/morning_scan.py
 ```
 
-Template: `data/prizepicks/board_template.csv`.
+Cached copy lands at `data/prizepicks/board_YYYY-MM-DD.csv`. Manual CSV still works via `--board` if you want an offline override.
 
 ## Results file format
 
