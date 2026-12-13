@@ -34,8 +34,8 @@ def _get_html(url: str, cache_path: Path | None = None, max_age_hours: float = 6
 
     resp = requests.get(url, headers={"User-Agent": UA, "Accept-Language": "en-US,en"}, timeout=45)
     resp.raise_for_status()
-    # Prefer apparent encoding so names like Dončić survive.
-    resp.encoding = resp.apparent_encoding or "utf-8"
+    # Basketball-Reference serves UTF-8; apparent_encoding mangles names like Şengün.
+    resp.encoding = "utf-8"
     text = resp.text
     if cache_path:
         cache_path.parent.mkdir(parents=True, exist_ok=True)

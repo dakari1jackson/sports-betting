@@ -73,3 +73,36 @@ def opponent_map(slate: pd.DataFrame) -> dict[str, str]:
         mapping[row.home] = row.away
         mapping[row.away] = row.home
     return mapping
+
+
+INJURIES = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries"
+
+
+def _norm_name(name: str) -> str:
+    import unicodedata
+
+    s = unicodedata.normalize("NFKD", str(name))
+    s = "".join(c for c in s if not unicodedata.combining(c))
+    return s.casefold().replace(".", "").replace("'", "").replace("-", " ").strip()
+
+
+def fetch_injuries() -> dict[str, str]:
+    """Map normalized player name -> ESPN injury status ("Out", "Day-To-Day")."""
+    resp = requests.get(INJURIES, headers={"User-Agent": UA}, timeout=30)
+    resp.raise_for_status()
+    out: dict[str, str] = {}
+    for team in resp.json().get("injuries") or []:
+        for inj in team.get("injuries") or []:
+            name = (inj.get("athlete") or {}).get("displayName")
+            if name:
+                out[_norm_name(name)] = inj.get("status") or "Unknown"
+    return out
+
+
+def annotate_injuries(signals: pd.DataFrame, injuries: dict[str, str]) -> pd.DataFrame:
+    """Add an `injury` column and drop players ESPN lists as Out."""
+    if signals.empty:
+        return signals
+    out = signals.copy()
+    out["injury"] = out["player"].map(lambda p: injuries.get(_norm_name(p), ""))
+    return out[out["injury"] != "Out"].reset_index(drop=True)

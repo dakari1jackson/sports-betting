@@ -31,6 +31,8 @@ LEDGER_COLUMNS = [
     "actual",
     "result",  # HIT / MISS / PUSH / OPEN
     "notes",
+    "proxy_line",  # season avg rounded to .5 when no book line existed
+    "proxy_result",  # HIT / MISS / PUSH / VOID vs proxy_line
 ]
 
 
@@ -110,7 +112,9 @@ def append_signals(
             "placed": bool(placed),
             "actual": pd.NA,
             "result": "OPEN",
-            "notes": "",
+            "notes": (
+                f"injury: {sig.get('injury')}" if str(sig.get("injury") or "").strip() else ""
+            ),
         }
         rows.append(row)
         working = pd.concat([working, pd.DataFrame([row])], ignore_index=True)
