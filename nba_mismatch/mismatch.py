@@ -11,6 +11,8 @@ from nba_mismatch.categories import StrategyDefaults
 from nba_mismatch.data_sources.espn_schedule import opponent_map
 from nba_mismatch.rankings import build_all_rankings
 
+CORE_N = 5  # original strict rule: top/bottom 5 players vs soft/tough 5 teams
+
 
 def generate_signals(
     players: pd.DataFrame,
@@ -39,6 +41,7 @@ def generate_signals(
         bottom = pr.sort_values("player_rank", ascending=False).head(defaults.bottom_n_players)
 
         team_lookup = tr.set_index("team")
+        pool = int(pr["player_rank"].max()) if not pr.empty else 0
 
         for _, prow in top.iterrows():
             if prow["team"] not in playing:
@@ -47,17 +50,19 @@ def generate_signals(
             if opponent not in soft_teams:
                 continue
             opp_row = team_lookup.loc[opponent]
-            rows.append(
-                _signal_row(
-                    asof=asof,
-                    side="OVER",
-                    reason="top_player_vs_soft_defense",
-                    prow=prow,
-                    opponent=opponent,
-                    opp_row=opp_row,
-                    defaults=defaults,
-                )
+            row = _signal_row(
+                asof=asof,
+                side="OVER",
+                reason="top_player_vs_soft_defense",
+                prow=prow,
+                opponent=opponent,
+                opp_row=opp_row,
+                defaults=defaults,
             )
+            row["core_top5"] = bool(
+                prow["player_rank"] <= CORE_N and opp_row["soft_rank"] <= CORE_N
+            )
+            rows.append(row)
 
         for _, prow in bottom.iterrows():
             if prow["team"] not in playing:
@@ -66,17 +71,19 @@ def generate_signals(
             if opponent not in tough_teams:
                 continue
             opp_row = team_lookup.loc[opponent]
-            rows.append(
-                _signal_row(
-                    asof=asof,
-                    side="UNDER",
-                    reason="bottom_player_vs_tough_defense",
-                    prow=prow,
-                    opponent=opponent,
-                    opp_row=opp_row,
-                    defaults=defaults,
-                )
+            row = _signal_row(
+                asof=asof,
+                side="UNDER",
+                reason="bottom_player_vs_tough_defense",
+                prow=prow,
+                opponent=opponent,
+                opp_row=opp_row,
+                defaults=defaults,
             )
+            row["core_top5"] = bool(
+                prow["player_rank"] > pool - CORE_N and opp_row["tough_rank"] <= CORE_N
+            )
+            rows.append(row)
 
     signals = pd.DataFrame(rows)
     if signals.empty:

@@ -51,7 +51,7 @@ def _read_table(html: str, table_id: str) -> pd.DataFrame:
         raise ValueError(f"table id={table_id!r} not found")
     tmp = Path("/tmp") / f"br_{table_id}.html"
     tmp.write_text(str(table), encoding="utf-8")
-    df = pd.read_html(tmp)[0]
+    df = pd.read_html(tmp, encoding="utf-8")[0]
     if isinstance(df.columns, pd.MultiIndex):
         df.columns = [
             "_".join(str(x) for x in col if not str(x).startswith("Unnamed")).strip("_")

@@ -1,153 +1,151 @@
-asof,category,side,reason,player,team,opponent,player_metric,player_rank,opp_metric_allowed,opp_soft_rank,opp_tough_rank,strength,status,injury,line,board_category,odds_type
-2026-12-13,3-PT Attempted,OVER,top_player_vs_soft_defense,Darius Acuff Jr.,SAC,NO,9.1,9,39.8,4,27,24.0,candidate,,8.0,3-PT Attempted,standard
-2026-12-13,3-PT Attempted,OVER,top_player_vs_soft_defense,Michael Porter Jr.,BKN,BOS,8.4,12,41.0,3,28,22.0,candidate,,,,
-2026-12-13,3-PT Attempted,OVER,top_player_vs_soft_defense,Immanuel Quickley,TOR,OKC,7.7,16,43.0,1,30,20.0,candidate,,,,
-2026-12-13,3-PT Attempted,UNDER,bottom_player_vs_tough_defense,Amen Thompson,HOU,CHI,1.0,219,35.5,25,6,30.0,candidate,,,,
-2026-12-13,3-PT Attempted,UNDER,bottom_player_vs_tough_defense,Aday Mara,OKC,TOR,0.1,234,32.9,30,1,35.0,candidate,,,,
-2026-12-13,3-PT Attempted,UNDER,bottom_player_vs_tough_defense,Ivica Zubac,IND,DET,0.0,238,35.1,28,3,33.0,candidate,,,,
-2026-12-13,3-PT Made,OVER,top_player_vs_soft_defense,Duncan Robinson,DET,IND,3.4,7,14.1,6,25,24.0,candidate,,,,
-2026-12-13,3-PT Made,OVER,top_player_vs_soft_defense,Isaiah Joe,DET,IND,3.0,15,14.1,6,25,16.0,candidate,,,,
-2026-12-13,3-PT Made,OVER,top_player_vs_soft_defense,Darius Acuff Jr.,SAC,NO,2.9,17,13.8,10,21,10.0,candidate,,,,
-2026-12-13,3-PT Made,OVER,top_player_vs_soft_defense,Jayson Tatum,BOS,BKN,2.8,19,14.0,7,24,11.0,candidate,,,,
-2026-12-13,3-PT Made,OVER,top_player_vs_soft_defense,Immanuel Quickley,TOR,OKC,2.7,24,15.5,1,30,12.0,candidate,,,,
-2026-12-13,3-PT Made,UNDER,bottom_player_vs_tough_defense,Tre Jones,CHI,HOU,0.3,220,12.0,28,3,33.0,candidate,,,,
-2026-12-13,3-PT Made,UNDER,bottom_player_vs_tough_defense,Aday Mara,OKC,TOR,0.1,228,12.2,26,5,31.0,candidate,,,,
-2026-12-13,3-PT Made,UNDER,bottom_player_vs_tough_defense,Ivica Zubac,IND,DET,0.0,234,11.3,30,1,35.0,candidate,,,,
-2026-12-13,3-PT Made,UNDER,bottom_player_vs_tough_defense,Nic Claxton,CHI,HOU,0.0,240,12.0,28,3,33.0,candidate,,,,
-2026-12-13,Assists,OVER,top_player_vs_soft_defense,Alperen ÅengÃ¼n,HOU,CHI,7.4,9,27.6,7,24,21.0,candidate,,,,
-2026-12-13,Assists,OVER,top_player_vs_soft_defense,Darius Acuff Jr.,SAC,NO,6.9,12,27.5,8,23,17.0,candidate,,7.5,Assists,standard
-2026-12-13,Assists,OVER,top_player_vs_soft_defense,Stephon Castle,SAS,LAC,6.4,17,27.3,9,22,11.0,candidate,,8.0,Assists,standard
-2026-12-13,Assists,OVER,top_player_vs_soft_defense,Fred VanVleet,HOU,CHI,5.9,23,27.6,7,24,7.0,candidate,,,,
-2026-12-13,Assists,UNDER,bottom_player_vs_tough_defense,Kelly Oubre Jr.,IND,DET,1.0,224,23.5,29,2,34.0,candidate,,,,
-2026-12-13,Blks+Stls,UNDER,bottom_player_vs_tough_defense,Danny Wolf,BKN,BOS,0.7,227,11.8,27,4,32.0,candidate,,,,
-2026-12-13,Blks+Stls,UNDER,bottom_player_vs_tough_defense,Keaton Wagler,LAC,SAS,0.7,228,10.9,30,1,35.0,candidate,,0.5,Blks+Stls,standard
-2026-12-13,Blks+Stls,UNDER,bottom_player_vs_tough_defense,Jamison Battle,TOR,OKC,0.5,239,11.5,29,2,34.0,candidate,,,,
-2026-12-13,Blocked Shots,OVER,top_player_vs_soft_defense,Aday Mara,OKC,TOR,1.5,6,5.0,10,21,21.0,candidate,,,,
-2026-12-13,Blocked Shots,OVER,top_player_vs_soft_defense,Yves Missi,NO,SAC,1.2,17,5.2,8,23,12.0,candidate,,,,
-2026-12-13,Blocked Shots,OVER,top_player_vs_soft_defense,Derik Queen,NO,SAC,1.0,24,5.2,8,23,5.0,candidate,,,,
-2026-12-13,Blocked Shots,UNDER,bottom_player_vs_tough_defense,Keaton Wagler,LAC,SAS,0.1,226,4.0,28,3,33.0,candidate,,,,
-2026-12-13,Blocked Shots,UNDER,bottom_player_vs_tough_defense,Buddy Hield,CHI,HOU,0.1,227,4.0,29,2,34.0,candidate,,,,
-2026-12-13,Blocked Shots,UNDER,bottom_player_vs_tough_defense,Kobe Sanders,LAC,SAS,0.1,231,4.0,28,3,33.0,candidate,,,,
-2026-12-13,Blocked Shots,UNDER,bottom_player_vs_tough_defense,Max Strus,LAC,SAS,0.0,240,4.0,28,3,33.0,candidate,,,,
-2026-12-13,Defensive Rebounds,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,LAC,9.7,2,32.7,9,22,26.0,candidate,Day-To-Day,9.0,Defensive Rebounds,standard
-2026-12-13,Defensive Rebounds,OVER,top_player_vs_soft_defense,Domantas Sabonis,SAC,NO,8.9,4,33.6,5,26,28.0,candidate,,7.5,Defensive Rebounds,standard
-2026-12-13,Defensive Rebounds,OVER,top_player_vs_soft_defense,Ivica Zubac,IND,DET,6.2,22,33.1,7,24,8.0,candidate,,,,
-2026-12-13,Defensive Rebounds,OVER,top_player_vs_soft_defense,Alperen ÅengÃ¼n,HOU,CHI,6.0,25,32.6,10,21,2.0,candidate,,,,
-2026-12-13,Defensive Rebounds,UNDER,bottom_player_vs_tough_defense,Tre Jones,CHI,HOU,1.7,220,27.6,30,1,35.0,candidate,,,,
-2026-12-13,Defensive Rebounds,UNDER,bottom_player_vs_tough_defense,Egor DÃ«min,BKN,BOS,1.6,226,30.6,24,7,29.0,candidate,,,,
-2026-12-13,Defensive Rebounds,UNDER,bottom_player_vs_tough_defense,Isaac Okoro,CHI,HOU,1.5,230,27.6,30,1,35.0,candidate,,,,
-2026-12-13,Defensive Rebounds,UNDER,bottom_player_vs_tough_defense,Bennett Stirtz,OKC,TOR,1.5,232,30.9,21,10,26.0,candidate,,,,
-2026-12-13,Defensive Rebounds,UNDER,bottom_player_vs_tough_defense,Keon Ellis,BKN,BOS,1.4,234,30.6,24,7,29.0,candidate,,,,
-2026-12-13,Defensive Rebounds,UNDER,bottom_player_vs_tough_defense,Nolan TraorÃ©,BKN,BOS,1.2,238,30.6,24,7,29.0,candidate,,,,
-2026-12-13,FG Attempted,OVER,top_player_vs_soft_defense,Scottie Barnes,TOR,OKC,22.9,3,89.5,6,25,28.0,candidate,,,,
-2026-12-13,FG Attempted,OVER,top_player_vs_soft_defense,RJ Barrett,TOR,OKC,16.8,21,89.5,6,25,10.0,candidate,,,,
-2026-12-13,FG Attempted,UNDER,bottom_player_vs_tough_defense,Yves Missi,NO,SAC,4.9,227,87.0,21,10,26.0,candidate,,,,
-2026-12-13,FG Attempted,UNDER,bottom_player_vs_tough_defense,Baylor Scheierman,BOS,BKN,4.9,228,85.9,24,7,29.0,candidate,,,,
-2026-12-13,FG Attempted,UNDER,bottom_player_vs_tough_defense,Keon Ellis,BKN,BOS,4.4,237,84.6,27,4,32.0,candidate,,,,
-2026-12-13,FG Attempted,UNDER,bottom_player_vs_tough_defense,Trendon Watford,NO,SAC,3.3,242,87.0,21,10,26.0,candidate,,,,
-2026-12-13,FG Attempted,UNDER,bottom_player_vs_tough_defense,Mitchell Robinson,BOS,BKN,3.2,243,85.9,24,7,29.0,candidate,,,,
-2026-12-13,FG Made,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,LAC,11.6,2,42.3,4,27,31.0,candidate,Day-To-Day,,,
-2026-12-13,FG Made,OVER,top_player_vs_soft_defense,Darius Acuff Jr.,SAC,NO,9.3,8,42.0,8,23,21.0,candidate,,9.0,FG Made,standard
-2026-12-13,FG Made,OVER,top_player_vs_soft_defense,Alperen ÅengÃ¼n,HOU,CHI,8.5,17,43.5,1,30,19.0,candidate,,,,
-2026-12-13,FG Made,OVER,top_player_vs_soft_defense,Zion Williamson,NO,SAC,8.5,18,42.2,6,25,13.0,candidate,,8.5,FG Made,standard
-2026-12-13,FG Made,UNDER,bottom_player_vs_tough_defense,Allen Graves,TOR,OKC,2.3,227,39.1,22,9,27.0,candidate,,,,
-2026-12-13,FG Made,UNDER,bottom_player_vs_tough_defense,Kobe Sanders,LAC,SAS,2.1,232,39.5,21,10,26.0,candidate,,,,
-2026-12-13,FG Made,UNDER,bottom_player_vs_tough_defense,Keon Ellis,BKN,BOS,1.5,242,35.9,30,1,35.0,candidate,,,,
-2026-12-13,Fantasy Score,OVER,top_player_vs_soft_defense,Jayson Tatum,BOS,BKN,46.79,9,232.96,9,22,19.0,candidate,,,,
-2026-12-13,Fantasy Score,OVER,top_player_vs_soft_defense,Alperen ÅengÃ¼n,HOU,CHI,46.62,10,243.56,3,28,24.0,candidate,,,,
-2026-12-13,Fantasy Score,OVER,top_player_vs_soft_defense,Zion Williamson,NO,SAC,40.13,21,238.53,4,27,12.0,candidate,,37.5,Fantasy Score,standard
-2026-12-13,Fantasy Score,OVER,top_player_vs_soft_defense,Darius Acuff Jr.,SAC,NO,39.79,22,244.35,2,29,13.0,candidate,,42.5,Fantasy Score,standard
-2026-12-13,Fantasy Score,UNDER,bottom_player_vs_tough_defense,Jamison Battle,TOR,OKC,14.42,226,223.12,21,10,26.0,candidate,,,,
-2026-12-13,Fantasy Score,UNDER,bottom_player_vs_tough_defense,Patrick Williams,CHI,HOU,14.26,228,216.62,28,3,33.0,candidate,,,,
-2026-12-13,Fantasy Score,UNDER,bottom_player_vs_tough_defense,Kobe Sanders,LAC,SAS,13.14,234,216.38,29,2,34.0,candidate,,,,
-2026-12-13,Fantasy Score,UNDER,bottom_player_vs_tough_defense,Keon Ellis,BKN,BOS,12.56,238,210.25,30,1,35.0,candidate,,,,
-2026-12-13,Free Throws Attempted,OVER,top_player_vs_soft_defense,Jayson Tatum,BOS,BKN,7.8,6,26.7,5,26,26.0,candidate,,,,
-2026-12-13,Free Throws Attempted,OVER,top_player_vs_soft_defense,Shai Gilgeous-Alexander,OKC,TOR,7.7,7,28.4,3,28,27.0,candidate,,,,
-2026-12-13,Free Throws Attempted,OVER,top_player_vs_soft_defense,Zion Williamson,NO,SAC,7.6,8,26.3,6,25,23.0,candidate,,7.5,Free Throws Attempted,standard
-2026-12-13,Free Throws Attempted,OVER,top_player_vs_soft_defense,Kevin Durant,HOU,CHI,6.5,17,25.9,7,24,13.0,candidate,,4.5,Free Throws Attempted,standard
-2026-12-13,Free Throws Attempted,OVER,top_player_vs_soft_defense,Alperen ÅengÃ¼n,HOU,CHI,6.3,20,25.9,7,24,10.0,candidate,,,,
-2026-12-13,Free Throws Attempted,UNDER,bottom_player_vs_tough_defense,Jamison Battle,TOR,OKC,0.7,225,21.2,27,4,32.0,candidate,,,,
-2026-12-13,Free Throws Attempted,UNDER,bottom_player_vs_tough_defense,Patrick Williams,CHI,HOU,0.7,228,21.3,26,5,31.0,candidate,,,,
-2026-12-13,Free Throws Attempted,UNDER,bottom_player_vs_tough_defense,Buddy Hield,CHI,HOU,0.6,232,21.3,26,5,31.0,candidate,,0.5,Free Throws Attempted,standard
-2026-12-13,Free Throws Made,OVER,top_player_vs_soft_defense,Jayson Tatum,BOS,BKN,6.5,6,21.3,5,26,26.0,candidate,,,,
-2026-12-13,Free Throws Made,OVER,top_player_vs_soft_defense,Shai Gilgeous-Alexander,OKC,TOR,6.5,7,23.0,2,29,28.0,candidate,,,,
-2026-12-13,Free Throws Made,OVER,top_player_vs_soft_defense,Kevin Durant,HOU,CHI,5.7,13,20.3,7,24,17.0,candidate,,4.0,Free Throws Made,standard
-2026-12-13,Free Throws Made,OVER,top_player_vs_soft_defense,Zion Williamson,NO,SAC,5.6,15,20.4,6,25,16.0,candidate,,,,
-2026-12-13,Free Throws Made,UNDER,bottom_player_vs_tough_defense,Buddy Hield,CHI,HOU,0.5,224,16.3,28,3,33.0,candidate,,,,
-2026-12-13,Minutes Played,OVER,top_player_vs_soft_defense,Darius Acuff Jr.,SAC,NO,36.9,1,245.0,1,30,35.0,candidate,,,,
-2026-12-13,Minutes Played,OVER,top_player_vs_soft_defense,Jayson Tatum,BOS,BKN,34.8,13,242.2,5,26,19.0,candidate,,,,
-2026-12-13,Minutes Played,OVER,top_player_vs_soft_defense,De'Andre Hunter,SAC,NO,34.4,18,245.0,1,30,18.0,candidate,,,,
-2026-12-13,Minutes Played,UNDER,bottom_player_vs_tough_defense,Patrick Williams,CHI,HOU,19.6,220,240.0,25,6,30.0,candidate,,,,
-2026-12-13,Minutes Played,UNDER,bottom_player_vs_tough_defense,Allen Graves,TOR,OKC,19.4,222,240.0,23,8,28.0,candidate,,,,
-2026-12-13,Minutes Played,UNDER,bottom_player_vs_tough_defense,Trendon Watford,NO,SAC,18.4,237,240.0,29,2,34.0,candidate,,,,
-2026-12-13,Offensive Rebounds,OVER,top_player_vs_soft_defense,Domantas Sabonis,SAC,NO,4.3,2,12.4,9,22,26.0,candidate,,4.5,Offensive Rebounds,standard
-2026-12-13,Offensive Rebounds,OVER,top_player_vs_soft_defense,Ivica Zubac,IND,DET,3.7,5,13.1,5,26,27.0,candidate,,,,
-2026-12-13,Offensive Rebounds,OVER,top_player_vs_soft_defense,Day'Ron Sharpe,BKN,BOS,3.5,7,12.4,10,21,20.0,candidate,,,,
-2026-12-13,Offensive Rebounds,OVER,top_player_vs_soft_defense,Alperen ÅengÃ¼n,HOU,CHI,3.1,13,13.2,3,28,21.0,candidate,,,,
-2026-12-13,Offensive Rebounds,UNDER,bottom_player_vs_tough_defense,Kevin Huerter,DET,IND,0.4,229,11.0,26,5,31.0,candidate,,,,
-2026-12-13,Offensive Rebounds,UNDER,bottom_player_vs_tough_defense,Isaiah Joe,DET,IND,0.3,233,11.0,26,5,31.0,candidate,,,,
-2026-12-13,Offensive Rebounds,UNDER,bottom_player_vs_tough_defense,Darius Garland,LAC,SAS,0.3,235,11.5,21,10,26.0,candidate,,,,
-2026-12-13,Offensive Rebounds,UNDER,bottom_player_vs_tough_defense,Duncan Robinson,DET,IND,0.1,242,11.0,26,5,31.0,candidate,,,,
-2026-12-13,Offensive Rebounds,UNDER,bottom_player_vs_tough_defense,Bennett Stirtz,OKC,TOR,0.1,243,10.7,27,4,32.0,candidate,,,,
-2026-12-13,Personal Fouls,OVER,top_player_vs_soft_defense,Domantas Sabonis,SAC,NO,3.3,8,23.6,2,29,27.0,candidate,,,,
-2026-12-13,Personal Fouls,UNDER,bottom_player_vs_tough_defense,Saddiq Bey,NO,SAC,1.3,230,20.1,24,7,29.0,candidate,,,,
-2026-12-13,Points,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,LAC,31.6,2,115.4,10,21,25.0,candidate,Day-To-Day,29.5,Points,standard
-2026-12-13,Points,OVER,top_player_vs_soft_defense,Jayson Tatum,BOS,BKN,26.3,7,116.9,6,25,24.0,candidate,,,,
-2026-12-13,Points,OVER,top_player_vs_soft_defense,Darius Acuff Jr.,SAC,NO,25.1,12,120.8,1,30,24.0,candidate,,25.5,Points,standard
-2026-12-13,Points,OVER,top_player_vs_soft_defense,Zion Williamson,NO,SAC,23.1,21,118.4,4,27,12.0,candidate,,23.5,Points,standard
-2026-12-13,Points,OVER,top_player_vs_soft_defense,Alperen ÅengÃ¼n,HOU,CHI,22.6,22,120.2,3,28,12.0,candidate,,,,
-2026-12-13,Points,UNDER,bottom_player_vs_tough_defense,Kris Dunn,LAC,SAS,6.5,224,106.8,27,4,32.0,candidate,,,,
-2026-12-13,Points,UNDER,bottom_player_vs_tough_defense,Kobe Sanders,LAC,SAS,6.4,225,106.8,27,4,32.0,candidate,,,,
-2026-12-13,Points,UNDER,bottom_player_vs_tough_defense,Patrick Williams,CHI,HOU,6.2,229,109.3,23,8,28.0,candidate,,5.5,Points,standard
-2026-12-13,Points,UNDER,bottom_player_vs_tough_defense,Keon Ellis,BKN,BOS,4.6,240,102.7,30,1,35.0,candidate,,,,
-2026-12-13,Pts+Asts,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,LAC,34.6,3,142.7,10,21,24.0,candidate,Day-To-Day,32.5,Pts+Asts,standard
-2026-12-13,Pts+Asts,OVER,top_player_vs_soft_defense,Jayson Tatum,BOS,BKN,33.0,6,144.1,8,23,23.0,candidate,,,,
-2026-12-13,Pts+Asts,OVER,top_player_vs_soft_defense,Darius Acuff Jr.,SAC,NO,32.0,12,148.3,2,29,23.0,candidate,,32.5,Pts+Asts,standard
-2026-12-13,Pts+Asts,OVER,top_player_vs_soft_defense,Alperen ÅengÃ¼n,HOU,CHI,30.0,18,147.8,3,28,16.0,candidate,,,,
-2026-12-13,Pts+Asts,UNDER,bottom_player_vs_tough_defense,Patrick Williams,CHI,HOU,7.6,228,134.1,23,8,28.0,candidate,,,,
-2026-12-13,Pts+Asts,UNDER,bottom_player_vs_tough_defense,Keon Ellis,BKN,BOS,6.2,238,127.4,30,1,35.0,candidate,,,,
-2026-12-13,Pts+Rebs,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,LAC,43.9,1,160.2,8,23,28.0,candidate,Day-To-Day,40.5,Pts+Rebs,standard
-2026-12-13,Pts+Rebs,OVER,top_player_vs_soft_defense,Alperen ÅengÃ¼n,HOU,CHI,31.7,11,166.0,3,28,23.0,candidate,,,,
-2026-12-13,Pts+Rebs,OVER,top_player_vs_soft_defense,Zion Williamson,NO,SAC,29.0,18,162.8,4,27,15.0,candidate,,29.5,Pts+Rebs,standard
-2026-12-13,Pts+Rebs,OVER,top_player_vs_soft_defense,Darius Acuff Jr.,SAC,NO,28.8,19,166.8,2,29,16.0,candidate,,28.5,Pts+Rebs,standard
-2026-12-13,Pts+Rebs,UNDER,bottom_player_vs_tough_defense,Isaac Okoro,CHI,HOU,9.8,222,148.4,28,3,33.0,candidate,,11.5,Pts+Rebs,standard
-2026-12-13,Pts+Rebs,UNDER,bottom_player_vs_tough_defense,Patrick Williams,CHI,HOU,9.0,232,148.4,28,3,33.0,candidate,,,,
-2026-12-13,Pts+Rebs,UNDER,bottom_player_vs_tough_defense,Kobe Sanders,LAC,SAS,8.6,236,150.7,23,8,28.0,candidate,,,,
-2026-12-13,Pts+Rebs,UNDER,bottom_player_vs_tough_defense,Keon Ellis,BKN,BOS,6.4,242,145.7,30,1,35.0,candidate,,,,
-2026-12-13,Pts+Rebs+Asts,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,LAC,46.9,2,187.5,9,22,26.0,candidate,Day-To-Day,44.5,Pts+Rebs+Asts,standard
-2026-12-13,Pts+Rebs+Asts,OVER,top_player_vs_soft_defense,Alperen ÅengÃ¼n,HOU,CHI,39.1,8,193.6,3,28,26.0,candidate,,,,
-2026-12-13,Pts+Rebs+Asts,OVER,top_player_vs_soft_defense,Darius Acuff Jr.,SAC,NO,35.7,16,194.3,2,29,19.0,candidate,,36.5,Pts+Rebs+Asts,standard
-2026-12-13,Pts+Rebs+Asts,UNDER,bottom_player_vs_tough_defense,Isaac Okoro,CHI,HOU,11.6,219,173.2,29,2,34.0,candidate,,12.5,Pts+Rebs+Asts,standard
-2026-12-13,Pts+Rebs+Asts,UNDER,bottom_player_vs_tough_defense,Kobe Sanders,LAC,SAS,10.4,233,176.3,22,9,27.0,candidate,,,,
-2026-12-13,Pts+Rebs+Asts,UNDER,bottom_player_vs_tough_defense,Patrick Williams,CHI,HOU,10.4,234,173.2,29,2,34.0,candidate,,9.5,Pts+Rebs+Asts,standard
-2026-12-13,Pts+Rebs+Asts,UNDER,bottom_player_vs_tough_defense,Keon Ellis,BKN,BOS,8.0,242,170.4,30,1,35.0,candidate,,,,
-2026-12-13,Rebounds,OVER,top_player_vs_soft_defense,Domantas Sabonis,SAC,NO,13.1,2,46.0,4,27,31.0,candidate,,12.0,Rebounds,standard
-2026-12-13,Rebounds,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,LAC,12.3,4,44.8,9,22,24.0,candidate,Day-To-Day,11.5,Rebounds,standard
-2026-12-13,Rebounds,OVER,top_player_vs_soft_defense,Ivica Zubac,IND,DET,9.9,12,46.3,3,28,22.0,candidate,,,,
-2026-12-13,Rebounds,OVER,top_player_vs_soft_defense,Alperen ÅengÃ¼n,HOU,CHI,9.1,14,45.8,5,26,18.0,candidate,,,,
-2026-12-13,Rebounds,OVER,top_player_vs_soft_defense,Ausar Thompson,DET,IND,8.3,21,45.5,6,25,10.0,candidate,,,,
-2026-12-13,Rebounds,UNDER,bottom_player_vs_tough_defense,Bennett Stirtz,OKC,TOR,1.7,238,41.5,25,6,30.0,candidate,,,,
-2026-12-13,Rebs+Asts,OVER,top_player_vs_soft_defense,Domantas Sabonis,SAC,NO,18.1,2,73.5,3,28,32.0,candidate,,17.5,Rebs+Asts,standard
-2026-12-13,Rebs+Asts,OVER,top_player_vs_soft_defense,Alperen ÅengÃ¼n,HOU,CHI,16.5,5,73.4,4,27,28.0,candidate,,,,
-2026-12-13,Rebs+Asts,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,LAC,15.3,6,72.1,8,23,23.0,candidate,Day-To-Day,14.5,Rebs+Asts,standard
-2026-12-13,Rebs+Asts,OVER,top_player_vs_soft_defense,Ausar Thompson,DET,IND,14.1,13,71.8,9,22,15.0,candidate,,,,
-2026-12-13,Rebs+Asts,UNDER,bottom_player_vs_tough_defense,Keon Ellis,BKN,BOS,3.4,235,67.7,22,9,27.0,candidate,,,,
-2026-12-13,Rebs+Asts,UNDER,bottom_player_vs_tough_defense,Bennett Stirtz,OKC,TOR,3.2,238,66.0,27,4,32.0,candidate,,,,
-2026-12-13,Steals,UNDER,bottom_player_vs_tough_defense,RJ Barrett,TOR,OKC,0.4,226,6.5,29,2,34.0,candidate,,,,
-2026-12-13,Steals,UNDER,bottom_player_vs_tough_defense,Danny Wolf,BKN,BOS,0.3,234,7.5,25,6,30.0,candidate,,,,
-2026-12-13,Steals,UNDER,bottom_player_vs_tough_defense,Noah Clowney,BKN,BOS,0.3,235,7.5,25,6,30.0,candidate,,,,
-2026-12-13,Steals,UNDER,bottom_player_vs_tough_defense,Aday Mara,OKC,TOR,0.2,239,7.3,26,5,31.0,candidate,,,,
-2026-12-13,Turnovers,OVER,top_player_vs_soft_defense,Julius Randle,BKN,BOS,3.5,7,16.5,6,25,24.0,candidate,,,,
-2026-12-13,Turnovers,OVER,top_player_vs_soft_defense,Darius Acuff Jr.,SAC,NO,3.4,8,15.8,10,21,19.0,candidate,,,,
-2026-12-13,Turnovers,OVER,top_player_vs_soft_defense,Domantas Sabonis,SAC,NO,3.1,17,15.8,10,21,10.0,candidate,,,,
-2026-12-13,Two Pointers Made,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,LAC,9.3,3,29.3,2,29,32.0,candidate,Day-To-Day,,,
-2026-12-13,Two Pointers Made,OVER,top_player_vs_soft_defense,Zion Williamson,NO,SAC,8.0,7,28.6,5,26,25.0,candidate,,8.0,Two Pointers Made,standard
-2026-12-13,Two Pointers Made,OVER,top_player_vs_soft_defense,Alperen ÅengÃ¼n,HOU,CHI,7.6,9,30.7,1,30,27.0,candidate,,,,
-2026-12-13,Two Pointers Made,OVER,top_player_vs_soft_defense,Dylan Harper,SAS,LAC,6.4,18,29.3,2,29,17.0,candidate,Day-To-Day,,,
-2026-12-13,Two Pointers Made,OVER,top_player_vs_soft_defense,Darius Acuff Jr.,SAC,NO,6.3,19,28.2,8,23,10.0,candidate,,6.0,Two Pointers Made,standard
-2026-12-13,Two Pointers Made,OVER,top_player_vs_soft_defense,Amen Thompson,HOU,CHI,6.0,24,30.7,1,30,12.0,candidate,,6.0,Two Pointers Made,standard
-2026-12-13,Two Pointers Made,UNDER,bottom_player_vs_tough_defense,Bennett Stirtz,OKC,TOR,1.1,224,26.1,24,7,29.0,candidate,,,,
-2026-12-13,Two Pointers Made,UNDER,bottom_player_vs_tough_defense,Danny Wolf,BKN,BOS,0.9,230,22.5,30,1,35.0,candidate,,,,
-2026-12-13,Two Pointers Made,UNDER,bottom_player_vs_tough_defense,Baylor Scheierman,BOS,BKN,0.8,236,26.7,21,10,26.0,candidate,,,,
-2026-12-13,Two Pointers Made,UNDER,bottom_player_vs_tough_defense,Keon Ellis,BKN,BOS,0.6,240,22.5,30,1,35.0,candidate,,,,
-2026-12-13,Two Pointers Made,UNDER,bottom_player_vs_tough_defense,Sam Hauser,BOS,BKN,0.5,241,26.7,21,10,26.0,candidate,,,,
+asof,category,side,reason,player,team,opponent,player_metric,player_rank,opp_metric_allowed,opp_soft_rank,opp_tough_rank,strength,status,core_top5,injury,line,board_category,odds_type
+2026-12-13,3-PT Attempted,OVER,top_player_vs_soft_defense,Darius Acuff Jr.,SAC,NO,9.1,9,39.8,4,27,24.0,candidate,False,,8.0,3-PT Attempted,standard
+2026-12-13,3-PT Attempted,OVER,top_player_vs_soft_defense,Michael Porter Jr.,BKN,BOS,8.4,12,41.0,3,28,22.0,candidate,False,,,,
+2026-12-13,3-PT Attempted,OVER,top_player_vs_soft_defense,Immanuel Quickley,TOR,OKC,7.7,16,43.0,1,30,20.0,candidate,False,,,,
+2026-12-13,3-PT Attempted,UNDER,bottom_player_vs_tough_defense,Amen Thompson,HOU,CHI,1.0,219,35.5,25,6,30.0,candidate,False,,,,
+2026-12-13,3-PT Attempted,UNDER,bottom_player_vs_tough_defense,Aday Mara,OKC,TOR,0.1,234,32.9,30,1,35.0,candidate,False,,,,
+2026-12-13,3-PT Attempted,UNDER,bottom_player_vs_tough_defense,Ivica Zubac,IND,DET,0.0,238,35.1,28,3,33.0,candidate,False,,,,
+2026-12-13,3-PT Made,OVER,top_player_vs_soft_defense,Duncan Robinson,DET,IND,3.4,7,14.1,6,25,24.0,candidate,False,,,,
+2026-12-13,3-PT Made,OVER,top_player_vs_soft_defense,Isaiah Joe,DET,IND,3.0,15,14.1,6,25,16.0,candidate,False,,,,
+2026-12-13,3-PT Made,OVER,top_player_vs_soft_defense,Darius Acuff Jr.,SAC,NO,2.9,17,13.8,10,21,10.0,candidate,False,,,,
+2026-12-13,3-PT Made,OVER,top_player_vs_soft_defense,Jayson Tatum,BOS,BKN,2.8,19,14.0,7,24,11.0,candidate,False,,,,
+2026-12-13,3-PT Made,OVER,top_player_vs_soft_defense,Immanuel Quickley,TOR,OKC,2.7,24,15.5,1,30,12.0,candidate,False,,,,
+2026-12-13,3-PT Made,UNDER,bottom_player_vs_tough_defense,Tre Jones,CHI,HOU,0.3,220,12.0,28,3,33.0,candidate,False,,,,
+2026-12-13,3-PT Made,UNDER,bottom_player_vs_tough_defense,Aday Mara,OKC,TOR,0.1,228,12.2,26,5,31.0,candidate,False,,,,
+2026-12-13,3-PT Made,UNDER,bottom_player_vs_tough_defense,Ivica Zubac,IND,DET,0.0,234,11.3,30,1,35.0,candidate,False,,,,
+2026-12-13,3-PT Made,UNDER,bottom_player_vs_tough_defense,Nic Claxton,CHI,HOU,0.0,240,12.0,28,3,33.0,candidate,True,,,,
+2026-12-13,Assists,OVER,top_player_vs_soft_defense,Alperen Şengün,HOU,CHI,7.4,9,27.6,7,24,21.0,candidate,False,,,,
+2026-12-13,Assists,OVER,top_player_vs_soft_defense,Darius Acuff Jr.,SAC,NO,6.9,12,27.5,8,23,17.0,candidate,False,,7.5,Assists,standard
+2026-12-13,Assists,OVER,top_player_vs_soft_defense,Stephon Castle,SAS,LAC,6.4,17,27.3,9,22,11.0,candidate,False,,8.0,Assists,standard
+2026-12-13,Assists,OVER,top_player_vs_soft_defense,Fred VanVleet,HOU,CHI,5.9,23,27.6,7,24,7.0,candidate,False,,,,
+2026-12-13,Assists,UNDER,bottom_player_vs_tough_defense,Kelly Oubre Jr.,IND,DET,1.0,224,23.5,29,2,34.0,candidate,False,,,,
+2026-12-13,Blks+Stls,UNDER,bottom_player_vs_tough_defense,Danny Wolf,BKN,BOS,0.7,227,11.8,27,4,32.0,candidate,False,,,,
+2026-12-13,Blks+Stls,UNDER,bottom_player_vs_tough_defense,Keaton Wagler,LAC,SAS,0.7,228,10.9,30,1,35.0,candidate,False,,0.5,Blks+Stls,standard
+2026-12-13,Blks+Stls,UNDER,bottom_player_vs_tough_defense,Jamison Battle,TOR,OKC,0.5,239,11.5,29,2,34.0,candidate,True,,,,
+2026-12-13,Blocked Shots,OVER,top_player_vs_soft_defense,Aday Mara,OKC,TOR,1.5,6,5.0,10,21,21.0,candidate,False,,,,
+2026-12-13,Blocked Shots,OVER,top_player_vs_soft_defense,Yves Missi,NO,SAC,1.2,17,5.2,8,23,12.0,candidate,False,,,,
+2026-12-13,Blocked Shots,OVER,top_player_vs_soft_defense,Derik Queen,NO,SAC,1.0,24,5.2,8,23,5.0,candidate,False,,,,
+2026-12-13,Blocked Shots,UNDER,bottom_player_vs_tough_defense,Keaton Wagler,LAC,SAS,0.1,226,4.0,28,3,33.0,candidate,False,,,,
+2026-12-13,Blocked Shots,UNDER,bottom_player_vs_tough_defense,Buddy Hield,CHI,HOU,0.1,227,4.0,29,2,34.0,candidate,False,,,,
+2026-12-13,Blocked Shots,UNDER,bottom_player_vs_tough_defense,Kobe Sanders,LAC,SAS,0.1,231,4.0,28,3,33.0,candidate,False,,,,
+2026-12-13,Blocked Shots,UNDER,bottom_player_vs_tough_defense,Max Strus,LAC,SAS,0.0,240,4.0,28,3,33.0,candidate,True,,,,
+2026-12-13,Defensive Rebounds,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,LAC,9.7,2,32.7,9,22,26.0,candidate,False,,9.0,Defensive Rebounds,standard
+2026-12-13,Defensive Rebounds,OVER,top_player_vs_soft_defense,Domantas Sabonis,SAC,NO,8.9,4,33.6,5,26,28.0,candidate,True,,7.5,Defensive Rebounds,standard
+2026-12-13,Defensive Rebounds,OVER,top_player_vs_soft_defense,Ivica Zubac,IND,DET,6.2,22,33.1,7,24,8.0,candidate,False,,,,
+2026-12-13,Defensive Rebounds,OVER,top_player_vs_soft_defense,Alperen Şengün,HOU,CHI,6.0,25,32.6,10,21,2.0,candidate,False,,6.5,Defensive Rebounds,standard
+2026-12-13,Defensive Rebounds,UNDER,bottom_player_vs_tough_defense,Tre Jones,CHI,HOU,1.7,220,27.6,30,1,35.0,candidate,False,,,,
+2026-12-13,Defensive Rebounds,UNDER,bottom_player_vs_tough_defense,Egor Dëmin,BKN,BOS,1.6,226,30.6,24,7,29.0,candidate,False,,,,
+2026-12-13,Defensive Rebounds,UNDER,bottom_player_vs_tough_defense,Isaac Okoro,CHI,HOU,1.5,230,27.6,30,1,35.0,candidate,False,,,,
+2026-12-13,Defensive Rebounds,UNDER,bottom_player_vs_tough_defense,Bennett Stirtz,OKC,TOR,1.5,232,30.9,21,10,26.0,candidate,False,,,,
+2026-12-13,Defensive Rebounds,UNDER,bottom_player_vs_tough_defense,Keon Ellis,BKN,BOS,1.4,234,30.6,24,7,29.0,candidate,False,,,,
+2026-12-13,FG Attempted,OVER,top_player_vs_soft_defense,Scottie Barnes,TOR,OKC,22.9,3,89.5,6,25,28.0,candidate,False,,,,
+2026-12-13,FG Attempted,OVER,top_player_vs_soft_defense,RJ Barrett,TOR,OKC,16.8,21,89.5,6,25,10.0,candidate,False,,,,
+2026-12-13,FG Attempted,UNDER,bottom_player_vs_tough_defense,Yves Missi,NO,SAC,4.9,227,87.0,21,10,26.0,candidate,False,,,,
+2026-12-13,FG Attempted,UNDER,bottom_player_vs_tough_defense,Baylor Scheierman,BOS,BKN,4.9,228,85.9,24,7,29.0,candidate,False,,,,
+2026-12-13,FG Attempted,UNDER,bottom_player_vs_tough_defense,Keon Ellis,BKN,BOS,4.4,237,84.6,27,4,32.0,candidate,False,,,,
+2026-12-13,FG Attempted,UNDER,bottom_player_vs_tough_defense,Trendon Watford,NO,SAC,3.3,242,87.0,21,10,26.0,candidate,False,,,,
+2026-12-13,FG Attempted,UNDER,bottom_player_vs_tough_defense,Mitchell Robinson,BOS,BKN,3.2,243,85.9,24,7,29.0,candidate,False,,,,
+2026-12-13,FG Made,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,LAC,11.6,2,42.3,4,27,31.0,candidate,True,,,,
+2026-12-13,FG Made,OVER,top_player_vs_soft_defense,Darius Acuff Jr.,SAC,NO,9.3,8,42.0,8,23,21.0,candidate,False,,9.0,FG Made,standard
+2026-12-13,FG Made,OVER,top_player_vs_soft_defense,Alperen Şengün,HOU,CHI,8.5,17,43.5,1,30,19.0,candidate,False,,8.5,FG Made,standard
+2026-12-13,FG Made,OVER,top_player_vs_soft_defense,Zion Williamson,NO,SAC,8.5,18,42.2,6,25,13.0,candidate,False,,8.5,FG Made,standard
+2026-12-13,FG Made,UNDER,bottom_player_vs_tough_defense,Allen Graves,TOR,OKC,2.3,227,39.1,22,9,27.0,candidate,False,,,,
+2026-12-13,FG Made,UNDER,bottom_player_vs_tough_defense,Kobe Sanders,LAC,SAS,2.1,232,39.5,21,10,26.0,candidate,False,,,,
+2026-12-13,FG Made,UNDER,bottom_player_vs_tough_defense,Keon Ellis,BKN,BOS,1.5,242,35.9,30,1,35.0,candidate,True,,,,
+2026-12-13,Fantasy Score,OVER,top_player_vs_soft_defense,Jayson Tatum,BOS,BKN,46.79,9,232.96,9,22,19.0,candidate,False,,,,
+2026-12-13,Fantasy Score,OVER,top_player_vs_soft_defense,Alperen Şengün,HOU,CHI,46.62,10,243.56,3,28,24.0,candidate,False,,46.0,Fantasy Score,standard
+2026-12-13,Fantasy Score,OVER,top_player_vs_soft_defense,Zion Williamson,NO,SAC,40.13,21,238.53,4,27,12.0,candidate,False,,37.5,Fantasy Score,standard
+2026-12-13,Fantasy Score,OVER,top_player_vs_soft_defense,Darius Acuff Jr.,SAC,NO,39.79,22,244.35,2,29,13.0,candidate,False,,42.5,Fantasy Score,standard
+2026-12-13,Fantasy Score,UNDER,bottom_player_vs_tough_defense,Jamison Battle,TOR,OKC,14.42,226,223.12,21,10,26.0,candidate,False,,,,
+2026-12-13,Fantasy Score,UNDER,bottom_player_vs_tough_defense,Patrick Williams,CHI,HOU,14.26,228,216.62,28,3,33.0,candidate,False,,,,
+2026-12-13,Fantasy Score,UNDER,bottom_player_vs_tough_defense,Kobe Sanders,LAC,SAS,13.14,234,216.38,29,2,34.0,candidate,False,,,,
+2026-12-13,Fantasy Score,UNDER,bottom_player_vs_tough_defense,Keon Ellis,BKN,BOS,12.56,238,210.25,30,1,35.0,candidate,False,,,,
+2026-12-13,Free Throws Attempted,OVER,top_player_vs_soft_defense,Jayson Tatum,BOS,BKN,7.8,6,26.7,5,26,26.0,candidate,False,,,,
+2026-12-13,Free Throws Attempted,OVER,top_player_vs_soft_defense,Shai Gilgeous-Alexander,OKC,TOR,7.7,7,28.4,3,28,27.0,candidate,False,,,,
+2026-12-13,Free Throws Attempted,OVER,top_player_vs_soft_defense,Zion Williamson,NO,SAC,7.6,8,26.3,6,25,23.0,candidate,False,,7.5,Free Throws Attempted,standard
+2026-12-13,Free Throws Attempted,OVER,top_player_vs_soft_defense,Kevin Durant,HOU,CHI,6.5,17,25.9,7,24,13.0,candidate,False,,4.5,Free Throws Attempted,standard
+2026-12-13,Free Throws Attempted,OVER,top_player_vs_soft_defense,Alperen Şengün,HOU,CHI,6.3,20,25.9,7,24,10.0,candidate,False,,,,
+2026-12-13,Free Throws Attempted,UNDER,bottom_player_vs_tough_defense,Jamison Battle,TOR,OKC,0.7,225,21.2,27,4,32.0,candidate,False,,,,
+2026-12-13,Free Throws Attempted,UNDER,bottom_player_vs_tough_defense,Patrick Williams,CHI,HOU,0.7,228,21.3,26,5,31.0,candidate,False,,,,
+2026-12-13,Free Throws Attempted,UNDER,bottom_player_vs_tough_defense,Buddy Hield,CHI,HOU,0.6,232,21.3,26,5,31.0,candidate,False,,0.5,Free Throws Attempted,standard
+2026-12-13,Free Throws Made,OVER,top_player_vs_soft_defense,Jayson Tatum,BOS,BKN,6.5,6,21.3,5,26,26.0,candidate,False,,,,
+2026-12-13,Free Throws Made,OVER,top_player_vs_soft_defense,Shai Gilgeous-Alexander,OKC,TOR,6.5,7,23.0,2,29,28.0,candidate,False,,,,
+2026-12-13,Free Throws Made,OVER,top_player_vs_soft_defense,Kevin Durant,HOU,CHI,5.7,13,20.3,7,24,17.0,candidate,False,,4.0,Free Throws Made,standard
+2026-12-13,Free Throws Made,OVER,top_player_vs_soft_defense,Zion Williamson,NO,SAC,5.6,15,20.4,6,25,16.0,candidate,False,,,,
+2026-12-13,Free Throws Made,UNDER,bottom_player_vs_tough_defense,Buddy Hield,CHI,HOU,0.5,224,16.3,28,3,33.0,candidate,False,,,,
+2026-12-13,Minutes Played,OVER,top_player_vs_soft_defense,Darius Acuff Jr.,SAC,NO,36.9,1,245.0,1,30,35.0,candidate,True,,,,
+2026-12-13,Minutes Played,OVER,top_player_vs_soft_defense,Jayson Tatum,BOS,BKN,34.8,13,242.2,5,26,19.0,candidate,False,,,,
+2026-12-13,Minutes Played,OVER,top_player_vs_soft_defense,De'Andre Hunter,SAC,NO,34.4,18,245.0,1,30,18.0,candidate,False,,,,
+2026-12-13,Minutes Played,UNDER,bottom_player_vs_tough_defense,Patrick Williams,CHI,HOU,19.6,220,240.0,25,6,30.0,candidate,False,,,,
+2026-12-13,Minutes Played,UNDER,bottom_player_vs_tough_defense,Allen Graves,TOR,OKC,19.4,222,240.0,23,8,28.0,candidate,False,,,,
+2026-12-13,Minutes Played,UNDER,bottom_player_vs_tough_defense,Trendon Watford,NO,SAC,18.4,237,240.0,29,2,34.0,candidate,False,,,,
+2026-12-13,Offensive Rebounds,OVER,top_player_vs_soft_defense,Domantas Sabonis,SAC,NO,4.3,2,12.4,9,22,26.0,candidate,False,,4.5,Offensive Rebounds,standard
+2026-12-13,Offensive Rebounds,OVER,top_player_vs_soft_defense,Ivica Zubac,IND,DET,3.7,5,13.1,5,26,27.0,candidate,True,,,,
+2026-12-13,Offensive Rebounds,OVER,top_player_vs_soft_defense,Day'Ron Sharpe,BKN,BOS,3.5,7,12.4,10,21,20.0,candidate,False,,,,
+2026-12-13,Offensive Rebounds,OVER,top_player_vs_soft_defense,Alperen Şengün,HOU,CHI,3.1,13,13.2,3,28,21.0,candidate,False,,3.0,Offensive Rebounds,standard
+2026-12-13,Offensive Rebounds,UNDER,bottom_player_vs_tough_defense,Kevin Huerter,DET,IND,0.4,229,11.0,26,5,31.0,candidate,False,,,,
+2026-12-13,Offensive Rebounds,UNDER,bottom_player_vs_tough_defense,Isaiah Joe,DET,IND,0.3,233,11.0,26,5,31.0,candidate,False,,,,
+2026-12-13,Offensive Rebounds,UNDER,bottom_player_vs_tough_defense,Darius Garland,LAC,SAS,0.3,235,11.5,21,10,26.0,candidate,False,,,,
+2026-12-13,Offensive Rebounds,UNDER,bottom_player_vs_tough_defense,Duncan Robinson,DET,IND,0.1,242,11.0,26,5,31.0,candidate,True,,,,
+2026-12-13,Offensive Rebounds,UNDER,bottom_player_vs_tough_defense,Bennett Stirtz,OKC,TOR,0.1,243,10.7,27,4,32.0,candidate,True,,,,
+2026-12-13,Personal Fouls,OVER,top_player_vs_soft_defense,Domantas Sabonis,SAC,NO,3.3,8,23.6,2,29,27.0,candidate,False,,,,
+2026-12-13,Personal Fouls,UNDER,bottom_player_vs_tough_defense,Saddiq Bey,NO,SAC,1.3,230,20.1,24,7,29.0,candidate,False,,,,
+2026-12-13,Points,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,LAC,31.6,2,115.4,10,21,25.0,candidate,False,,29.5,Points,standard
+2026-12-13,Points,OVER,top_player_vs_soft_defense,Jayson Tatum,BOS,BKN,26.3,7,116.9,6,25,24.0,candidate,False,,,,
+2026-12-13,Points,OVER,top_player_vs_soft_defense,Darius Acuff Jr.,SAC,NO,25.1,12,120.8,1,30,24.0,candidate,False,,25.5,Points,standard
+2026-12-13,Points,OVER,top_player_vs_soft_defense,Zion Williamson,NO,SAC,23.1,21,118.4,4,27,12.0,candidate,False,,23.5,Points,standard
+2026-12-13,Points,OVER,top_player_vs_soft_defense,Alperen Şengün,HOU,CHI,22.6,22,120.2,3,28,12.0,candidate,False,,21.5,Points,standard
+2026-12-13,Points,UNDER,bottom_player_vs_tough_defense,Kris Dunn,LAC,SAS,6.5,224,106.8,27,4,32.0,candidate,False,,,,
+2026-12-13,Points,UNDER,bottom_player_vs_tough_defense,Kobe Sanders,LAC,SAS,6.4,225,106.8,27,4,32.0,candidate,False,,,,
+2026-12-13,Points,UNDER,bottom_player_vs_tough_defense,Patrick Williams,CHI,HOU,6.2,229,109.3,23,8,28.0,candidate,False,,5.5,Points,standard
+2026-12-13,Points,UNDER,bottom_player_vs_tough_defense,Keon Ellis,BKN,BOS,4.6,240,102.7,30,1,35.0,candidate,True,,,,
+2026-12-13,Pts+Asts,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,LAC,34.6,3,142.7,10,21,24.0,candidate,False,,32.5,Pts+Asts,standard
+2026-12-13,Pts+Asts,OVER,top_player_vs_soft_defense,Jayson Tatum,BOS,BKN,33.0,6,144.1,8,23,23.0,candidate,False,,,,
+2026-12-13,Pts+Asts,OVER,top_player_vs_soft_defense,Darius Acuff Jr.,SAC,NO,32.0,12,148.3,2,29,23.0,candidate,False,,32.5,Pts+Asts,standard
+2026-12-13,Pts+Asts,OVER,top_player_vs_soft_defense,Alperen Şengün,HOU,CHI,30.0,18,147.8,3,28,16.0,candidate,False,,28.5,Pts+Asts,standard
+2026-12-13,Pts+Asts,UNDER,bottom_player_vs_tough_defense,Patrick Williams,CHI,HOU,7.6,228,134.1,23,8,28.0,candidate,False,,,,
+2026-12-13,Pts+Asts,UNDER,bottom_player_vs_tough_defense,Keon Ellis,BKN,BOS,6.2,238,127.4,30,1,35.0,candidate,False,,,,
+2026-12-13,Pts+Rebs,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,LAC,43.9,1,160.2,8,23,28.0,candidate,False,,40.5,Pts+Rebs,standard
+2026-12-13,Pts+Rebs,OVER,top_player_vs_soft_defense,Alperen Şengün,HOU,CHI,31.7,11,166.0,3,28,23.0,candidate,False,,30.5,Pts+Rebs,standard
+2026-12-13,Pts+Rebs,OVER,top_player_vs_soft_defense,Zion Williamson,NO,SAC,29.0,18,162.8,4,27,15.0,candidate,False,,29.5,Pts+Rebs,standard
+2026-12-13,Pts+Rebs,OVER,top_player_vs_soft_defense,Darius Acuff Jr.,SAC,NO,28.8,19,166.8,2,29,16.0,candidate,False,,28.5,Pts+Rebs,standard
+2026-12-13,Pts+Rebs,UNDER,bottom_player_vs_tough_defense,Isaac Okoro,CHI,HOU,9.8,222,148.4,28,3,33.0,candidate,False,,11.5,Pts+Rebs,standard
+2026-12-13,Pts+Rebs,UNDER,bottom_player_vs_tough_defense,Patrick Williams,CHI,HOU,9.0,232,148.4,28,3,33.0,candidate,False,,,,
+2026-12-13,Pts+Rebs,UNDER,bottom_player_vs_tough_defense,Kobe Sanders,LAC,SAS,8.6,236,150.7,23,8,28.0,candidate,False,,,,
+2026-12-13,Pts+Rebs,UNDER,bottom_player_vs_tough_defense,Keon Ellis,BKN,BOS,6.4,242,145.7,30,1,35.0,candidate,True,,,,
+2026-12-13,Pts+Rebs+Asts,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,LAC,46.9,2,187.5,9,22,26.0,candidate,False,,44.5,Pts+Rebs+Asts,standard
+2026-12-13,Pts+Rebs+Asts,OVER,top_player_vs_soft_defense,Alperen Şengün,HOU,CHI,39.1,8,193.6,3,28,26.0,candidate,False,,37.5,Pts+Rebs+Asts,standard
+2026-12-13,Pts+Rebs+Asts,OVER,top_player_vs_soft_defense,Darius Acuff Jr.,SAC,NO,35.7,16,194.3,2,29,19.0,candidate,False,,36.5,Pts+Rebs+Asts,standard
+2026-12-13,Pts+Rebs+Asts,UNDER,bottom_player_vs_tough_defense,Isaac Okoro,CHI,HOU,11.6,219,173.2,29,2,34.0,candidate,False,,12.5,Pts+Rebs+Asts,standard
+2026-12-13,Pts+Rebs+Asts,UNDER,bottom_player_vs_tough_defense,Kobe Sanders,LAC,SAS,10.4,233,176.3,22,9,27.0,candidate,False,,,,
+2026-12-13,Pts+Rebs+Asts,UNDER,bottom_player_vs_tough_defense,Patrick Williams,CHI,HOU,10.4,234,173.2,29,2,34.0,candidate,False,,9.5,Pts+Rebs+Asts,standard
+2026-12-13,Pts+Rebs+Asts,UNDER,bottom_player_vs_tough_defense,Keon Ellis,BKN,BOS,8.0,242,170.4,30,1,35.0,candidate,True,,,,
+2026-12-13,Rebounds,OVER,top_player_vs_soft_defense,Domantas Sabonis,SAC,NO,13.1,2,46.0,4,27,31.0,candidate,True,,12.0,Rebounds,standard
+2026-12-13,Rebounds,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,LAC,12.3,4,44.8,9,22,24.0,candidate,False,,11.5,Rebounds,standard
+2026-12-13,Rebounds,OVER,top_player_vs_soft_defense,Ivica Zubac,IND,DET,9.9,12,46.3,3,28,22.0,candidate,False,,,,
+2026-12-13,Rebounds,OVER,top_player_vs_soft_defense,Alperen Şengün,HOU,CHI,9.1,14,45.8,5,26,18.0,candidate,False,,9.5,Rebounds,standard
+2026-12-13,Rebounds,OVER,top_player_vs_soft_defense,Ausar Thompson,DET,IND,8.3,21,45.5,6,25,10.0,candidate,False,,,,
+2026-12-13,Rebounds,UNDER,bottom_player_vs_tough_defense,Bennett Stirtz,OKC,TOR,1.7,238,41.5,25,6,30.0,candidate,False,,,,
+2026-12-13,Rebs+Asts,OVER,top_player_vs_soft_defense,Domantas Sabonis,SAC,NO,18.1,2,73.5,3,28,32.0,candidate,True,,17.5,Rebs+Asts,standard
+2026-12-13,Rebs+Asts,OVER,top_player_vs_soft_defense,Alperen Şengün,HOU,CHI,16.5,5,73.4,4,27,28.0,candidate,True,,16.0,Rebs+Asts,standard
+2026-12-13,Rebs+Asts,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,LAC,15.3,6,72.1,8,23,23.0,candidate,False,,14.5,Rebs+Asts,standard
+2026-12-13,Rebs+Asts,OVER,top_player_vs_soft_defense,Ausar Thompson,DET,IND,14.1,13,71.8,9,22,15.0,candidate,False,,,,
+2026-12-13,Rebs+Asts,UNDER,bottom_player_vs_tough_defense,Keon Ellis,BKN,BOS,3.4,235,67.7,22,9,27.0,candidate,False,,,,
+2026-12-13,Rebs+Asts,UNDER,bottom_player_vs_tough_defense,Bennett Stirtz,OKC,TOR,3.2,238,66.0,27,4,32.0,candidate,False,,,,
+2026-12-13,Steals,UNDER,bottom_player_vs_tough_defense,RJ Barrett,TOR,OKC,0.4,226,6.5,29,2,34.0,candidate,False,,,,
+2026-12-13,Steals,UNDER,bottom_player_vs_tough_defense,Danny Wolf,BKN,BOS,0.3,234,7.5,25,6,30.0,candidate,False,,,,
+2026-12-13,Steals,UNDER,bottom_player_vs_tough_defense,Noah Clowney,BKN,BOS,0.3,235,7.5,25,6,30.0,candidate,False,,,,
+2026-12-13,Steals,UNDER,bottom_player_vs_tough_defense,Aday Mara,OKC,TOR,0.2,239,7.3,26,5,31.0,candidate,True,,,,
+2026-12-13,Turnovers,OVER,top_player_vs_soft_defense,Julius Randle,BKN,BOS,3.5,7,16.5,6,25,24.0,candidate,False,,,,
+2026-12-13,Turnovers,OVER,top_player_vs_soft_defense,Darius Acuff Jr.,SAC,NO,3.4,8,15.8,10,21,19.0,candidate,False,,,,
+2026-12-13,Turnovers,OVER,top_player_vs_soft_defense,Domantas Sabonis,SAC,NO,3.1,17,15.8,10,21,10.0,candidate,False,,,,
+2026-12-13,Two Pointers Made,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,LAC,9.3,3,29.3,2,29,32.0,candidate,True,,,,
+2026-12-13,Two Pointers Made,OVER,top_player_vs_soft_defense,Zion Williamson,NO,SAC,8.0,7,28.6,5,26,25.0,candidate,False,,8.0,Two Pointers Made,standard
+2026-12-13,Two Pointers Made,OVER,top_player_vs_soft_defense,Alperen Şengün,HOU,CHI,7.6,9,30.7,1,30,27.0,candidate,False,,8.0,Two Pointers Made,standard
+2026-12-13,Two Pointers Made,OVER,top_player_vs_soft_defense,Darius Acuff Jr.,SAC,NO,6.3,19,28.2,8,23,10.0,candidate,False,,6.0,Two Pointers Made,standard
+2026-12-13,Two Pointers Made,OVER,top_player_vs_soft_defense,Amen Thompson,HOU,CHI,6.0,24,30.7,1,30,12.0,candidate,False,,6.0,Two Pointers Made,standard
+2026-12-13,Two Pointers Made,UNDER,bottom_player_vs_tough_defense,Bennett Stirtz,OKC,TOR,1.1,224,26.1,24,7,29.0,candidate,False,,,,
+2026-12-13,Two Pointers Made,UNDER,bottom_player_vs_tough_defense,Danny Wolf,BKN,BOS,0.9,230,22.5,30,1,35.0,candidate,False,,,,
+2026-12-13,Two Pointers Made,UNDER,bottom_player_vs_tough_defense,Baylor Scheierman,BOS,BKN,0.8,236,26.7,21,10,26.0,candidate,False,,,,
+2026-12-13,Two Pointers Made,UNDER,bottom_player_vs_tough_defense,Keon Ellis,BKN,BOS,0.6,240,22.5,30,1,35.0,candidate,True,,,,
+2026-12-13,Two Pointers Made,UNDER,bottom_player_vs_tough_defense,Sam Hauser,BOS,BKN,0.5,241,26.7,21,10,26.0,candidate,False,,,,
