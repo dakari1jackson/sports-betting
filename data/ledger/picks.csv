@@ -178,3 +178,44 @@ pick_id,asof,recorded_at_et,player,team,opponent,category,side,line,player_metri
 20261213-148,2026-12-13,2026-12-13 21:02:10 EST,Baylor Scheierman,BOS,BKN,Two Pointers Made,UNDER,,0.8,236,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,1.0,HIT,False
 20261213-149,2026-12-13,2026-12-13 21:02:10 EST,Keon Ellis,BKN,BOS,Two Pointers Made,UNDER,,0.6,240,30,1,35.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,0.5,HIT,True
 20261213-150,2026-12-13,2026-12-13 21:02:10 EST,Sam Hauser,BOS,BKN,Two Pointers Made,UNDER,,0.5,241,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,1.0,OPEN,,0.5,MISS,False
+20261215-001,2026-12-15,2026-12-15 07:37:10 EST,Toumani Camara,POR,DEN,3-PT Attempted,OVER,8.5,7.1,24,8,23,5.0,top_player_vs_soft_defense,0.0,False,,OPEN,injury: Day-To-Day,,,False
+20261215-002,2026-12-15,2026-12-15 07:37:10 EST,DeMar DeRozan,DEN,POR,3-PT Attempted,UNDER,,1.1,221,24,7,29.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261215-003,2026-12-15,2026-12-15 07:37:10 EST,Jarrett Allen,CLE,SAS,3-PT Attempted,UNDER,,0.2,233,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261215-004,2026-12-15,2026-12-15 07:37:10 EST,Toumani Camara,POR,DEN,3-PT Made,OVER,,2.6,24,5,26,8.0,top_player_vs_soft_defense,0.0,False,,OPEN,injury: Day-To-Day,,,False
+20261215-005,2026-12-15,2026-12-15 07:37:10 EST,Jarrett Allen,CLE,SAS,3-PT Made,UNDER,,0.1,229,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261215-006,2026-12-15,2026-12-15 07:37:10 EST,DeMar DeRozan,DEN,POR,3-PT Made,UNDER,,0.1,230,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261215-007,2026-12-15,2026-12-15 07:37:10 EST,Stephon Castle,SAS,CLE,Assists,OVER,7.5,6.4,17,4,27,16.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261215-008,2026-12-15,2026-12-15 07:37:10 EST,Deni Avdija,POR,DEN,Assists,OVER,6.5,6.2,20,1,30,16.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261215-009,2026-12-15,2026-12-15 07:37:10 EST,Nikola Jokić,DEN,POR,Blks+Stls,OVER,,2.3,20,9,22,8.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261215-010,2026-12-15,2026-12-15 07:37:10 EST,Jamal Murray,DEN,POR,Blks+Stls,OVER,,2.3,23,9,22,5.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261215-011,2026-12-15,2026-12-15 07:37:10 EST,Tyrese Proctor,CLE,SAS,Blks+Stls,UNDER,,0.4,245,30,1,35.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,True
+20261215-012,2026-12-15,2026-12-15 07:37:10 EST,Tyrese Proctor,CLE,SAS,Blocked Shots,UNDER,,0.1,235,30,1,35.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261215-013,2026-12-15,2026-12-15 07:37:10 EST,Victor Wembanyama,SAS,CLE,FG Attempted,OVER,23.5,22.1,5,8,23,24.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261215-014,2026-12-15,2026-12-15 07:37:10 EST,Donovan Mitchell,CLE,SAS,FG Attempted,OVER,,18.9,9,5,26,23.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261215-015,2026-12-15,2026-12-15 07:37:10 EST,Victor Wembanyama,SAS,CLE,FG Made,OVER,11.5,11.8,1,7,24,29.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261215-016,2026-12-15,2026-12-15 07:37:10 EST,Deni Avdija,POR,DEN,FG Made,OVER,8.5,8.0,23,2,29,12.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261215-017,2026-12-15,2026-12-15 07:37:10 EST,Victor Wembanyama,SAS,CLE,Fantasy Score,OVER,64.0,65.43,1,6,25,30.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261215-018,2026-12-15,2026-12-15 07:37:10 EST,Deni Avdija,POR,DEN,Fantasy Score,OVER,44.5,43.26,15,8,23,14.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261215-019,2026-12-15,2026-12-15 07:37:10 EST,Tyrese Proctor,CLE,SAS,Fantasy Score,UNDER,,14.64,227,29,2,34.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261215-020,2026-12-15,2026-12-15 07:37:10 EST,Jamal Murray,DEN,POR,Free Throws Attempted,OVER,5.0,5.9,25,4,27,8.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261215-021,2026-12-15,2026-12-15 07:37:10 EST,Meleek Thomas,CLE,SAS,Free Throws Attempted,UNDER,,0.5,240,30,1,35.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261215-022,2026-12-15,2026-12-15 07:37:10 EST,Victor Wembanyama,SAS,CLE,Free Throws Made,OVER,,6.3,8,9,22,20.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261215-023,2026-12-15,2026-12-15 07:37:10 EST,Jamal Murray,DEN,POR,Free Throws Made,OVER,4.5,5.3,18,4,27,15.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261215-024,2026-12-15,2026-12-15 07:37:10 EST,Tyrese Proctor,CLE,SAS,Free Throws Made,UNDER,,0.6,221,30,1,35.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261215-025,2026-12-15,2026-12-15 07:37:10 EST,Meleek Thomas,CLE,SAS,Free Throws Made,UNDER,,0.4,235,30,1,35.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261215-026,2026-12-15,2026-12-15 07:37:10 EST,Donovan Clingan,POR,DEN,Offensive Rebounds,OVER,4.5,4.0,5,9,22,23.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261215-027,2026-12-15,2026-12-15 07:37:10 EST,Victor Wembanyama,SAS,CLE,Points,OVER,31.5,32.2,2,5,26,30.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,True
+20261215-028,2026-12-15,2026-12-15 07:37:10 EST,Deni Avdija,POR,DEN,Points,OVER,25.5,24.0,19,8,23,10.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261215-029,2026-12-15,2026-12-15 07:37:10 EST,Victor Wembanyama,SAS,CLE,Pts+Asts,OVER,35.5,35.5,3,4,27,30.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,True
+20261215-030,2026-12-15,2026-12-15 07:37:10 EST,Deni Avdija,POR,DEN,Pts+Asts,OVER,32.5,30.2,16,5,26,16.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261215-031,2026-12-15,2026-12-15 07:37:10 EST,Victor Wembanyama,SAS,CLE,Pts+Rebs,OVER,45.5,44.6,1,6,25,30.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261215-032,2026-12-15,2026-12-15 07:37:10 EST,Deni Avdija,POR,DEN,Pts+Rebs,OVER,33.5,31.3,14,9,22,14.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261215-033,2026-12-15,2026-12-15 07:37:10 EST,Victor Wembanyama,SAS,CLE,Pts+Rebs+Asts,OVER,48.5,47.9,2,5,26,30.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,True
+20261215-034,2026-12-15,2026-12-15 07:37:10 EST,Deni Avdija,POR,DEN,Pts+Rebs+Asts,OVER,40.5,37.5,14,7,24,16.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261215-035,2026-12-15,2026-12-15 07:37:10 EST,Victor Wembanyama,SAS,CLE,Rebs+Asts,OVER,16.5,15.7,7,7,24,23.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261215-036,2026-12-15,2026-12-15 07:37:10 EST,Deni Avdija,POR,DEN,Rebs+Asts,OVER,14.5,13.5,20,3,28,14.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261215-037,2026-12-15,2026-12-15 07:37:10 EST,Donovan Clingan,POR,DEN,Rebs+Asts,OVER,14.5,13.4,22,3,28,12.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261215-038,2026-12-15,2026-12-15 07:37:10 EST,Christian Braun,DEN,POR,Steals,OVER,,1.7,9,3,28,25.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261215-039,2026-12-15,2026-12-15 07:37:10 EST,Nikola Jokić,DEN,POR,Steals,OVER,,1.5,18,3,28,16.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261215-040,2026-12-15,2026-12-15 07:37:10 EST,Donovan Clingan,POR,DEN,Steals,UNDER,0.5,0.5,224,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261215-041,2026-12-15,2026-12-15 07:37:10 EST,Tyrese Proctor,CLE,SAS,Steals,UNDER,,0.3,240,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
