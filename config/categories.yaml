@@ -1,0 +1,130 @@
+# PrizePicks-style NBA categories we can rank + mismatch-test.
+# player_stat: column(s) on player per-game table (sum if list)
+# team_opp_stat: column on team opponent per-game table (what opponents average vs that team)
+# higher_opp_is_softer: true means high opp value = soft matchup for overs
+
+defaults:
+  # Research window: collect more candidates before tightening.
+  top_n_players: 25
+  bottom_n_players: 25
+  soft_n_teams: 10
+  tough_n_teams: 10
+  min_games: 8
+  min_minutes: 18.0
+
+categories:
+  Points:
+    player_stat: PTS
+    team_opp_stat: PTS
+    prizepicks_names: [Points, Pts]
+
+  Rebounds:
+    player_stat: TRB
+    team_opp_stat: TRB
+    prizepicks_names: [Rebounds, Rebs]
+
+  Assists:
+    player_stat: AST
+    team_opp_stat: AST
+    prizepicks_names: [Assists, Asts]
+
+  3-PT Made:
+    player_stat: 3P
+    team_opp_stat: 3P
+    prizepicks_names: ["3-PT Made", "3PT Made", "3PM", "3-Pointers Made"]
+
+  Blocked Shots:
+    player_stat: BLK
+    team_opp_stat: BLK
+    prizepicks_names: [Blocked Shots, Blocks, Blks]
+
+  Steals:
+    player_stat: STL
+    team_opp_stat: STL
+    prizepicks_names: [Steals, Stls]
+
+  Turnovers:
+    player_stat: TOV
+    team_opp_stat: TOV
+    prizepicks_names: [Turnovers, TO]
+
+  Offensive Rebounds:
+    player_stat: ORB
+    team_opp_stat: ORB
+    prizepicks_names: [Offensive Rebounds, OREB, ORB]
+
+  Defensive Rebounds:
+    player_stat: DRB
+    team_opp_stat: DRB
+    prizepicks_names: [Defensive Rebounds, DREB, DRB]
+
+  Free Throws Made:
+    player_stat: FT
+    team_opp_stat: FT
+    prizepicks_names: [Free Throws Made, FTM]
+
+  Free Throws Attempted:
+    player_stat: FTA
+    team_opp_stat: FTA
+    prizepicks_names: [Free Throws Attempted, FTA]
+
+  FG Attempted:
+    player_stat: FGA
+    team_opp_stat: FGA
+    prizepicks_names: [FG Attempted, FGA]
+
+  FG Made:
+    player_stat: FG
+    team_opp_stat: FG
+    prizepicks_names: [FG Made, FGM]
+
+  Two Pointers Made:
+    player_stat: 2P
+    team_opp_stat: 2P
+    prizepicks_names: [Two Pointers Made, 2PM, "2-PT Made"]
+
+  3-PT Attempted:
+    player_stat: 3PA
+    team_opp_stat: 3PA
+    prizepicks_names: ["3-PT Attempted", "3PA", "3-Pointers Attempted"]
+
+  Personal Fouls:
+    player_stat: PF
+    team_opp_stat: PF
+    prizepicks_names: [Personal Fouls, Fouls, PF]
+
+  Minutes Played:
+    player_stat: MP
+    team_opp_stat: MP
+    prizepicks_names: [Minutes Played, Minutes, Mins]
+
+  Pts+Rebs:
+    player_stat: [PTS, TRB]
+    team_opp_stat: [PTS, TRB]
+    prizepicks_names: [Pts+Rebs, Points+Rebounds, PR]
+
+  Pts+Asts:
+    player_stat: [PTS, AST]
+    team_opp_stat: [PTS, AST]
+    prizepicks_names: [Pts+Asts, Points+Assists, PA]
+
+  Rebs+Asts:
+    player_stat: [TRB, AST]
+    team_opp_stat: [TRB, AST]
+    prizepicks_names: [Rebs+Asts, Rebounds+Assists, RA]
+
+  Blks+Stls:
+    player_stat: [BLK, STL]
+    team_opp_stat: [BLK, STL]
+    prizepicks_names: [Blks+Stls, Blocks+Steals, Stocks]
+
+  Pts+Rebs+Asts:
+    player_stat: [PTS, TRB, AST]
+    team_opp_stat: [PTS, TRB, AST]
+    prizepicks_names: [Pts+Rebs+Asts, PRA]
+
+  Fantasy Score:
+    # PrizePicks NBA fantasy: PTS*1 + REB*1.2 + AST*1.5 + BLK*3 + STL*3 + TOV*-1
+    player_formula: "PTS + 1.2*TRB + 1.5*AST + 3*BLK + 3*STL - TOV"
+    team_opp_formula: "PTS + 1.2*TRB + 1.5*AST + 3*BLK + 3*STL - TOV"
+    prizepicks_names: [Fantasy Score, Fantasy]

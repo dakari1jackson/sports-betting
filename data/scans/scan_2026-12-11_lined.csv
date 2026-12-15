@@ -1,0 +1,6 @@
+asof,category,side,reason,player,team,opponent,player_metric,player_rank,opp_metric_allowed,opp_soft_rank,opp_tough_rank,strength,status,line,board_category,odds_type
+2026-12-11,FG Attempted,OVER,top_player_vs_soft_defense,Jayson Tatum,BOS,SAS,19.8,7,89.7,6,25,24.0,candidate,19.0,FG Attempted,standard
+2026-12-11,Points,UNDER,bottom_player_vs_tough_defense,Baylor Scheierman,BOS,SAS,5.8,230,106.8,26,5,31.0,candidate,4.5,Points,standard
+2026-12-11,Points,UNDER,bottom_player_vs_tough_defense,Mitchell Robinson,BOS,SAS,5.0,234,106.8,26,5,31.0,candidate,4.5,Points,standard
+2026-12-11,Pts+Rebs,UNDER,bottom_player_vs_tough_defense,Baylor Scheierman,BOS,SAS,9.4,226,150.7,23,8,28.0,candidate,7.0,Pts+Rebs,standard
+2026-12-11,Turnovers,UNDER,bottom_player_vs_tough_defense,Mitchell Robinson,BOS,SAS,0.8,216,14.2,21,10,26.0,candidate,0.5,Turnovers,standard
