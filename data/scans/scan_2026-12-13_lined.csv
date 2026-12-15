@@ -1,0 +1,48 @@
+asof,category,side,reason,player,team,opponent,player_metric,player_rank,opp_metric_allowed,opp_soft_rank,opp_tough_rank,strength,status,core_top5,injury,line,board_category,odds_type
+2026-12-13,3-PT Attempted,OVER,top_player_vs_soft_defense,Darius Acuff Jr.,SAC,NO,9.1,9,39.8,4,27,24.0,candidate,False,,8.0,3-PT Attempted,standard
+2026-12-13,Assists,OVER,top_player_vs_soft_defense,Darius Acuff Jr.,SAC,NO,6.9,12,27.5,8,23,17.0,candidate,False,,7.5,Assists,standard
+2026-12-13,Assists,OVER,top_player_vs_soft_defense,Stephon Castle,SAS,LAC,6.4,17,27.3,9,22,11.0,candidate,False,,8.0,Assists,standard
+2026-12-13,Blks+Stls,UNDER,bottom_player_vs_tough_defense,Keaton Wagler,LAC,SAS,0.7,228,10.9,30,1,35.0,candidate,False,,0.5,Blks+Stls,standard
+2026-12-13,Defensive Rebounds,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,LAC,9.7,2,32.7,9,22,26.0,candidate,False,,9.0,Defensive Rebounds,standard
+2026-12-13,Defensive Rebounds,OVER,top_player_vs_soft_defense,Domantas Sabonis,SAC,NO,8.9,4,33.6,5,26,28.0,candidate,True,,7.5,Defensive Rebounds,standard
+2026-12-13,Defensive Rebounds,OVER,top_player_vs_soft_defense,Alperen Şengün,HOU,CHI,6.0,25,32.6,10,21,2.0,candidate,False,,6.5,Defensive Rebounds,standard
+2026-12-13,FG Made,OVER,top_player_vs_soft_defense,Darius Acuff Jr.,SAC,NO,9.3,8,42.0,8,23,21.0,candidate,False,,9.0,FG Made,standard
+2026-12-13,FG Made,OVER,top_player_vs_soft_defense,Alperen Şengün,HOU,CHI,8.5,17,43.5,1,30,19.0,candidate,False,,8.5,FG Made,standard
+2026-12-13,FG Made,OVER,top_player_vs_soft_defense,Zion Williamson,NO,SAC,8.5,18,42.2,6,25,13.0,candidate,False,,8.5,FG Made,standard
+2026-12-13,Fantasy Score,OVER,top_player_vs_soft_defense,Alperen Şengün,HOU,CHI,46.62,10,243.56,3,28,24.0,candidate,False,,46.0,Fantasy Score,standard
+2026-12-13,Fantasy Score,OVER,top_player_vs_soft_defense,Zion Williamson,NO,SAC,40.13,21,238.53,4,27,12.0,candidate,False,,37.5,Fantasy Score,standard
+2026-12-13,Fantasy Score,OVER,top_player_vs_soft_defense,Darius Acuff Jr.,SAC,NO,39.79,22,244.35,2,29,13.0,candidate,False,,42.5,Fantasy Score,standard
+2026-12-13,Free Throws Attempted,OVER,top_player_vs_soft_defense,Zion Williamson,NO,SAC,7.6,8,26.3,6,25,23.0,candidate,False,,7.5,Free Throws Attempted,standard
+2026-12-13,Free Throws Attempted,OVER,top_player_vs_soft_defense,Kevin Durant,HOU,CHI,6.5,17,25.9,7,24,13.0,candidate,False,,4.5,Free Throws Attempted,standard
+2026-12-13,Free Throws Attempted,UNDER,bottom_player_vs_tough_defense,Buddy Hield,CHI,HOU,0.6,232,21.3,26,5,31.0,candidate,False,,0.5,Free Throws Attempted,standard
+2026-12-13,Free Throws Made,OVER,top_player_vs_soft_defense,Kevin Durant,HOU,CHI,5.7,13,20.3,7,24,17.0,candidate,False,,4.0,Free Throws Made,standard
+2026-12-13,Offensive Rebounds,OVER,top_player_vs_soft_defense,Domantas Sabonis,SAC,NO,4.3,2,12.4,9,22,26.0,candidate,False,,4.5,Offensive Rebounds,standard
+2026-12-13,Offensive Rebounds,OVER,top_player_vs_soft_defense,Alperen Şengün,HOU,CHI,3.1,13,13.2,3,28,21.0,candidate,False,,3.0,Offensive Rebounds,standard
+2026-12-13,Points,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,LAC,31.6,2,115.4,10,21,25.0,candidate,False,,29.5,Points,standard
+2026-12-13,Points,OVER,top_player_vs_soft_defense,Darius Acuff Jr.,SAC,NO,25.1,12,120.8,1,30,24.0,candidate,False,,25.5,Points,standard
+2026-12-13,Points,OVER,top_player_vs_soft_defense,Zion Williamson,NO,SAC,23.1,21,118.4,4,27,12.0,candidate,False,,23.5,Points,standard
+2026-12-13,Points,OVER,top_player_vs_soft_defense,Alperen Şengün,HOU,CHI,22.6,22,120.2,3,28,12.0,candidate,False,,21.5,Points,standard
+2026-12-13,Points,UNDER,bottom_player_vs_tough_defense,Patrick Williams,CHI,HOU,6.2,229,109.3,23,8,28.0,candidate,False,,5.5,Points,standard
+2026-12-13,Pts+Asts,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,LAC,34.6,3,142.7,10,21,24.0,candidate,False,,32.5,Pts+Asts,standard
+2026-12-13,Pts+Asts,OVER,top_player_vs_soft_defense,Darius Acuff Jr.,SAC,NO,32.0,12,148.3,2,29,23.0,candidate,False,,32.5,Pts+Asts,standard
+2026-12-13,Pts+Asts,OVER,top_player_vs_soft_defense,Alperen Şengün,HOU,CHI,30.0,18,147.8,3,28,16.0,candidate,False,,28.5,Pts+Asts,standard
+2026-12-13,Pts+Rebs,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,LAC,43.9,1,160.2,8,23,28.0,candidate,False,,40.5,Pts+Rebs,standard
+2026-12-13,Pts+Rebs,OVER,top_player_vs_soft_defense,Alperen Şengün,HOU,CHI,31.7,11,166.0,3,28,23.0,candidate,False,,30.5,Pts+Rebs,standard
+2026-12-13,Pts+Rebs,OVER,top_player_vs_soft_defense,Zion Williamson,NO,SAC,29.0,18,162.8,4,27,15.0,candidate,False,,29.5,Pts+Rebs,standard
+2026-12-13,Pts+Rebs,OVER,top_player_vs_soft_defense,Darius Acuff Jr.,SAC,NO,28.8,19,166.8,2,29,16.0,candidate,False,,28.5,Pts+Rebs,standard
+2026-12-13,Pts+Rebs,UNDER,bottom_player_vs_tough_defense,Isaac Okoro,CHI,HOU,9.8,222,148.4,28,3,33.0,candidate,False,,11.5,Pts+Rebs,standard
+2026-12-13,Pts+Rebs+Asts,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,LAC,46.9,2,187.5,9,22,26.0,candidate,False,,44.5,Pts+Rebs+Asts,standard
+2026-12-13,Pts+Rebs+Asts,OVER,top_player_vs_soft_defense,Alperen Şengün,HOU,CHI,39.1,8,193.6,3,28,26.0,candidate,False,,37.5,Pts+Rebs+Asts,standard
+2026-12-13,Pts+Rebs+Asts,OVER,top_player_vs_soft_defense,Darius Acuff Jr.,SAC,NO,35.7,16,194.3,2,29,19.0,candidate,False,,36.5,Pts+Rebs+Asts,standard
+2026-12-13,Pts+Rebs+Asts,UNDER,bottom_player_vs_tough_defense,Isaac Okoro,CHI,HOU,11.6,219,173.2,29,2,34.0,candidate,False,,12.5,Pts+Rebs+Asts,standard
+2026-12-13,Pts+Rebs+Asts,UNDER,bottom_player_vs_tough_defense,Patrick Williams,CHI,HOU,10.4,234,173.2,29,2,34.0,candidate,False,,9.5,Pts+Rebs+Asts,standard
+2026-12-13,Rebounds,OVER,top_player_vs_soft_defense,Domantas Sabonis,SAC,NO,13.1,2,46.0,4,27,31.0,candidate,True,,12.0,Rebounds,standard
+2026-12-13,Rebounds,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,LAC,12.3,4,44.8,9,22,24.0,candidate,False,,11.5,Rebounds,standard
+2026-12-13,Rebounds,OVER,top_player_vs_soft_defense,Alperen Şengün,HOU,CHI,9.1,14,45.8,5,26,18.0,candidate,False,,9.5,Rebounds,standard
+2026-12-13,Rebs+Asts,OVER,top_player_vs_soft_defense,Domantas Sabonis,SAC,NO,18.1,2,73.5,3,28,32.0,candidate,True,,17.5,Rebs+Asts,standard
+2026-12-13,Rebs+Asts,OVER,top_player_vs_soft_defense,Alperen Şengün,HOU,CHI,16.5,5,73.4,4,27,28.0,candidate,True,,16.0,Rebs+Asts,standard
+2026-12-13,Rebs+Asts,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,LAC,15.3,6,72.1,8,23,23.0,candidate,False,,14.5,Rebs+Asts,standard
+2026-12-13,Two Pointers Made,OVER,top_player_vs_soft_defense,Zion Williamson,NO,SAC,8.0,7,28.6,5,26,25.0,candidate,False,,8.0,Two Pointers Made,standard
+2026-12-13,Two Pointers Made,OVER,top_player_vs_soft_defense,Alperen Şengün,HOU,CHI,7.6,9,30.7,1,30,27.0,candidate,False,,8.0,Two Pointers Made,standard
+2026-12-13,Two Pointers Made,OVER,top_player_vs_soft_defense,Darius Acuff Jr.,SAC,NO,6.3,19,28.2,8,23,10.0,candidate,False,,6.0,Two Pointers Made,standard
+2026-12-13,Two Pointers Made,OVER,top_player_vs_soft_defense,Amen Thompson,HOU,CHI,6.0,24,30.7,1,30,12.0,candidate,False,,6.0,Two Pointers Made,standard

@@ -25,7 +25,11 @@ from nba_mismatch.data_sources.basketball_reference import (
     fetch_player_per_game,
     fetch_team_opponent_per_game,
 )
-from nba_mismatch.data_sources.espn_schedule import fetch_slate
+from nba_mismatch.data_sources.espn_schedule import (
+    annotate_injuries,
+    fetch_injuries,
+    fetch_slate,
+)
 from nba_mismatch.data_sources.prizepicks import (
     fetch_board,
     filter_board_for_date,
@@ -101,6 +105,12 @@ def main() -> int:
         return 0
 
     signals = generate_signals(players, teams, slate, categories, defaults, asof=asof)
+    try:
+        before = len(signals)
+        signals = annotate_injuries(signals, fetch_injuries())
+        print(f"injury filter: dropped {before - len(signals)} candidates for players listed Out")
+    except Exception as exc:  # noqa: BLE001
+        print(f"injury feed unavailable ({exc}); candidates are NOT injury-filtered")
 
     board = None
     if args.board:
@@ -156,6 +166,7 @@ def main() -> int:
                 "opp_soft_rank",
                 "line",
                 "strength",
+                "injury",
                 "reason",
             ]
             if c in show.columns

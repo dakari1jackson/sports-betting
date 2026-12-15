@@ -31,6 +31,9 @@ LEDGER_COLUMNS = [
     "actual",
     "result",  # HIT / MISS / PUSH / OPEN
     "notes",
+    "proxy_line",  # season avg rounded to .5 when no book line existed
+    "proxy_result",  # HIT / MISS / PUSH / VOID vs proxy_line
+    "core_top5",  # True if it also meets the original strict top-5 vs top-5 rule
 ]
 
 
@@ -110,7 +113,10 @@ def append_signals(
             "placed": bool(placed),
             "actual": pd.NA,
             "result": "OPEN",
-            "notes": "",
+            "core_top5": bool(sig.get("core_top5")) if pd.notna(sig.get("core_top5")) else False,
+            "notes": (
+                f"injury: {sig.get('injury')}" if str(sig.get("injury") or "").strip() else ""
+            ),
         }
         rows.append(row)
         working = pd.concat([working, pd.DataFrame([row])], ignore_index=True)
