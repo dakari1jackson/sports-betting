@@ -3,6 +3,7 @@ from __future__ import annotations
 import pandas as pd
 
 from nba_mismatch.categories import Category, StrategyDefaults
+from nba_mismatch.data_sources.espn_boxscore import actual_for
 from nba_mismatch.data_sources.prizepicks import prefer_standard_lines
 from nba_mismatch.ledger import append_signals, grade_row, summarize
 from nba_mismatch.mismatch import generate_signals
@@ -105,3 +106,22 @@ def test_grade_and_summary():
     ledger.loc[0, "result"] = grade_row("OVER", 20.5, 22)
     summary = summarize(ledger)
     assert summary.iloc[0]["hits"] == 1
+
+
+def test_actual_for_matches_accented_names():
+    lines = pd.DataFrame(
+        [
+            {
+                "player": "Nikola Jokic",
+                "MP": 34,
+                "PTS": 30,
+                "REB": 10,
+                "AST": 8,
+                "STL": 1,
+                "BLK": 1,
+                "TOV": 3,
+            }
+        ]
+    )
+    assert actual_for(lines, "Nikola Jokić", "Points") == 30.0
+    assert actual_for(lines, "Nikola Jokic", "Fantasy Score") == 57.0

@@ -1,0 +1,89 @@
+asof,player,team,opponent,category,side,line,proj_minutes,base_minutes,minutes_bump,rate_per_min,proj_stat,edge,l10_hits,injury,reason,notes,hits,abs_edge
+2026-12-18,Isaiah Joe,DET,CLE,Fantasy Score,OVER,24.5,38.0,32.0,6.0,1.0458,39.74,15.24,9/10,Day-To-Day,minutes_x_rate_vs_line,Joe (illness) is listed as questionable for Friday's game against the Cavaliers.,9,15.24
+2026-12-18,Bones Hyland,MIN,LAL,Pts+Rebs+Asts,OVER,18.5,30.4,25.0,5.4,1.109,33.71,15.21,9/10,Day-To-Day,minutes_x_rate_vs_line,Hyland (ankle) is listed as questionable for Friday's game against the Lakers.,9,15.21
+2026-12-18,Donovan Mitchell,CLE,DET,Fantasy Score,OVER,36.5,40.0,36.0,5.5,1.2698,50.79,14.29,7/10,,minutes_x_rate_vs_line,,7,14.29
+2026-12-18,Bones Hyland,MIN,LAL,Pts+Rebs,OVER,14.5,30.4,25.0,5.4,0.9245,28.1,13.6,9/10,Day-To-Day,minutes_x_rate_vs_line,Hyland (ankle) is listed as questionable for Friday's game against the Lakers.,9,13.6
+2026-12-18,Bones Hyland,MIN,LAL,Pts+Asts,OVER,15.5,30.4,25.0,5.4,0.9524,28.95,13.45,9/10,Day-To-Day,minutes_x_rate_vs_line,Hyland (ankle) is listed as questionable for Friday's game against the Lakers.,9,13.45
+2026-12-18,Aday Mara,OKC,CHA,Fantasy Score,OVER,27.0,31.4,26.0,5.4,1.2814,40.24,13.24,7/10,,minutes_x_rate_vs_line,,7,13.24
+2026-12-18,Stephon Castle,SAS,CHI,Fantasy Score,OVER,36.5,40.0,36.0,6.0,1.2085,48.34,11.84,9/10,,minutes_x_rate_vs_line,,9,11.84
+2026-12-18,Moussa Diabaté,CHA,OKC,Fantasy Score,OVER,27.5,36.0,30.0,6.0,1.0896,39.23,11.73,9/10,,minutes_x_rate_vs_line,,9,11.73
+2026-12-18,James Harden,CLE,DET,Pts+Rebs+Asts,OVER,27.5,38.0,35.0,5.5,1.0064,38.24,10.74,9/10,,minutes_x_rate_vs_line,,9,10.74
+2026-12-18,Rudy Gobert,MIN,LAL,Fantasy Score,OVER,27.5,38.0,35.0,6.0,0.9997,37.99,10.49,7/10,,minutes_x_rate_vs_line,,7,10.49
+2026-12-18,Bones Hyland,MIN,LAL,Points,OVER,13.0,30.4,25.0,5.4,0.7679,23.34,10.34,9/10,Day-To-Day,minutes_x_rate_vs_line,Hyland (ankle) is listed as questionable for Friday's game against the Lakers.,9,10.34
+2026-12-18,Victor Wembanyama,SAS,CHI,Pts+Rebs+Asts,OVER,47.5,38.0,35.0,6.0,1.5222,57.84,10.34,7/10,,minutes_x_rate_vs_line,,7,10.34
+2026-12-18,Isaiah Joe,DET,CLE,Pts+Rebs+Asts,OVER,19.5,38.0,32.0,6.0,0.7816,29.7,10.2,8/10,Day-To-Day,minutes_x_rate_vs_line,Joe (illness) is listed as questionable for Friday's game against the Cavaliers.,8,10.2
+2026-12-18,Victor Wembanyama,SAS,CHI,Pts+Rebs,OVER,44.5,38.0,35.0,6.0,1.4381,54.65,10.15,7/10,,minutes_x_rate_vs_line,,7,10.15
+2026-12-18,Jaden McDaniels,MIN,LAL,Fantasy Score,OVER,33.5,40.0,39.0,6.0,1.0877,43.51,10.01,8/10,,minutes_x_rate_vs_line,,8,10.01
+2026-12-18,Aday Mara,OKC,CHA,Pts+Rebs+Asts,OVER,21.0,31.4,26.0,5.4,0.9835,30.88,9.88,8/10,,minutes_x_rate_vs_line,,8,9.88
+2026-12-18,James Harden,CLE,DET,Pts+Asts,OVER,23.5,38.0,35.0,5.5,0.8773,33.34,9.84,9/10,,minutes_x_rate_vs_line,,9,9.84
+2026-12-18,Trey Murphy III,BKN,ORL,Fantasy Score,OVER,28.5,38.0,34.0,6.0,1.0046,38.17,9.67,7/10,,minutes_x_rate_vs_line,,7,9.67
+2026-12-18,Noah Clowney,BKN,ORL,Fantasy Score,OVER,16.5,34.0,28.0,6.0,0.7686,26.13,9.63,7/10,,minutes_x_rate_vs_line,,7,9.63
+2026-12-18,Bennett Stirtz,OKC,CHA,Pts+Rebs+Asts,OVER,10.5,28.4,23.0,5.4,0.7066,20.07,9.57,7/10,,minutes_x_rate_vs_line,,7,9.57
+2026-12-18,Isaiah Joe,DET,CLE,Pts+Asts,OVER,16.5,38.0,32.0,6.0,0.6849,26.03,9.53,8/10,Day-To-Day,minutes_x_rate_vs_line,Joe (illness) is listed as questionable for Friday's game against the Cavaliers.,8,9.53
+2026-12-18,Aday Mara,OKC,CHA,Pts+Rebs,OVER,18.5,31.4,26.0,5.4,0.8892,27.92,9.42,7/10,,minutes_x_rate_vs_line,,7,9.42
+2026-12-18,James Harden,CLE,DET,Pts+Rebs,OVER,21.5,38.0,35.0,5.5,0.8092,30.75,9.25,8/10,,minutes_x_rate_vs_line,,8,9.25
+2026-12-18,James Harden,CLE,DET,Fantasy Score,OVER,33.5,38.0,35.0,5.5,1.1239,42.71,9.21,7/10,,minutes_x_rate_vs_line,,7,9.21
+2026-12-18,Moussa Diabaté,CHA,OKC,Pts+Rebs+Asts,OVER,21.5,36.0,30.0,6.0,0.8482,30.54,9.04,8/10,,minutes_x_rate_vs_line,,8,9.04
+2026-12-18,Victor Wembanyama,SAS,CHI,Pts+Asts,OVER,34.5,38.0,35.0,6.0,1.1355,43.15,8.65,7/10,,minutes_x_rate_vs_line,,7,8.65
+2026-12-18,Donovan Mitchell,CLE,DET,Pts+Asts,OVER,27.5,40.0,36.0,5.5,0.9027,36.11,8.61,7/10,,minutes_x_rate_vs_line,,7,8.61
+2026-12-18,James Harden,CLE,DET,Points,OVER,17.5,38.0,35.0,5.5,0.6801,25.85,8.35,8/10,,minutes_x_rate_vs_line,,8,8.35
+2026-12-18,Isaiah Joe,DET,CLE,Pts+Rebs,OVER,16.5,38.0,32.0,6.0,0.6535,24.83,8.33,8/10,Day-To-Day,minutes_x_rate_vs_line,Joe (illness) is listed as questionable for Friday's game against the Cavaliers.,8,8.33
+2026-12-18,Moussa Diabaté,CHA,OKC,Pts+Rebs,OVER,19.5,36.0,30.0,6.0,0.7722,27.8,8.3,8/10,,minutes_x_rate_vs_line,,8,8.3
+2026-12-18,Noah Clowney,BKN,ORL,Pts+Rebs+Asts,OVER,12.5,34.0,28.0,6.0,0.609,20.71,8.21,8/10,,minutes_x_rate_vs_line,,8,8.21
+2026-12-18,Stephen Curry,GSW,TOR,Pts+Rebs,OVER,28.5,30.0,30.0,0.0,1.2092,36.28,7.78,7/10,Day-To-Day,minutes_x_rate_vs_line,Curry (right elbow soreness) is questionable for Friday's game against the Raptors.,7,7.78
+2026-12-18,Isaiah Joe,DET,CLE,Points,OVER,13.5,38.0,32.0,6.0,0.5568,21.16,7.66,8/10,Day-To-Day,minutes_x_rate_vs_line,Joe (illness) is listed as questionable for Friday's game against the Cavaliers.,8,7.66
+2026-12-18,Stephen Curry,GSW,TOR,Fantasy Score,OVER,36.5,30.0,30.0,0.0,1.472,44.16,7.66,7/10,Day-To-Day,minutes_x_rate_vs_line,Curry (right elbow soreness) is questionable for Friday's game against the Raptors.,7,7.66
+2026-12-18,Trey Murphy III,BKN,ORL,Pts+Rebs,OVER,20.5,38.0,34.0,6.0,0.7363,27.98,7.48,7/10,,minutes_x_rate_vs_line,,7,7.48
+2026-12-18,Victor Wembanyama,SAS,CHI,Points,OVER,32.5,38.0,35.0,6.0,1.0514,39.95,7.45,7/10,,minutes_x_rate_vs_line,,7,7.45
+2026-12-18,Donovan Mitchell,CLE,DET,Pts+Rebs,OVER,27.5,40.0,36.0,5.5,0.8672,34.69,7.19,8/10,,minutes_x_rate_vs_line,,8,7.19
+2026-12-18,Noah Clowney,BKN,ORL,Pts+Rebs,OVER,11.5,34.0,28.0,6.0,0.549,18.67,7.17,8/10,,minutes_x_rate_vs_line,,8,7.17
+2026-12-18,Julius Randle,BKN,ORL,Pts+Rebs+Asts,OVER,31.5,38.0,35.0,6.0,1.0157,38.6,7.1,7/10,,minutes_x_rate_vs_line,,7,7.1
+2026-12-18,Aday Mara,OKC,CHA,Pts+Asts,OVER,12.5,31.4,26.0,5.4,0.6209,19.5,7.0,8/10,,minutes_x_rate_vs_line,,8,7.0
+2026-12-18,Julius Randle,BKN,ORL,Pts+Rebs,OVER,27.5,38.0,35.0,6.0,0.9066,34.45,6.95,7/10,,minutes_x_rate_vs_line,,7,6.95
+2026-12-18,Bones Hyland,MIN,LAL,FG Attempted,OVER,9.5,30.4,25.0,5.4,0.5387,16.38,6.88,9/10,Day-To-Day,minutes_x_rate_vs_line,Hyland (ankle) is listed as questionable for Friday's game against the Lakers.,9,6.88
+2026-12-18,Ace Bailey,UTA,BOS,Fantasy Score,OVER,21.5,32.0,32.0,0.0,0.8839,28.29,6.79,7/10,,minutes_x_rate_vs_line,,7,6.79
+2026-12-18,Tre Jones,CHI,SAS,Fantasy Score,OVER,22.0,22.5,20.0,2.5,1.2772,28.74,6.74,9/10,,minutes_x_rate_vs_line,,9,6.74
+2026-12-18,Dejounte Murray,PHX,MIL,Pts+Rebs+Asts,UNDER,21.5,22.9,20.0,2.9,0.6606,15.13,-6.37,8/10,,minutes_x_rate_vs_line,,8,6.37
+2026-12-18,Noah Clowney,BKN,ORL,Pts+Asts,OVER,9.5,34.0,28.0,6.0,0.4663,15.85,6.35,8/10,,minutes_x_rate_vs_line,,8,6.35
+2026-12-18,Noah Clowney,BKN,ORL,Points,OVER,7.5,34.0,28.0,6.0,0.4063,13.81,6.31,8/10,,minutes_x_rate_vs_line,,8,6.31
+2026-12-18,Moussa Diabaté,CHA,OKC,Points,OVER,8.5,36.0,30.0,6.0,0.4091,14.73,6.23,9/10,,minutes_x_rate_vs_line,,9,6.23
+2026-12-18,Jusuf Nurkić,UTA,BOS,Fantasy Score,OVER,24.5,22.0,22.0,0.0,1.3918,30.62,6.12,7/9,,minutes_x_rate_vs_line,,7,6.12
+2026-12-18,Aday Mara,OKC,CHA,Points,OVER,10.5,31.4,26.0,5.4,0.5267,16.54,6.04,7/10,,minutes_x_rate_vs_line,,7,6.04
+2026-12-18,Kyshawn George,WAS,NYK,Fantasy Score,OVER,28.5,33.0,33.0,0.0,1.0467,34.54,6.04,7/10,,minutes_x_rate_vs_line,,7,6.04
+2026-12-18,Rudy Gobert,MIN,LAL,Pts+Asts,OVER,10.5,38.0,35.0,6.0,0.4341,16.5,6.0,7/10,,minutes_x_rate_vs_line,,7,6.0
+2026-12-18,Moussa Diabaté,CHA,OKC,Pts+Asts,OVER,11.5,36.0,30.0,6.0,0.4851,17.46,5.96,9/10,,minutes_x_rate_vs_line,,9,5.96
+2026-12-18,Max Strus,LAC,MIA,Fantasy Score,UNDER,20.5,24.0,24.0,0.0,0.6071,14.57,-5.93,8/10,,minutes_x_rate_vs_line,,8,5.93
+2026-12-18,Jabari Smith Jr.,HOU,MEM,Pts+Rebs+Asts,OVER,20.5,34.0,34.0,0.0,0.7753,26.36,5.86,7/10,,minutes_x_rate_vs_line,,7,5.86
+2026-12-18,Victor Wembanyama,SAS,CHI,FG Attempted,OVER,21.5,38.0,35.0,6.0,0.7199,27.35,5.85,7/10,,minutes_x_rate_vs_line,,7,5.85
+2026-12-18,Trey Murphy III,BKN,ORL,Points,OVER,16.5,38.0,34.0,6.0,0.5878,22.34,5.84,7/10,,minutes_x_rate_vs_line,,7,5.84
+2026-12-18,Tre Jones,CHI,SAS,Pts+Asts,OVER,14.5,22.5,20.0,2.5,0.9026,20.31,5.81,9/10,,minutes_x_rate_vs_line,,9,5.81
+2026-12-18,Jeremiah Fears,NOP,SAC,Pts+Rebs+Asts,UNDER,23.5,25.0,25.0,0.0,0.7094,17.73,-5.77,7/10,,minutes_x_rate_vs_line,,7,5.77
+2026-12-18,Neemias Queta,BOS,UTA,Points,OVER,10.5,31.0,27.0,4.0,0.5229,16.21,5.71,7/10,,minutes_x_rate_vs_line,,7,5.71
+2026-12-18,Tre Jones,CHI,SAS,Pts+Rebs+Asts,OVER,17.5,22.5,20.0,2.5,1.0315,23.21,5.71,9/10,,minutes_x_rate_vs_line,,9,5.71
+2026-12-18,Julius Randle,BKN,ORL,Pts+Asts,OVER,25.5,38.0,35.0,6.0,0.8207,31.19,5.69,8/10,,minutes_x_rate_vs_line,,8,5.69
+2026-12-18,Julius Randle,BKN,ORL,Points,OVER,21.5,38.0,35.0,6.0,0.7116,27.04,5.54,7/10,,minutes_x_rate_vs_line,,7,5.54
+2026-12-18,Brice Sensabaugh,UTA,BOS,Fantasy Score,OVER,19.5,25.0,25.0,0.0,0.9996,24.99,5.49,8/10,,minutes_x_rate_vs_line,,8,5.49
+2026-12-18,Derrick White,BOS,UTA,Pts+Asts,OVER,19.5,38.0,34.0,6.0,0.6572,24.97,5.47,7/10,,minutes_x_rate_vs_line,,7,5.47
+2026-12-18,Isaiah Hartenstein,OKC,CHA,Rebounds,OVER,9.5,36.0,30.0,6.0,0.4118,14.83,5.33,7/10,,minutes_x_rate_vs_line,,7,5.33
+2026-12-18,Jalen Brunson,NYK,WAS,Fantasy Score,UNDER,42.5,37.0,37.0,0.0,1.0064,37.24,-5.26,8/10,,minutes_x_rate_vs_line,,8,5.26
+2026-12-18,Kris Murray,MEM,HOU,Pts+Rebs+Asts,OVER,11.5,32.4,27.0,5.4,0.5171,16.75,5.25,8/10,,minutes_x_rate_vs_line,,8,5.25
+2026-12-18,Ajay Mitchell,OKC,CHA,FG Attempted,OVER,13.0,38.0,32.0,6.0,0.4757,18.08,5.08,7/10,,minutes_x_rate_vs_line,,7,5.08
+2026-12-18,Jeremiah Fears,NOP,SAC,Pts+Rebs,UNDER,18.5,25.0,25.0,0.0,0.5368,13.42,-5.08,8/10,,minutes_x_rate_vs_line,,8,5.08
+2026-12-18,Shai Gilgeous-Alexander,OKC,CHA,FG Attempted,OVER,22.0,40.0,36.0,6.0,0.6764,27.06,5.06,7/10,,minutes_x_rate_vs_line,,7,5.06
+2026-12-18,Bones Hyland,MIN,LAL,Rebs+Asts,OVER,5.5,30.4,25.0,5.4,0.3411,10.37,4.87,7/10,Day-To-Day,minutes_x_rate_vs_line,Hyland (ankle) is listed as questionable for Friday's game against the Lakers.,7,4.87
+2026-12-18,Dejounte Murray,PHX,MIL,Pts+Asts,UNDER,16.5,22.9,20.0,2.9,0.5077,11.63,-4.87,9/10,,minutes_x_rate_vs_line,,9,4.87
+2026-12-18,Sam Hauser,BOS,UTA,Pts+Rebs+Asts,OVER,9.5,26.0,22.0,4.0,0.5522,14.36,4.86,7/10,,minutes_x_rate_vs_line,,7,4.86
+2026-12-18,Jeremiah Fears,NOP,SAC,Pts+Asts,UNDER,19.5,25.0,25.0,0.0,0.5875,14.69,-4.81,8/10,,minutes_x_rate_vs_line,,8,4.81
+2026-12-18,Jaylen Wells,MEM,HOU,Pts+Rebs,OVER,11.5,29.4,24.0,5.4,0.5502,16.17,4.67,7/10,,minutes_x_rate_vs_line,,7,4.67
+2026-12-18,Tre Jones,CHI,SAS,Pts+Rebs,OVER,12.5,22.5,20.0,2.5,0.7587,17.07,4.57,9/10,,minutes_x_rate_vs_line,,9,4.57
+2026-12-18,Jaylen Wells,MEM,HOU,Pts+Rebs+Asts,OVER,13.5,29.4,24.0,5.4,0.614,18.05,4.55,7/10,,minutes_x_rate_vs_line,,7,4.55
+2026-12-18,Trey Lyles,MIN,LAL,Points,OVER,8.5,31.4,26.0,5.4,0.414,13.0,4.5,7/10,,minutes_x_rate_vs_line,,7,4.5
+2026-12-18,Carter Bryant,SAS,CHI,Pts+Rebs+Asts,OVER,9.5,31.4,26.0,5.4,0.444,13.94,4.44,7/10,,minutes_x_rate_vs_line,,7,4.44
+2026-12-18,Sam Hauser,BOS,UTA,Pts+Asts,OVER,6.5,26.0,22.0,4.0,0.4209,10.94,4.44,7/10,,minutes_x_rate_vs_line,,7,4.44
+2026-12-18,Rudy Gobert,MIN,LAL,Points,OVER,8.5,38.0,35.0,6.0,0.3395,12.9,4.4,8/10,,minutes_x_rate_vs_line,,8,4.4
+2026-12-18,Immanuel Quickley,TOR,GSW,Rebs+Asts,OVER,11.5,38.0,32.0,6.0,0.4173,15.86,4.36,7/10,,minutes_x_rate_vs_line,,7,4.36
+2026-12-18,Sam Hauser,BOS,UTA,Pts+Rebs,OVER,8.5,26.0,22.0,4.0,0.4902,12.74,4.24,7/10,,minutes_x_rate_vs_line,,7,4.24
+2026-12-18,Tristan da Silva,ORL,BKN,Points,OVER,13.5,36.0,30.0,6.0,0.4928,17.74,4.24,7/10,,minutes_x_rate_vs_line,,7,4.24
+2026-12-18,Max Strus,LAC,MIA,Pts+Rebs+Asts,UNDER,16.5,24.0,24.0,0.0,0.5115,12.28,-4.22,7/10,,minutes_x_rate_vs_line,,7,4.22
+2026-12-18,Jeremiah Fears,NOP,SAC,Points,UNDER,14.5,25.0,25.0,0.0,0.415,10.37,-4.13,8/10,,minutes_x_rate_vs_line,,8,4.13
+2026-12-18,Ace Bailey,UTA,BOS,Pts+Asts,OVER,13.5,32.0,32.0,0.0,0.5499,17.6,4.1,8/10,,minutes_x_rate_vs_line,,8,4.1
