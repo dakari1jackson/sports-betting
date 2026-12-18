@@ -11,6 +11,7 @@ Prop edges are mostly **who plays and how many minutes**, then production rate:
 2. Multiply by recent per-minute rate in the prop category.
 3. Compare to the PrizePicks line → `edge = proj_stat - line`.
 4. Keep only rows with |edge| ≥ 1.5 and L10 clears ≥ 6/10 on that side.
+5. Coarse play card for grading: L10 ≥ 7 and |edge| ≥ 4. The full candidate list is still logged.
 
 ## Commands
 
@@ -30,3 +31,4 @@ python3 scripts/grade_minutes_ledger.py --asof 2026-12-16
 - Not a full rotation model (no depth chart scrape, no coach quotes parser yet).
 - Minutes bumps for Out teammates are a coarse heuristic to log and grade — not “truth.”
 - PrizePicks is still the line source for now so we can compare apples-to-apples with the mismatch study; the *model* is minutes/usage, not the app.
+- Grades for 2026-12-15 and 2026-12-16 are in `README_grades.md`.

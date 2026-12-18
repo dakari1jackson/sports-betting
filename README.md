@@ -7,6 +7,8 @@ Two research tracks (keep them separate):
 
 Do not mix ledgers. See `data/minutes/README.md` for the second track.
 
+Nightly loop: save every candidate before tip, grade after finals. Commands are in `NIGHTLY.md`.
+
 
 NBA-first PrizePicks **mismatch** lab: rank players in a prop category, match them against teams that are soft/tough vs that same category, log every candidate, and learn which categories actually print.
 
