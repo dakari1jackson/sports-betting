@@ -23,6 +23,16 @@ Coarse play card: 4/7 decided, 2 VOID (Pritchard, Curry).
 
 ## 2026-12-18
 
-336 candidates logged OPEN. Coarse card (`minutes_plays_2026-12-18.csv`): L10 ≥ 7 and |edge| ≥ 4, 88 rows, 13 tagged Day-To-Day. Largest projected edges are Isaiah Joe and Bones Hyland, both Day-To-Day — log them, do not treat the bump as confirmed minutes.
+Graded 2026-12-19 ET. Full log: 158 HIT / 159 MISS of 317 decided, 2 pushes, 17 VOID.
+Overs 136/289. Unders 22/28.
 
-Grade with `python3 scripts/grade_minutes_ledger.py --asof 2026-12-18`.
+Coarse card: 39/87 decided, 1 push. Overs 30/78. Unders 9/9.
+Day-To-Day rows on the card: 3/13.
+Largest projected edges missed: Isaiah Joe Fantasy 18.5 vs 24.5, Bones Hyland PRA 15 vs 18.5, both Day-To-Day.
+
+## 2026-12-19
+
+87 candidates logged OPEN. Coarse card (`minutes_plays_2026-12-19.csv`): L10 ≥ 7 and |edge| ≥ 4, 14 rows, 7 tagged Day-To-Day. Largest edges are Rui Hachimura and Derrick Jones Jr., both Day-To-Day.
+
+Grade with `python3 scripts/grade_minutes_ledger.py --asof 2026-12-19`.
+
