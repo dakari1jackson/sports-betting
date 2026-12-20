@@ -31,4 +31,4 @@ python3 scripts/grade_minutes_ledger.py --asof 2026-12-16
 - Not a full rotation model (no depth chart scrape, no coach quotes parser yet).
 - Minutes bumps for Out teammates are a coarse heuristic to log and grade — not “truth.”
 - PrizePicks is still the line source for now so we can compare apples-to-apples with the mismatch study; the *model* is minutes/usage, not the app.
-- Grades for 2026-12-15, 2026-12-16, and 2026-12-18 are in `README_grades.md`.
+- Grades for 2026-12-15, 2026-12-16, 2026-12-18, and 2026-12-19 are in `README_grades.md`.

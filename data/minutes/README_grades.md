@@ -32,7 +32,16 @@ Largest projected edges missed: Isaiah Joe Fantasy 18.5 vs 24.5, Bones Hyland PR
 
 ## 2026-12-19
 
-87 candidates logged OPEN. Coarse card (`minutes_plays_2026-12-19.csv`): L10 ≥ 7 and |edge| ≥ 4, 14 rows, 7 tagged Day-To-Day. Largest edges are Rui Hachimura and Derrick Jones Jr., both Day-To-Day.
+Graded 2026-12-20 ET. Full log: 50 HIT / 33 MISS of 83 decided, 1 push, 3 VOID (Jalen Smith).
+Overs 38/61. Unders 12/22.
 
-Grade with `python3 scripts/grade_minutes_ledger.py --asof 2026-12-19`.
+Coarse card: 8/14. Day-To-Day rows on the card: 2/7.
+Hachimura went 0/5 on the card. Jokić Fantasy UNDER hit, 32.3 vs 57.5.
+
+## 2026-12-20
+
+230 candidates logged OPEN. Coarse card (`minutes_plays_2026-12-20.csv`): L10 ≥ 7 and |edge| ≥ 4, 39 rows.
+
+Grade with `python3 scripts/grade_minutes_ledger.py --asof 2026-12-20`.
+
 

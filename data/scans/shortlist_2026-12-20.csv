@@ -1,0 +1,4 @@
+asof,player,team,opponent,category,side,line,player_metric,player_rank,opp_soft_rank,core_top5,injury,l10_avg,l10_hits,form_pass,notes
+2026-12-20,Victor Wembanyama,SAS,NO,Pts+Rebs,OVER,43.5,44.6,1,2,True,,47.1,7/10,True,
+2026-12-20,Darius Acuff Jr.,SAC,MIA,FG Attempted,OVER,21.5,22.8,3,5,True,,23.1,8/10,True,
+2026-12-20,Victor Wembanyama,SAS,NO,Free Throws Made,OVER,6.0,6.3,9,2,False,,7.7,7/10,True,
