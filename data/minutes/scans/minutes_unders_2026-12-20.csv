@@ -1,0 +1,13 @@
+pick_id,asof,recorded_at_et,player,team,opponent,category,side,line,proj_minutes,base_minutes,minutes_bump,rate_per_min,proj_stat,edge,l10_hits,injury,reason,actual,result,notes,hits,abs_edge
+MU20261220-001,2026-12-20,2026-12-20 10:07:02 EST,Dejounte Murray,PHX,MEM,Fantasy Score,UNDER,29.5,22.9,20.0,2.9,0.7398,16.94,-12.56,9/10,,minutes_x_rate_vs_line,,OPEN,,9,12.56
+MU20261220-001,2026-12-20,2026-12-20 10:07:02 EST,Max Strus,LAC,IND,Fantasy Score,UNDER,24.5,24.0,24.0,0.0,0.6048,14.52,-9.98,10/10,,minutes_x_rate_vs_line,,OPEN,,10,9.98
+MU20261220-001,2026-12-20,2026-12-20 10:07:02 EST,Dejounte Murray,PHX,MEM,Pts+Rebs+Asts,UNDER,24.5,22.9,20.0,2.9,0.6432,14.73,-9.77,9/10,,minutes_x_rate_vs_line,,OPEN,,9,9.77
+MU20261220-001,2026-12-20,2026-12-20 10:07:02 EST,Dejounte Murray,PHX,MEM,Pts+Asts,UNDER,19.5,22.9,20.0,2.9,0.5022,11.5,-8.0,9/10,,minutes_x_rate_vs_line,,OPEN,,9,8.0
+MU20261220-001,2026-12-20,2026-12-20 10:07:02 EST,Dejounte Murray,PHX,MEM,Pts+Rebs,UNDER,19.5,22.9,20.0,2.9,0.5406,12.38,-7.12,9/10,,minutes_x_rate_vs_line,,OPEN,,9,7.12
+MU20261220-001,2026-12-20,2026-12-20 10:07:02 EST,Max Strus,LAC,IND,Pts+Rebs+Asts,UNDER,19.5,24.0,24.0,0.0,0.5192,12.46,-7.04,10/10,,minutes_x_rate_vs_line,,OPEN,,10,7.04
+MU20261220-001,2026-12-20,2026-12-20 10:07:02 EST,Max Strus,LAC,IND,Pts+Asts,UNDER,14.0,24.0,24.0,0.0,0.3221,7.73,-6.27,8/10,,minutes_x_rate_vs_line,,OPEN,,8,6.27
+MU20261220-001,2026-12-20,2026-12-20 10:07:02 EST,Dejounte Murray,PHX,MEM,Points,UNDER,14.5,22.9,20.0,2.9,0.3995,9.15,-5.35,9/10,,minutes_x_rate_vs_line,,OPEN,,9,5.35
+MU20261220-001,2026-12-20,2026-12-20 10:07:02 EST,Max Strus,LAC,IND,Pts+Rebs,UNDER,15.5,24.0,24.0,0.0,0.4287,10.29,-5.21,10/10,,minutes_x_rate_vs_line,,OPEN,,10,5.21
+MU20261220-001,2026-12-20,2026-12-20 10:07:02 EST,Max Strus,LAC,IND,Points,UNDER,10.5,24.0,24.0,0.0,0.2316,5.56,-4.94,9/10,,minutes_x_rate_vs_line,,OPEN,,9,4.94
+MU20261220-001,2026-12-20,2026-12-20 10:07:02 EST,Andrew Nembhard,IND,LAC,Pts+Asts,UNDER,21.5,35.0,29.0,6.0,0.4921,17.22,-4.28,9/10,,minutes_x_rate_vs_line,,OPEN,,9,4.28
+MU20261220-001,2026-12-20,2026-12-20 10:07:02 EST,Andrew Nembhard,IND,LAC,Pts+Rebs+Asts,UNDER,24.5,35.0,29.0,6.0,0.5785,20.25,-4.25,10/10,,minutes_x_rate_vs_line,,OPEN,,10,4.25
