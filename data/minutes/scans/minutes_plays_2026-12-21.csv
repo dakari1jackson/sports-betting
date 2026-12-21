@@ -1,0 +1,54 @@
+asof,player,team,opponent,category,side,line,proj_minutes,base_minutes,minutes_bump,rate_per_min,proj_stat,edge,l10_hits,injury,reason,notes,hits,abs_edge
+2026-12-21,Jrue Holiday,POR,BKN,Fantasy Score,OVER,25.5,38.0,34.0,6.0,1.0258,38.98,13.48,8/10,Day-To-Day,minutes_x_rate_vs_line,Holiday is questionable for Monday's game against the Nets due to left shoulder soreness.,8,13.48
+2026-12-21,Bones Hyland,MIN,PHX,Pts+Rebs+Asts,OVER,18.5,30.4,25.0,5.4,1.0505,31.93,13.43,8/10,Day-To-Day,minutes_x_rate_vs_line,Hyland is questionable for Monday's game against the Suns due to a right ankle sprain.,8,13.43
+2026-12-21,Bones Hyland,MIN,PHX,Pts+Rebs,OVER,14.5,30.4,25.0,5.4,0.8666,26.34,11.84,8/10,Day-To-Day,minutes_x_rate_vs_line,Hyland is questionable for Monday's game against the Suns due to a right ankle sprain.,8,11.84
+2026-12-21,Bones Hyland,MIN,PHX,Pts+Asts,OVER,16.5,30.4,25.0,5.4,0.9063,27.55,11.05,8/10,Day-To-Day,minutes_x_rate_vs_line,Hyland is questionable for Monday's game against the Suns due to a right ankle sprain.,8,11.05
+2026-12-21,Victor Wembanyama,SAS,MIL,Pts+Rebs,OVER,42.5,38.0,34.0,6.0,1.3815,52.5,10.0,7/10,,minutes_x_rate_vs_line,,7,10.0
+2026-12-21,Bones Hyland,MIN,PHX,Points,OVER,12.5,30.4,25.0,5.4,0.7225,21.96,9.46,8/10,Day-To-Day,minutes_x_rate_vs_line,Hyland is questionable for Monday's game against the Suns due to a right ankle sprain.,8,9.46
+2026-12-21,Jrue Holiday,POR,BKN,Pts+Rebs+Asts,OVER,21.5,38.0,34.0,6.0,0.8145,30.95,9.45,8/10,Day-To-Day,minutes_x_rate_vs_line,Holiday is questionable for Monday's game against the Nets due to left shoulder soreness.,8,9.45
+2026-12-21,James Harden,CLE,NYK,Fantasy Score,OVER,35.5,40.0,36.0,5.5,1.0978,43.91,8.41,8/10,,minutes_x_rate_vs_line,,8,8.41
+2026-12-21,VJ Edgecombe,PHI,CHA,Fantasy Score,OVER,28.5,40.0,36.0,6.0,0.9133,36.53,8.03,8/10,,minutes_x_rate_vs_line,,8,8.03
+2026-12-21,Zach LaVine,SAC,ORL,Fantasy Score,OVER,27.5,36.0,30.0,6.0,0.9832,35.39,7.89,7/10,,minutes_x_rate_vs_line,,7,7.89
+2026-12-21,James Harden,CLE,NYK,Pts+Asts,OVER,24.5,40.0,36.0,5.5,0.8084,32.33,7.83,7/10,,minutes_x_rate_vs_line,,7,7.83
+2026-12-21,Darius Acuff Jr.,SAC,ORL,Fantasy Score,OVER,37.5,40.0,37.0,6.0,1.1308,45.23,7.73,7/10,,minutes_x_rate_vs_line,,7,7.73
+2026-12-21,Ryan Rollins,MIL,SAS,Pts+Asts,OVER,17.5,35.0,29.0,6.0,0.7189,25.16,7.66,7/10,,minutes_x_rate_vs_line,,7,7.66
+2026-12-21,Jrue Holiday,POR,BKN,Pts+Asts,OVER,17.5,38.0,34.0,6.0,0.6614,25.13,7.63,8/10,Day-To-Day,minutes_x_rate_vs_line,Holiday is questionable for Monday's game against the Nets due to left shoulder soreness.,8,7.63
+2026-12-21,Derrick Jones Jr.,DEN,LAC,Pts+Rebs+Asts,OVER,10.5,28.1,25.0,3.1,0.6319,17.76,7.26,9/10,,minutes_x_rate_vs_line,,9,7.26
+2026-12-21,LeBron James,PHI,CHA,Pts+Rebs+Asts,OVER,29.5,38.0,33.0,6.0,0.9633,36.6,7.1,7/10,,minutes_x_rate_vs_line,,7,7.1
+2026-12-21,Darius Acuff Jr.,SAC,ORL,Pts+Rebs+Asts,OVER,32.5,40.0,37.0,6.0,0.9803,39.21,6.71,7/10,,minutes_x_rate_vs_line,,7,6.71
+2026-12-21,Jrue Holiday,POR,BKN,FG Attempted,OVER,10.0,38.0,34.0,6.0,0.4355,16.55,6.55,9/10,Day-To-Day,minutes_x_rate_vs_line,Holiday is questionable for Monday's game against the Nets due to left shoulder soreness.,9,6.55
+2026-12-21,James Harden,CLE,NYK,Pts+Rebs,OVER,22.5,40.0,36.0,5.5,0.7257,29.03,6.53,7/10,,minutes_x_rate_vs_line,,7,6.53
+2026-12-21,James Harden,CLE,NYK,Points,OVER,17.5,40.0,36.0,5.5,0.5967,23.87,6.37,7/10,,minutes_x_rate_vs_line,,7,6.37
+2026-12-21,LeBron James,PHI,CHA,Pts+Rebs,OVER,23.5,38.0,33.0,6.0,0.786,29.87,6.37,7/10,,minutes_x_rate_vs_line,,7,6.37
+2026-12-21,Derrick Jones Jr.,DEN,LAC,Pts+Rebs,OVER,10.5,28.1,25.0,3.1,0.5998,16.85,6.35,9/10,,minutes_x_rate_vs_line,,9,6.35
+2026-12-21,Toumani Camara,POR,BKN,Pts+Rebs,OVER,18.5,40.0,37.0,6.0,0.6194,24.78,6.28,7/10,,minutes_x_rate_vs_line,,7,6.28
+2026-12-21,LeBron James,PHI,CHA,Pts+Asts,OVER,23.5,38.0,33.0,6.0,0.7831,29.76,6.26,7/10,,minutes_x_rate_vs_line,,7,6.26
+2026-12-21,Trey Murphy III,BKN,POR,Fantasy Score,OVER,29.5,38.0,34.0,5.2,0.9402,35.73,6.23,7/10,,minutes_x_rate_vs_line,,7,6.23
+2026-12-21,Zach LaVine,SAC,ORL,Pts+Rebs+Asts,OVER,22.5,36.0,30.0,6.0,0.7976,28.71,6.21,7/10,,minutes_x_rate_vs_line,,7,6.21
+2026-12-21,Toumani Camara,POR,BKN,Pts+Rebs+Asts,OVER,20.5,40.0,37.0,6.0,0.6656,26.62,6.12,7/10,,minutes_x_rate_vs_line,,7,6.12
+2026-12-21,Zach LaVine,SAC,ORL,Pts+Rebs,OVER,20.5,36.0,30.0,6.0,0.7266,26.16,5.66,7/10,,minutes_x_rate_vs_line,,7,5.66
+2026-12-21,LeBron James,PHI,CHA,Points,OVER,17.5,38.0,33.0,6.0,0.6058,23.02,5.52,7/10,,minutes_x_rate_vs_line,,7,5.52
+2026-12-21,Mikel Brown Jr.,BKN,POR,Pts+Rebs,OVER,19.5,36.2,31.0,5.2,0.6911,25.02,5.52,7/10,,minutes_x_rate_vs_line,,7,5.52
+2026-12-21,Darius Acuff Jr.,SAC,ORL,Pts+Asts,OVER,29.5,40.0,37.0,6.0,0.873,34.92,5.42,7/10,,minutes_x_rate_vs_line,,7,5.42
+2026-12-21,Dejounte Murray,PHX,MIN,Fantasy Score,UNDER,27.5,30.4,25.0,5.4,0.7308,22.22,-5.28,9/10,,minutes_x_rate_vs_line,,9,5.28
+2026-12-21,Mikel Brown Jr.,BKN,POR,Pts+Asts,OVER,21.5,36.2,31.0,5.2,0.7381,26.72,5.22,7/10,,minutes_x_rate_vs_line,,7,5.22
+2026-12-21,Toumani Camara,POR,BKN,Pts+Asts,OVER,15.5,40.0,37.0,6.0,0.5157,20.63,5.13,7/10,,minutes_x_rate_vs_line,,7,5.13
+2026-12-21,Derrick Jones Jr.,DEN,LAC,Points,OVER,7.5,28.1,25.0,3.1,0.4426,12.44,4.94,8/10,,minutes_x_rate_vs_line,,8,4.94
+2026-12-21,Deni Avdija,POR,BKN,Pts+Rebs,OVER,31.5,40.0,36.0,6.0,0.9086,36.34,4.84,7/10,,minutes_x_rate_vs_line,,7,4.84
+2026-12-21,Jonathan Kuminga,MIN,PHX,Pts+Rebs+Asts,OVER,22.5,38.0,34.0,6.0,0.7189,27.32,4.82,7/10,,minutes_x_rate_vs_line,,7,4.82
+2026-12-21,Toumani Camara,POR,BKN,Points,OVER,14.0,40.0,37.0,6.0,0.4695,18.78,4.78,7/10,,minutes_x_rate_vs_line,,7,4.78
+2026-12-21,Zach LaVine,SAC,ORL,Points,OVER,16.5,36.0,30.0,6.0,0.5911,21.28,4.78,7/10,,minutes_x_rate_vs_line,,7,4.78
+2026-12-21,Karl-Anthony Towns,NYK,CLE,Fantasy Score,UNDER,47.5,33.0,33.0,0.0,1.2961,42.77,-4.73,8/10,,minutes_x_rate_vs_line,,8,4.73
+2026-12-21,Deni Avdija,POR,BKN,Rebs+Asts,OVER,13.5,40.0,36.0,6.0,0.4555,18.22,4.72,7/10,,minutes_x_rate_vs_line,,7,4.72
+2026-12-21,Zion Williamson,NOP,MEM,Pts+Asts,OVER,24.5,36.0,36.0,0.0,0.8109,29.19,4.69,7/10,,minutes_x_rate_vs_line,,7,4.69
+2026-12-21,Jrue Holiday,POR,BKN,Rebs+Asts,OVER,8.0,38.0,34.0,6.0,0.3304,12.56,4.56,7/10,Day-To-Day,minutes_x_rate_vs_line,Holiday is questionable for Monday's game against the Nets due to left shoulder soreness.,7,4.56
+2026-12-21,Tre Jones,CHI,MIA,Fantasy Score,OVER,23.5,21.9,19.0,2.9,1.2813,28.06,4.56,8/10,,minutes_x_rate_vs_line,,8,4.56
+2026-12-21,Jake LaRavia,LAL,IND,Fantasy Score,OVER,17.5,29.0,29.0,0.0,0.7587,22.0,4.5,7/10,,minutes_x_rate_vs_line,,7,4.5
+2026-12-21,Tre Jones,CHI,MIA,Pts+Asts,OVER,16.5,21.9,19.0,2.9,0.9533,20.88,4.38,7/10,,minutes_x_rate_vs_line,,7,4.38
+2026-12-21,Klay Thompson,MIA,CHI,Pts+Rebs,OVER,15.5,29.9,27.0,2.9,0.6634,19.84,4.34,7/10,,minutes_x_rate_vs_line,,7,4.34
+2026-12-21,Zach LaVine,SAC,ORL,Pts+Asts,OVER,19.5,36.0,30.0,6.0,0.6621,23.84,4.34,7/10,,minutes_x_rate_vs_line,,7,4.34
+2026-12-21,Jonathan Kuminga,MIN,PHX,Pts+Rebs,OVER,20.5,38.0,34.0,6.0,0.6511,24.74,4.24,7/10,,minutes_x_rate_vs_line,,7,4.24
+2026-12-21,Walker Kessler,LAL,IND,Fantasy Score,OVER,32.5,34.0,34.0,0.0,1.0806,36.74,4.24,8/10,,minutes_x_rate_vs_line,,8,4.24
+2026-12-21,Julius Randle,BKN,POR,Pts+Rebs+Asts,OVER,33.5,38.0,35.0,5.2,0.992,37.7,4.2,7/10,,minutes_x_rate_vs_line,,7,4.2
+2026-12-21,Mikel Brown Jr.,BKN,POR,Points,OVER,17.5,36.2,31.0,5.2,0.5968,21.6,4.1,7/10,,minutes_x_rate_vs_line,,7,4.1
+2026-12-21,Rui Hachimura,DEN,LAC,Pts+Rebs,OVER,18.5,35.2,30.0,5.2,0.6393,22.5,4.0,7/10,,minutes_x_rate_vs_line,,7,4.0

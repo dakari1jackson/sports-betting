@@ -40,8 +40,18 @@ Hachimura went 0/5 on the card. Jokić Fantasy UNDER hit, 32.3 vs 57.5.
 
 ## 2026-12-20
 
-230 candidates logged OPEN. Coarse card (`minutes_plays_2026-12-20.csv`): L10 ≥ 7 and |edge| ≥ 4, 39 rows.
+Graded 2026-12-21 ET. Full log: 93 HIT / 123 MISS of 216 decided, 3 pushes, 11 VOID.
+Overs 81/166. Unders 12/50.
 
-Grade with `python3 scripts/grade_minutes_ledger.py --asof 2026-12-20`.
+Coarse card: 12/39.
+Minutes-under test card: 3/12. Murray 3/5, Strus 0/5, Nembhard 0/2.
+Cumulative minutes unders through Dec 20: 56/114.
+
+## 2026-12-21
+
+256 candidates logged OPEN. Coarse card: 53 rows. Minutes-under test card: Murray Fantasy U27.5 and Towns Fantasy U47.5.
+
+Grade with `python3 scripts/grade_minutes_ledger.py --asof 2026-12-21`.
+
 
 
