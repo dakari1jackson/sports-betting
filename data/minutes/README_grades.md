@@ -49,9 +49,19 @@ Cumulative minutes unders through Dec 20: 56/114.
 
 ## 2026-12-21
 
-256 candidates logged OPEN. Coarse card: 53 rows. Minutes-under test card: Murray Fantasy U27.5 and Towns Fantasy U47.5.
+Graded 2026-12-22 ET. Full log: 106 HIT / 125 MISS of 231 decided, 1 push, 24 VOID.
+Overs 82/193. Unders 24/38.
 
-Grade with `python3 scripts/grade_minutes_ledger.py --asof 2026-12-21`.
+Coarse card: 17/44 decided, 9 VOID.
+Minutes-under test card: 0/2. Murray Fantasy 33.5 vs 27.5. Towns Fantasy 52.8 vs 47.5.
+Cumulative minutes unders through Dec 21: 80/152.
+
+## 2026-12-22
+
+85 candidates logged OPEN. Coarse card: 14 rows. Minutes-under test card: Jamal Shead Fantasy U24.5 and PRA U18.5.
+
+Grade with `python3 scripts/grade_minutes_ledger.py --asof 2026-12-22`.
+
 
 
 

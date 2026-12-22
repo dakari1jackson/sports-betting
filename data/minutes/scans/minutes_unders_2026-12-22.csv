@@ -1,0 +1,3 @@
+asof,player,team,opponent,category,side,line,proj_minutes,base_minutes,minutes_bump,rate_per_min,proj_stat,edge,l10_hits,injury,reason,notes,hits,abs_edge
+2026-12-22,Jamal Shead,TOR,WAS,Fantasy Score,UNDER,24.5,22.9,20.0,2.9,0.8095,18.54,-5.96,9/10,,minutes_x_rate_vs_line,,9,5.96
+2026-12-22,Jamal Shead,TOR,WAS,Pts+Rebs+Asts,UNDER,18.5,22.9,20.0,2.9,0.6055,13.87,-4.63,9/10,,minutes_x_rate_vs_line,,9,4.63
