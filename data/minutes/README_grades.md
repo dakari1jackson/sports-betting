@@ -58,9 +58,19 @@ Cumulative minutes unders through Dec 21: 80/152.
 
 ## 2026-12-22
 
-85 candidates logged OPEN. Coarse card: 14 rows. Minutes-under test card: Jamal Shead Fantasy U24.5 and PRA U18.5.
+Graded 2026-12-23 ET. Full log: 54 HIT / 23 MISS of 77 decided, 8 VOID.
+Unders 12/15.
 
-Grade with `python3 scripts/grade_minutes_ledger.py --asof 2026-12-22`.
+Coarse card: 13/13 decided, Poeltl VOID.
+Minutes-under test card: 2/2, both Jamal Shead.
+Cumulative minutes unders through Dec 22: 92/167.
+
+## 2026-12-23
+
+345 candidates logged OPEN. Coarse card: 86 rows. Minutes-under test card: 7 rows, Ingram, Gordon, and Simons.
+
+Grade with `python3 scripts/grade_minutes_ledger.py --asof 2026-12-23`.
+
 
 
 

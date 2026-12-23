@@ -1,0 +1,8 @@
+asof,player,team,opponent,category,side,line,proj_minutes,base_minutes,minutes_bump,rate_per_min,proj_stat,edge,l10_hits,injury,reason,notes,hits,abs_edge
+2026-12-23,Brandon Ingram,LAC,GSW,Pts+Rebs,UNDER,24.5,26.0,26.0,0.0,0.702,18.25,-6.25,7/10,,minutes_x_rate_vs_line,,7,6.25
+2026-12-23,Aaron Gordon,LAC,GSW,Points,UNDER,13.5,26.0,26.0,0.0,0.289,7.51,-5.99,9/10,,minutes_x_rate_vs_line,,9,5.99
+2026-12-23,Aaron Gordon,LAC,GSW,Pts+Rebs,UNDER,18.5,26.0,26.0,0.0,0.4876,12.68,-5.82,8/10,,minutes_x_rate_vs_line,,8,5.82
+2026-12-23,Aaron Gordon,LAC,GSW,Pts+Rebs+Asts,UNDER,21.5,26.0,26.0,0.0,0.603,15.68,-5.82,9/10,,minutes_x_rate_vs_line,,9,5.82
+2026-12-23,Brandon Ingram,LAC,GSW,Points,UNDER,19.5,26.0,26.0,0.0,0.5262,13.68,-5.82,7/10,,minutes_x_rate_vs_line,,7,5.82
+2026-12-23,Aaron Gordon,LAC,GSW,Pts+Asts,UNDER,15.5,26.0,26.0,0.0,0.4045,10.52,-4.98,9/10,,minutes_x_rate_vs_line,,9,4.98
+2026-12-23,Anfernee Simons,PHI,HOU,Pts+Rebs,UNDER,13.0,22.9,20.0,2.9,0.3848,8.81,-4.19,8/10,,minutes_x_rate_vs_line,,8,4.19
