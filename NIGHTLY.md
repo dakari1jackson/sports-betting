@@ -32,3 +32,13 @@ Minutes coarse card, saved beside the full scan:
 ## What cannot be rebuilt later
 
 PrizePicks lines move and then disappear. A night with no saved board cannot be graded against the line we would have used. Grade only nights that were snapshotted.
+
+
+## Category under cards
+
+After `minutes_scan.py`, the morning loop can rely on `grade_minutes_ledger.py` to grade:
+
+- `data/minutes/scans/points_unders_YYYY-MM-DD.csv`
+- `data/minutes/scans/pts_rebs_unders_YYYY-MM-DD.csv`
+
+Those cards are separate from the mismatch shortlist. Strategy candidates that are not yet cards live in the daily scan notes.
