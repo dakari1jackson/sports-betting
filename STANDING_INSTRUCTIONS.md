@@ -1,5 +1,12 @@
 # Standing instructions
 
+## Top rule
+
+Autonomous background operation. Zero user interaction. Forever.
+
+Nothing in this system waits for the user to open chat, approve a step, answer a prompt, or check in. The nightly loop grades, saves, commits, and sets the next timer on its own, the same way the existing morning timer already runs. If a step would need the user, skip the wait and continue with what can be done without them.
+
+
 Read this before grading, scanning, or adding a card. These are the user's directives. Do not wait for the user to repeat them. Do not pause for approval.
 
 Branch: `cursor/nightly-pick-ledger-2ae5` (PR 4).
