@@ -1,5 +1,7 @@
 # Nightly pick log
 
+Standing directives for every agent: `STANDING_INSTRUCTIONS.md`. Read that file first.
+
 Save the board and every candidate before tip, then grade after finals. Do not wait for a tighter filter before logging. The point is to see which rules actually hit.
 
 Paper research only. Nothing in the ledgers is a placed bet unless `placed` is marked.
