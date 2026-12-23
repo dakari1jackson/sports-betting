@@ -171,7 +171,8 @@ def fanduel_rows(asof: str, captured: str) -> list[dict]:
         if tip_date(event.get("openDate") or "") != asof:
             continue
         name = event.get("name") or ""
-        if "@" not in name:
+        # FanDuel's NBA page also lists novelty games with roster nicknames in parentheses.
+        if "@" not in name or "(" in name:
             continue
         eid = event.get("eventId")
         # Game total from the default event page.
