@@ -67,9 +67,20 @@ Cumulative minutes unders through Dec 22: 92/167.
 
 ## 2026-12-23
 
-345 candidates logged OPEN. Coarse card: 86 rows. Minutes-under test card: 7 rows, Ingram, Gordon, and Simons.
+Graded 2026-12-24 ET. Full log: 142 HIT / 181 MISS of 323 decided, 8 pushes, 14 VOID.
+Unders 31/57.
 
-Grade with `python3 scripts/grade_minutes_ledger.py --asof 2026-12-23`.
+Coarse card: 30/82 decided, 4 VOID.
+Minutes-under test card: 2/7. Ingram 2/2, Gordon 0/4, Simons 0/1.
+Points unders: 6/10. Pts+Rebs unders: 6/13.
+Cumulative minutes unders through Dec 23: 123/224.
+
+## 2026-12-25
+
+90 candidates logged OPEN. Minutes-under test card: none.
+
+Grade with `python3 scripts/grade_minutes_ledger.py --asof 2026-12-25`.
+
 
 
 

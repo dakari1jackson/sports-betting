@@ -1,0 +1,15 @@
+asof,category,side,reason,player,team,opponent,player_metric,player_rank,opp_metric_allowed,opp_soft_rank,opp_tough_rank,strength,status,core_top5,injury,line,board_category,odds_type
+2026-12-25,3-PT Made,OVER,top_player_vs_soft_defense,Jamal Murray,DEN,GS,3.2,10,13.9,7,24,20.0,candidate,False,,2.5,3-PT Made,standard
+2026-12-25,Points,OVER,top_player_vs_soft_defense,Jayson Tatum,BOS,MIA,27.7,6,116.8,6,25,25.0,candidate,False,,27.5,Points,standard
+2026-12-25,Pts+Asts,OVER,top_player_vs_soft_defense,Jayson Tatum,BOS,MIA,34.5,5,145.2,5,26,27.0,candidate,True,,34.5,Pts+Asts,standard
+2026-12-25,Pts+Asts,OVER,top_player_vs_soft_defense,Stephen Curry,GS,DEN,33.2,7,143.1,9,22,21.0,candidate,False,,31.5,Pts+Asts,standard
+2026-12-25,Pts+Rebs,OVER,top_player_vs_soft_defense,Jayson Tatum,BOS,MIA,34.8,7,161.3,7,24,23.0,candidate,False,,35.5,Pts+Rebs,standard
+2026-12-25,Pts+Rebs,OVER,top_player_vs_soft_defense,Stephen Curry,GS,DEN,33.0,11,159.1,10,21,16.0,candidate,False,,31.5,Pts+Rebs,standard
+2026-12-25,Pts+Rebs+Asts,OVER,top_player_vs_soft_defense,Jayson Tatum,BOS,MIA,41.6,6,189.7,6,25,25.0,candidate,False,,43.5,Pts+Rebs+Asts,standard
+2026-12-25,Pts+Rebs+Asts,OVER,top_player_vs_soft_defense,Stephen Curry,GS,DEN,37.1,15,187.3,9,22,13.0,candidate,False,,35.5,Pts+Rebs+Asts,standard
+2026-12-25,Rebounds,OVER,top_player_vs_soft_defense,Walker Kessler,LAL,PHI,11.2,6,46.0,4,27,27.0,candidate,False,,12.5,Rebounds,standard
+2026-12-25,Rebs+Asts,OVER,top_player_vs_soft_defense,Luka Dončić,LAL,PHI,14.3,13,72.7,6,25,18.0,candidate,False,Day-To-Day,14.5,Rebs+Asts,standard
+2026-12-25,Rebs+Asts,OVER,top_player_vs_soft_defense,Jayson Tatum,BOS,MIA,13.9,18,72.9,5,26,14.0,candidate,False,,15.0,Rebs+Asts,standard
+2026-12-25,Rebs+Asts,OVER,top_player_vs_soft_defense,Walker Kessler,LAL,PHI,13.2,21,72.7,6,25,10.0,candidate,False,,14.5,Rebs+Asts,standard
+2026-12-25,Rebs+Asts,UNDER,bottom_player_vs_tough_defense,Bennett Stirtz,OKC,MIN,3.6,239,66.4,26,5,31.0,candidate,False,,4.5,Rebs+Asts,standard
+2026-12-25,Turnovers,UNDER,bottom_player_vs_tough_defense,Trey Lyles,MIN,OKC,0.7,231,14.3,22,9,27.0,candidate,False,,0.5,Turnovers,standard

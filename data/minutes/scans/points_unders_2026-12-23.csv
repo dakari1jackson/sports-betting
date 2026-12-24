@@ -1,11 +1,11 @@
 asof,player,team,opponent,category,side,line,proj_minutes,base_minutes,minutes_bump,rate_per_min,proj_stat,edge,l10_hits,injury,reason,actual,result
-2026-12-23,Aaron Gordon,LAC,GSW,Points,UNDER,13.5,26.0,26.0,0.0,0.289,7.51,-5.99,9/10,,minutes_x_rate_vs_line,,OPEN
-2026-12-23,Brandon Ingram,LAC,GSW,Points,UNDER,19.5,26.0,26.0,0.0,0.5262,13.68,-5.82,7/10,,minutes_x_rate_vs_line,,OPEN
-2026-12-23,Andrew Nembhard,IND,PHX,Points,UNDER,14.5,40.0,37.0,6.0,0.2832,11.33,-3.17,9/10,,minutes_x_rate_vs_line,,OPEN
-2026-12-23,Derik Queen,NOP,OKC,Points,UNDER,10.5,18.0,18.0,0.0,0.4143,7.46,-3.04,6/10,,minutes_x_rate_vs_line,,OPEN
-2026-12-23,Jalen Brunson,NYK,UTA,Points,UNDER,27.0,37.0,37.0,0.0,0.6521,24.13,-2.87,6/10,Day-To-Day,minutes_x_rate_vs_line,,OPEN
-2026-12-23,Anfernee Simons,PHI,HOU,Points,UNDER,10.5,22.9,20.0,2.9,0.3338,7.64,-2.86,8/10,,minutes_x_rate_vs_line,,OPEN
-2026-12-23,Max Strus,LAC,GSW,Points,UNDER,9.5,24.0,24.0,0.0,0.2869,6.89,-2.61,7/10,,minutes_x_rate_vs_line,,OPEN
-2026-12-23,Domantas Sabonis,SAC,DAL,Points,UNDER,14.5,27.4,22.0,5.4,0.4349,11.91,-2.59,7/10,Day-To-Day,minutes_x_rate_vs_line,,OPEN
-2026-12-23,OG Anunoby,NYK,UTA,Points,UNDER,18.5,33.0,33.0,0.0,0.4888,16.13,-2.37,7/10,,minutes_x_rate_vs_line,,OPEN
-2026-12-23,Karl-Anthony Towns,NYK,UTA,Points,UNDER,23.5,33.0,33.0,0.0,0.6414,21.17,-2.33,8/10,,minutes_x_rate_vs_line,,OPEN
+2026-12-23,Aaron Gordon,LAC,GSW,Points,UNDER,13.5,26.0,26.0,0.0,0.289,7.51,-5.99,9/10,,minutes_x_rate_vs_line,19.0,MISS
+2026-12-23,Brandon Ingram,LAC,GSW,Points,UNDER,19.5,26.0,26.0,0.0,0.5262,13.68,-5.82,7/10,,minutes_x_rate_vs_line,11.0,HIT
+2026-12-23,Andrew Nembhard,IND,PHX,Points,UNDER,14.5,40.0,37.0,6.0,0.2832,11.33,-3.17,9/10,,minutes_x_rate_vs_line,4.0,HIT
+2026-12-23,Derik Queen,NOP,OKC,Points,UNDER,10.5,18.0,18.0,0.0,0.4143,7.46,-3.04,6/10,,minutes_x_rate_vs_line,7.0,HIT
+2026-12-23,Jalen Brunson,NYK,UTA,Points,UNDER,27.0,37.0,37.0,0.0,0.6521,24.13,-2.87,6/10,Day-To-Day,minutes_x_rate_vs_line,29.0,MISS
+2026-12-23,Anfernee Simons,PHI,HOU,Points,UNDER,10.5,22.9,20.0,2.9,0.3338,7.64,-2.86,8/10,,minutes_x_rate_vs_line,12.0,MISS
+2026-12-23,Max Strus,LAC,GSW,Points,UNDER,9.5,24.0,24.0,0.0,0.2869,6.89,-2.61,7/10,,minutes_x_rate_vs_line,18.0,MISS
+2026-12-23,Domantas Sabonis,SAC,DAL,Points,UNDER,14.5,27.4,22.0,5.4,0.4349,11.91,-2.59,7/10,Day-To-Day,minutes_x_rate_vs_line,14.0,HIT
+2026-12-23,OG Anunoby,NYK,UTA,Points,UNDER,18.5,33.0,33.0,0.0,0.4888,16.13,-2.37,7/10,,minutes_x_rate_vs_line,12.0,HIT
+2026-12-23,Karl-Anthony Towns,NYK,UTA,Points,UNDER,23.5,33.0,33.0,0.0,0.6414,21.17,-2.33,8/10,,minutes_x_rate_vs_line,22.0,HIT

@@ -1168,376 +1168,479 @@ pick_id,asof,recorded_at_et,player,team,opponent,category,side,line,player_metri
 20261222-061,2026-12-22,2026-12-22 10:11:43 EST,Allen Graves,TOR,WSH,Turnovers,UNDER,0.5,0.3,247,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,0.0,HIT,,0.5,HIT,True
 20261222-062,2026-12-22,2026-12-22 10:11:43 EST,RJ Barrett,TOR,WSH,Two Pointers Made,OVER,6.0,6.1,21,6,25,10.0,top_player_vs_soft_defense,0.0,False,3.0,MISS,,6.0,MISS,False
 20261222-063,2026-12-22,2026-12-22 10:11:43 EST,Bennett Stirtz,OKC,DET,Two Pointers Made,UNDER,,1.1,227,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,1.0,OPEN,,1.0,PUSH,False
-20261223-001,2026-12-23,2026-12-23 10:12:54 EST,Luka Dončić,LAL,DEN,3-PT Attempted,OVER,12.5,13.4,1,7,24,29.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-002,2026-12-23,2026-12-23 10:12:54 EST,LaMelo Ball,MIN,MIL,3-PT Attempted,OVER,10.5,9.6,3,2,29,32.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,True
-20261223-003,2026-12-23,2026-12-23 10:12:54 EST,Lauri Markkanen,UTAH,NY,3-PT Attempted,OVER,9.0,9.0,8,4,27,25.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-004,2026-12-23,2026-12-23 10:12:54 EST,Darius Acuff Jr.,SAC,DAL,3-PT Attempted,OVER,8.0,8.8,10,8,23,19.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-005,2026-12-23,2026-12-23 10:12:54 EST,Toumani Camara,POR,BOS,3-PT Attempted,OVER,8.0,7.5,18,3,28,16.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-006,2026-12-23,2026-12-23 10:12:54 EST,Day'Ron Sharpe,BKN,SAS,3-PT Attempted,UNDER,,0.9,225,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,injury: Day-To-Day,,,False
-20261223-007,2026-12-23,2026-12-23 10:12:54 EST,Neemias Queta,BOS,POR,3-PT Attempted,UNDER,,0.5,229,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,injury: Day-To-Day,,,False
-20261223-008,2026-12-23,2026-12-23 10:12:54 EST,Zach Edey,MEM,TOR,3-PT Attempted,UNDER,,0.1,237,30,1,35.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-009,2026-12-23,2026-12-23 10:12:54 EST,Charles Bassey,GS,LAC,3-PT Attempted,UNDER,,0.1,238,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-010,2026-12-23,2026-12-23 10:12:54 EST,Ivica Zubac,IND,PHX,3-PT Attempted,UNDER,,0.0,241,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,injury: Day-To-Day,,,False
-20261223-011,2026-12-23,2026-12-23 10:12:54 EST,Mitchell Robinson,BOS,POR,3-PT Attempted,UNDER,,0.0,246,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-012,2026-12-23,2026-12-23 10:12:54 EST,Luka Dončić,LAL,DEN,3-PT Made,OVER,4.5,4.8,1,5,26,31.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,True
-20261223-013,2026-12-23,2026-12-23 10:12:54 EST,LaMelo Ball,MIN,MIL,3-PT Made,OVER,,3.6,4,2,29,31.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,True
-20261223-014,2026-12-23,2026-12-23 10:12:54 EST,Lauri Markkanen,UTAH,NY,3-PT Made,OVER,,3.2,10,10,21,17.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-015,2026-12-23,2026-12-23 10:12:54 EST,James Harden,CLE,WSH,3-PT Made,OVER,2.5,2.9,17,7,24,13.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-016,2026-12-23,2026-12-23 10:12:54 EST,Darius Acuff Jr.,SAC,DAL,3-PT Made,OVER,,2.8,21,9,22,7.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-017,2026-12-23,2026-12-23 10:12:54 EST,Zach LaVine,SAC,DAL,3-PT Made,OVER,,2.8,23,9,22,5.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-018,2026-12-23,2026-12-23 10:12:54 EST,Neemias Queta,BOS,POR,3-PT Made,UNDER,,0.3,225,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,injury: Day-To-Day,,,False
-20261223-019,2026-12-23,2026-12-23 10:12:54 EST,Dominick Barlow,PHI,HOU,3-PT Made,UNDER,,0.2,230,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-020,2026-12-23,2026-12-23 10:12:54 EST,Zach Edey,MEM,TOR,3-PT Made,UNDER,,0.1,233,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-021,2026-12-23,2026-12-23 10:12:54 EST,Jakob Poeltl,TOR,MEM,3-PT Made,UNDER,,0.0,238,24,7,29.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,injury: Day-To-Day,,,False
-20261223-022,2026-12-23,2026-12-23 10:12:54 EST,Ausar Thompson,DET,ATL,3-PT Made,UNDER,,0.0,240,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-023,2026-12-23,2026-12-23 10:12:54 EST,Mitchell Robinson,BOS,POR,3-PT Made,UNDER,,0.0,246,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,True
-20261223-024,2026-12-23,2026-12-23 10:12:54 EST,Trae Young,WSH,CLE,Assists,OVER,8.5,9.0,1,5,26,31.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,True
-20261223-025,2026-12-23,2026-12-23 10:12:54 EST,Davion Mitchell,MIA,CHI,Assists,OVER,8.5,8.9,2,7,24,28.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-026,2026-12-23,2026-12-23 10:12:54 EST,Nikola Jokić,DEN,LAL,Assists,OVER,8.5,8.9,3,9,22,25.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-027,2026-12-23,2026-12-23 10:12:54 EST,Josh Giddey,CHI,MIA,Assists,OVER,8.5,8.9,4,6,25,27.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-028,2026-12-23,2026-12-23 10:12:54 EST,Luka Dončić,LAL,DEN,Assists,OVER,7.5,7.8,7,4,27,26.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-029,2026-12-23,2026-12-23 10:12:54 EST,Darius Garland,LAC,GS,Assists,OVER,,7.0,14,2,29,21.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-030,2026-12-23,2026-12-23 10:12:54 EST,James Harden,CLE,WSH,Assists,OVER,7.0,6.6,19,1,30,17.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-031,2026-12-23,2026-12-23 10:12:54 EST,LaMelo Ball,MIN,MIL,Assists,OVER,7.0,6.4,21,3,28,13.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-032,2026-12-23,2026-12-23 10:12:54 EST,Anfernee Simons,PHI,HOU,Assists,UNDER,1.5,1.1,230,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-033,2026-12-23,2026-12-23 10:12:54 EST,Zach Edey,MEM,TOR,Assists,UNDER,,1.0,235,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-034,2026-12-23,2026-12-23 10:12:54 EST,Mitchell Robinson,BOS,POR,Assists,UNDER,,0.9,237,30,1,35.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-035,2026-12-23,2026-12-23 10:12:54 EST,Allen Graves,TOR,MEM,Assists,UNDER,,0.7,243,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-036,2026-12-23,2026-12-23 10:12:54 EST,Nate Ament,MIL,MIN,Assists,UNDER,,0.7,244,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,injury: Day-To-Day,,,False
-20261223-037,2026-12-23,2026-12-23 10:12:54 EST,Isaiah Stewart,MEM,TOR,Assists,UNDER,,0.6,246,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,True
-20261223-038,2026-12-23,2026-12-23 10:12:54 EST,Jamison Battle,TOR,MEM,Assists,UNDER,,0.5,247,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,True
-20261223-039,2026-12-23,2026-12-23 10:12:54 EST,Dominick Barlow,PHI,HOU,Assists,UNDER,,0.5,248,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-040,2026-12-23,2026-12-23 10:12:54 EST,Cooper Flagg,DAL,SAC,Blks+Stls,OVER,2.5,3.1,4,8,23,25.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-041,2026-12-23,2026-12-23 10:12:54 EST,Collin Murray-Boyles,TOR,MEM,Blks+Stls,OVER,,3.1,5,1,30,31.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,True
-20261223-042,2026-12-23,2026-12-23 10:12:54 EST,Ausar Thompson,DET,ATL,Blks+Stls,OVER,2.5,2.6,12,4,27,21.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-043,2026-12-23,2026-12-23 10:12:54 EST,Daniel Gafford,DAL,SAC,Blks+Stls,OVER,,2.5,13,8,23,16.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-044,2026-12-23,2026-12-23 10:12:54 EST,Bam Adebayo,MIA,CHI,Blks+Stls,OVER,,2.4,16,9,22,12.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-045,2026-12-23,2026-12-23 10:12:54 EST,Giannis Antetokounmpo,MIA,CHI,Blks+Stls,OVER,,2.4,17,9,22,11.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-046,2026-12-23,2026-12-23 10:12:54 EST,Jaden McDaniels,MIN,MIL,Blks+Stls,OVER,,2.3,18,3,28,16.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-047,2026-12-23,2026-12-23 10:12:54 EST,Ivica Zubac,IND,PHX,Blks+Stls,UNDER,,0.7,233,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,injury: Day-To-Day,,,False
-20261223-048,2026-12-23,2026-12-23 10:12:54 EST,Obi Toppin,IND,PHX,Blks+Stls,UNDER,,0.6,236,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-049,2026-12-23,2026-12-23 10:12:54 EST,Svi Mykhailiuk,UTAH,NY,Blks+Stls,UNDER,,0.6,242,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-050,2026-12-23,2026-12-23 10:12:54 EST,Tyrese Proctor,CLE,WSH,Blks+Stls,UNDER,,0.4,248,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-051,2026-12-23,2026-12-23 10:12:54 EST,Tre Johnson,WSH,CLE,Blks+Stls,UNDER,,0.4,249,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-052,2026-12-23,2026-12-23 10:12:54 EST,Aday Mara,OKC,NO,Blocked Shots,OVER,,1.7,5,2,29,30.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,True
-20261223-053,2026-12-23,2026-12-23 10:12:54 EST,Daniel Gafford,DAL,SAC,Blocked Shots,OVER,,1.5,7,5,26,25.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-054,2026-12-23,2026-12-23 10:12:54 EST,Collin Murray-Boyles,TOR,MEM,Blocked Shots,OVER,,1.4,10,1,30,26.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-055,2026-12-23,2026-12-23 10:12:54 EST,Kel'el Ware,MIL,MIN,Blocked Shots,OVER,,1.2,13,3,28,21.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-056,2026-12-23,2026-12-23 10:12:54 EST,Ausar Thompson,DET,ATL,Blocked Shots,OVER,,1.1,20,6,25,11.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-057,2026-12-23,2026-12-23 10:12:54 EST,Isaiah Stewart,MEM,TOR,Blocked Shots,OVER,,1.1,23,4,27,10.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-058,2026-12-23,2026-12-23 10:12:54 EST,Julius Randle,BKN,SAS,Blocked Shots,UNDER,,0.1,226,30,1,35.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-059,2026-12-23,2026-12-23 10:12:54 EST,Mikel Brown Jr.,BKN,SAS,Blocked Shots,UNDER,,0.1,228,30,1,35.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-060,2026-12-23,2026-12-23 10:12:54 EST,Anfernee Simons,PHI,HOU,Blocked Shots,UNDER,,0.1,237,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-061,2026-12-23,2026-12-23 10:12:54 EST,Tyrese Proctor,CLE,WSH,Blocked Shots,UNDER,,0.1,239,29,2,34.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-062,2026-12-23,2026-12-23 10:12:54 EST,Kevin Porter Jr.,ORL,CHA,Blocked Shots,UNDER,,0.0,243,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-063,2026-12-23,2026-12-23 10:12:54 EST,Tre Johnson,WSH,CLE,Blocked Shots,UNDER,,0.0,246,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,True
-20261223-064,2026-12-23,2026-12-23 10:12:54 EST,Karl-Anthony Towns,NY,UTAH,Defensive Rebounds,OVER,10.0,10.3,1,10,21,26.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-065,2026-12-23,2026-12-23 10:12:54 EST,Isaiah Hartenstein,OKC,NO,Defensive Rebounds,OVER,7.5,8.1,7,2,29,28.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-066,2026-12-23,2026-12-23 10:12:54 EST,Rudy Gobert,MIN,MIL,Defensive Rebounds,OVER,7.5,6.8,14,5,26,18.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-067,2026-12-23,2026-12-23 10:12:54 EST,Ausar Thompson,DET,ATL,Defensive Rebounds,OVER,5.5,6.1,24,7,24,6.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-068,2026-12-23,2026-12-23 10:12:54 EST,Grant Williams,CHA,ORL,Defensive Rebounds,UNDER,,1.8,225,24,7,29.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-069,2026-12-23,2026-12-23 10:12:54 EST,Kobe Sanders,LAC,GS,Defensive Rebounds,UNDER,,1.7,228,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-070,2026-12-23,2026-12-23 10:12:54 EST,Darius Garland,LAC,GS,Defensive Rebounds,UNDER,,1.7,229,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-071,2026-12-23,2026-12-23 10:12:54 EST,Jamal Shead,TOR,MEM,Defensive Rebounds,UNDER,,1.4,239,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-072,2026-12-23,2026-12-23 10:12:54 EST,Anfernee Simons,PHI,HOU,Defensive Rebounds,UNDER,,1.2,244,30,1,35.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-073,2026-12-23,2026-12-23 10:12:54 EST,Luka Dončić,LAL,DEN,FG Attempted,OVER,25.0,25.7,1,4,27,32.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,True
-20261223-074,2026-12-23,2026-12-23 10:12:54 EST,Jalen Brunson,NY,UTAH,FG Attempted,OVER,20.0,21.0,6,10,21,21.0,top_player_vs_soft_defense,0.0,False,,OPEN,injury: Day-To-Day,,,False
-20261223-075,2026-12-23,2026-12-23 10:12:54 EST,Devin Booker,PHX,IND,FG Attempted,OVER,22.5,19.2,9,8,23,20.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-076,2026-12-23,2026-12-23 10:12:54 EST,Donovan Mitchell,CLE,WSH,FG Attempted,OVER,19.0,18.7,10,2,29,25.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-077,2026-12-23,2026-12-23 10:12:54 EST,Anthony Davis,WSH,CLE,FG Attempted,OVER,17.0,17.6,15,7,24,15.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-078,2026-12-23,2026-12-23 10:12:54 EST,Giannis Antetokounmpo,MIA,CHI,FG Attempted,OVER,17.0,17.6,16,1,30,20.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-079,2026-12-23,2026-12-23 10:12:54 EST,Austin Reaves,LAL,DEN,FG Attempted,OVER,17.0,17.5,17,4,27,16.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-080,2026-12-23,2026-12-23 10:12:54 EST,LaMelo Ball,MIN,MIL,FG Attempted,OVER,18.5,16.8,22,3,28,12.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-081,2026-12-23,2026-12-23 10:12:54 EST,Baylor Scheierman,BOS,POR,FG Attempted,UNDER,5.0,5.4,227,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-082,2026-12-23,2026-12-23 10:12:54 EST,Jusuf Nurkić,UTAH,NY,FG Attempted,UNDER,5.0,5.1,233,24,7,29.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-083,2026-12-23,2026-12-23 10:12:54 EST,Sion James,CHA,ORL,FG Attempted,UNDER,,4.7,237,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-084,2026-12-23,2026-12-23 10:12:54 EST,Royce O'Neale,CHA,ORL,FG Attempted,UNDER,,4.5,239,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-085,2026-12-23,2026-12-23 10:12:54 EST,Kris Murray,MEM,TOR,FG Attempted,UNDER,,3.9,244,30,1,35.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-086,2026-12-23,2026-12-23 10:12:54 EST,Mitchell Robinson,BOS,POR,FG Attempted,UNDER,,3.2,248,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-087,2026-12-23,2026-12-23 10:12:54 EST,Ryan Kalkbrenner,CHA,ORL,FG Attempted,UNDER,,2.9,249,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,True
-20261223-088,2026-12-23,2026-12-23 10:12:54 EST,Luka Dončić,LAL,DEN,FG Made,OVER,,11.8,1,4,27,32.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,True
-20261223-089,2026-12-23,2026-12-23 10:12:54 EST,Shai Gilgeous-Alexander,OKC,NO,FG Made,OVER,11.5,10.9,4,9,22,24.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-090,2026-12-23,2026-12-23 10:12:54 EST,Giannis Antetokounmpo,MIA,CHI,FG Made,OVER,10.5,10.6,5,1,30,31.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,True
-20261223-091,2026-12-23,2026-12-23 10:12:54 EST,Anthony Davis,WSH,CLE,FG Made,OVER,8.5,9.2,7,8,23,22.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-092,2026-12-23,2026-12-23 10:12:54 EST,Cooper Flagg,DAL,SAC,FG Made,OVER,,9.0,9,6,25,22.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-093,2026-12-23,2026-12-23 10:12:54 EST,Donovan Mitchell,CLE,WSH,FG Made,OVER,9.0,9.0,10,7,24,20.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-094,2026-12-23,2026-12-23 10:12:54 EST,Stephen Curry,GS,LAC,FG Made,OVER,,8.6,15,3,28,19.0,top_player_vs_soft_defense,0.0,False,,OPEN,injury: Day-To-Day,,,False
-20261223-095,2026-12-23,2026-12-23 10:12:54 EST,Alperen Şengün,HOU,PHI,FG Made,OVER,,8.5,18,10,21,9.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-096,2026-12-23,2026-12-23 10:12:54 EST,Austin Reaves,LAL,DEN,FG Made,OVER,8.0,8.3,19,4,27,14.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-097,2026-12-23,2026-12-23 10:12:54 EST,Sidy Cissoko,POR,BOS,FG Made,UNDER,,2.3,228,30,1,35.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-098,2026-12-23,2026-12-23 10:12:54 EST,Svi Mykhailiuk,UTAH,NY,FG Made,UNDER,,2.3,231,29,2,34.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-099,2026-12-23,2026-12-23 10:12:54 EST,Baylor Scheierman,BOS,POR,FG Made,UNDER,,2.3,232,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-100,2026-12-23,2026-12-23 10:12:54 EST,Nate Ament,MIL,MIN,FG Made,UNDER,,2.3,233,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,injury: Day-To-Day,,,False
-20261223-101,2026-12-23,2026-12-23 10:12:54 EST,Allen Graves,TOR,MEM,FG Made,UNDER,,2.2,236,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-102,2026-12-23,2026-12-23 10:12:54 EST,Mitchell Robinson,BOS,POR,FG Made,UNDER,,2.2,238,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-103,2026-12-23,2026-12-23 10:12:54 EST,Pete Nance,MIL,MIN,FG Made,UNDER,,2.1,240,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-104,2026-12-23,2026-12-23 10:12:54 EST,Ryan Kalkbrenner,CHA,ORL,FG Made,UNDER,,2.0,242,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-105,2026-12-23,2026-12-23 10:12:54 EST,Kris Murray,MEM,TOR,FG Made,UNDER,,1.9,243,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-106,2026-12-23,2026-12-23 10:12:54 EST,Royce O'Neale,CHA,ORL,FG Made,UNDER,,1.6,245,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,True
-20261223-107,2026-12-23,2026-12-23 10:12:54 EST,Sion James,CHA,ORL,FG Made,UNDER,,1.6,246,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,True
-20261223-108,2026-12-23,2026-12-23 10:12:54 EST,Keon Ellis,BKN,SAS,FG Made,UNDER,,1.5,248,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-109,2026-12-23,2026-12-23 10:12:54 EST,Luka Dončić,LAL,DEN,Fantasy Score,OVER,,58.04,2,9,22,26.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-110,2026-12-23,2026-12-23 10:12:54 EST,Giannis Antetokounmpo,MIA,CHI,Fantasy Score,OVER,56.5,54.69,3,3,28,31.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,True
-20261223-111,2026-12-23,2026-12-23 10:12:54 EST,Cooper Flagg,DAL,SAC,Fantasy Score,OVER,,52.33,4,4,27,29.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,True
-20261223-112,2026-12-23,2026-12-23 10:12:54 EST,Anthony Davis,WSH,CLE,Fantasy Score,OVER,45.5,48.21,7,8,23,22.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-113,2026-12-23,2026-12-23 10:12:54 EST,Shai Gilgeous-Alexander,OKC,NO,Fantasy Score,OVER,,47.17,9,2,29,26.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-114,2026-12-23,2026-12-23 10:12:54 EST,Karl-Anthony Towns,NY,UTAH,Fantasy Score,OVER,46.5,45.43,12,5,26,20.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-115,2026-12-23,2026-12-23 10:12:54 EST,Donovan Mitchell,CLE,WSH,Fantasy Score,OVER,42.5,41.26,16,6,25,15.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-116,2026-12-23,2026-12-23 10:12:54 EST,Bam Adebayo,MIA,CHI,Fantasy Score,OVER,41.5,41.09,17,3,28,17.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-117,2026-12-23,2026-12-23 10:12:54 EST,Stephen Curry,GS,LAC,Fantasy Score,OVER,,40.47,19,7,24,11.0,top_player_vs_soft_defense,0.0,False,,OPEN,injury: Day-To-Day,,,False
-20261223-118,2026-12-23,2026-12-23 10:12:54 EST,Jalen Brunson,NY,UTAH,Fantasy Score,OVER,39.5,39.08,22,5,26,10.0,top_player_vs_soft_defense,0.0,False,,OPEN,injury: Day-To-Day,,,False
-20261223-119,2026-12-23,2026-12-23 10:12:54 EST,Austin Reaves,LAL,DEN,Fantasy Score,OVER,,38.7,25,9,22,3.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-120,2026-12-23,2026-12-23 10:12:54 EST,Jamison Battle,TOR,MEM,Fantasy Score,UNDER,,15.27,227,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-121,2026-12-23,2026-12-23 10:12:54 EST,Allen Graves,TOR,MEM,Fantasy Score,UNDER,,14.87,228,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-122,2026-12-23,2026-12-23 10:12:54 EST,Kris Murray,MEM,TOR,Fantasy Score,UNDER,,14.41,232,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-123,2026-12-23,2026-12-23 10:12:54 EST,Kentavious Caldwell-Pope,PHI,HOU,Fantasy Score,UNDER,,14.15,234,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-124,2026-12-23,2026-12-23 10:12:54 EST,Anfernee Simons,PHI,HOU,Fantasy Score,UNDER,,13.75,235,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-125,2026-12-23,2026-12-23 10:12:54 EST,Grant Williams,CHA,ORL,Fantasy Score,UNDER,,13.55,237,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-126,2026-12-23,2026-12-23 10:12:54 EST,Svi Mykhailiuk,UTAH,NY,Fantasy Score,UNDER,,12.84,240,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-127,2026-12-23,2026-12-23 10:12:54 EST,Pete Nance,MIL,MIN,Fantasy Score,UNDER,,12.64,242,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-128,2026-12-23,2026-12-23 10:12:54 EST,Nate Ament,MIL,MIN,Fantasy Score,UNDER,,12.47,243,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,injury: Day-To-Day,,,False
-20261223-129,2026-12-23,2026-12-23 10:12:54 EST,Sion James,CHA,ORL,Fantasy Score,UNDER,,11.79,245,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-130,2026-12-23,2026-12-23 10:12:54 EST,Keon Ellis,BKN,SAS,Fantasy Score,UNDER,,11.67,246,29,2,34.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,True
-20261223-131,2026-12-23,2026-12-23 10:12:54 EST,Royce O'Neale,CHA,ORL,Fantasy Score,UNDER,,10.87,248,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-132,2026-12-23,2026-12-23 10:12:54 EST,Giannis Antetokounmpo,MIA,CHI,Free Throws Attempted,OVER,9.5,9.4,2,7,24,28.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-133,2026-12-23,2026-12-23 10:12:54 EST,Cooper Flagg,DAL,SAC,Free Throws Attempted,OVER,,8.2,4,3,28,30.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,True
-20261223-134,2026-12-23,2026-12-23 10:12:54 EST,Victor Wembanyama,SAS,BKN,Free Throws Attempted,OVER,,8.2,5,6,25,26.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-135,2026-12-23,2026-12-23 10:12:54 EST,Shai Gilgeous-Alexander,OKC,NO,Free Throws Attempted,OVER,9.0,8.2,6,2,29,29.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-136,2026-12-23,2026-12-23 10:12:54 EST,Jayson Tatum,BOS,POR,Free Throws Attempted,OVER,7.0,8.1,8,4,27,25.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-137,2026-12-23,2026-12-23 10:12:54 EST,Bam Adebayo,MIA,CHI,Free Throws Attempted,OVER,6.5,7.3,12,7,24,18.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-138,2026-12-23,2026-12-23 10:12:54 EST,Jalen Brunson,NY,UTAH,Free Throws Attempted,OVER,6.0,6.2,22,1,30,14.0,top_player_vs_soft_defense,0.0,False,,OPEN,injury: Day-To-Day,,,False
-20261223-139,2026-12-23,2026-12-23 10:12:54 EST,Tyrese Proctor,CLE,WSH,Free Throws Attempted,UNDER,,0.8,228,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-140,2026-12-23,2026-12-23 10:12:54 EST,Reed Sheppard,HOU,PHI,Free Throws Attempted,UNDER,,0.7,229,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-141,2026-12-23,2026-12-23 10:12:54 EST,Max Strus,LAC,GS,Free Throws Attempted,UNDER,,0.7,232,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-142,2026-12-23,2026-12-23 10:12:54 EST,Meleek Thomas,CLE,WSH,Free Throws Attempted,UNDER,,0.6,235,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-143,2026-12-23,2026-12-23 10:12:54 EST,Dominick Barlow,PHI,HOU,Free Throws Attempted,UNDER,1.5,0.6,236,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-144,2026-12-23,2026-12-23 10:12:54 EST,Matisse Thybulle,LAL,DEN,Free Throws Attempted,UNDER,,0.6,238,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-145,2026-12-23,2026-12-23 10:12:54 EST,Patrick Williams,CHI,MIA,Free Throws Attempted,UNDER,,0.5,242,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-146,2026-12-23,2026-12-23 10:12:54 EST,Kentavious Caldwell-Pope,PHI,HOU,Free Throws Attempted,UNDER,,0.5,243,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-147,2026-12-23,2026-12-23 10:12:54 EST,Buddy Hield,CHI,MIA,Free Throws Attempted,UNDER,,0.4,244,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-148,2026-12-23,2026-12-23 10:12:54 EST,Cooper Flagg,DAL,SAC,Free Throws Made,OVER,,7.2,2,5,26,30.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,True
-20261223-149,2026-12-23,2026-12-23 10:12:54 EST,Shai Gilgeous-Alexander,OKC,NO,Free Throws Made,OVER,,7.0,5,2,29,30.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,True
-20261223-150,2026-12-23,2026-12-23 10:12:54 EST,Jayson Tatum,BOS,POR,Free Throws Made,OVER,5.5,6.8,7,4,27,26.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-151,2026-12-23,2026-12-23 10:12:54 EST,Victor Wembanyama,SAS,BKN,Free Throws Made,OVER,6.5,6.5,9,6,25,22.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-152,2026-12-23,2026-12-23 10:12:54 EST,Giannis Antetokounmpo,MIA,CHI,Free Throws Made,OVER,6.0,5.8,13,7,24,17.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-153,2026-12-23,2026-12-23 10:12:54 EST,Bam Adebayo,MIA,CHI,Free Throws Made,OVER,,5.4,17,7,24,13.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-154,2026-12-23,2026-12-23 10:12:54 EST,Anthony Davis,WSH,CLE,Free Throws Made,OVER,4.5,5.2,22,10,21,5.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-155,2026-12-23,2026-12-23 10:12:54 EST,Trae Young,WSH,CLE,Free Throws Made,OVER,,5.2,24,10,21,3.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-156,2026-12-23,2026-12-23 10:12:54 EST,Jalen Brunson,NY,UTAH,Free Throws Made,OVER,,4.9,25,1,30,11.0,top_player_vs_soft_defense,0.0,False,,OPEN,injury: Day-To-Day,,,False
-20261223-157,2026-12-23,2026-12-23 10:12:54 EST,Tyrese Proctor,CLE,WSH,Free Throws Made,UNDER,,0.6,227,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-158,2026-12-23,2026-12-23 10:12:54 EST,Dean Wade,PHI,HOU,Free Throws Made,UNDER,,0.5,229,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-159,2026-12-23,2026-12-23 10:12:54 EST,Matisse Thybulle,LAL,DEN,Free Throws Made,UNDER,,0.5,230,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-160,2026-12-23,2026-12-23 10:12:54 EST,Patrick Williams,CHI,MIA,Free Throws Made,UNDER,,0.5,231,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-161,2026-12-23,2026-12-23 10:12:54 EST,Jordan Goodwin,PHX,IND,Free Throws Made,UNDER,,0.5,233,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-162,2026-12-23,2026-12-23 10:12:54 EST,Herbert Jones,NO,OKC,Free Throws Made,UNDER,,0.5,235,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-163,2026-12-23,2026-12-23 10:12:54 EST,Meleek Thomas,CLE,WSH,Free Throws Made,UNDER,,0.4,237,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-164,2026-12-23,2026-12-23 10:12:54 EST,Buddy Hield,CHI,MIA,Free Throws Made,UNDER,,0.4,238,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-165,2026-12-23,2026-12-23 10:12:54 EST,Kentavious Caldwell-Pope,PHI,HOU,Free Throws Made,UNDER,,0.4,241,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-166,2026-12-23,2026-12-23 10:12:54 EST,Dominick Barlow,PHI,HOU,Free Throws Made,UNDER,,0.3,243,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-167,2026-12-23,2026-12-23 10:12:54 EST,Luka Dončić,LAL,DEN,Minutes Played,OVER,,36.4,2,2,29,33.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,True
-20261223-168,2026-12-23,2026-12-23 10:12:54 EST,Austin Reaves,LAL,DEN,Minutes Played,OVER,,36.3,3,2,29,32.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,True
-20261223-169,2026-12-23,2026-12-23 10:12:54 EST,Jalen Brunson,NY,UTAH,Minutes Played,OVER,,35.3,8,9,22,20.0,top_player_vs_soft_defense,0.0,False,,OPEN,injury: Day-To-Day,,,False
-20261223-170,2026-12-23,2026-12-23 10:12:54 EST,Davion Mitchell,MIA,CHI,Minutes Played,OVER,,35.2,9,7,24,21.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-171,2026-12-23,2026-12-23 10:12:54 EST,Shai Gilgeous-Alexander,OKC,NO,Minutes Played,OVER,,34.4,17,1,30,19.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-172,2026-12-23,2026-12-23 10:12:54 EST,Donovan Mitchell,CLE,WSH,Minutes Played,OVER,,34.1,22,5,26,10.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-173,2026-12-23,2026-12-23 10:12:54 EST,Desmond Bane,ORL,CHA,Minutes Played,OVER,,34.0,23,3,28,11.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-174,2026-12-23,2026-12-23 10:12:54 EST,Michael Porter Jr.,BKN,SAS,Minutes Played,OVER,,33.9,25,10,21,2.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-175,2026-12-23,2026-12-23 10:12:54 EST,Reed Sheppard,HOU,PHI,Minutes Played,UNDER,,19.5,229,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-176,2026-12-23,2026-12-23 10:12:54 EST,Morez Johnson Jr.,DAL,SAC,Minutes Played,UNDER,,19.1,234,29,2,34.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-177,2026-12-23,2026-12-23 10:12:54 EST,Nate Ament,MIL,MIN,Minutes Played,UNDER,,19.0,235,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,injury: Day-To-Day,,,False
-20261223-178,2026-12-23,2026-12-23 10:12:54 EST,Tre Johnson,WSH,CLE,Minutes Played,UNDER,,18.6,242,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-179,2026-12-23,2026-12-23 10:12:54 EST,Dominick Barlow,PHI,HOU,Minutes Played,UNDER,,18.2,245,24,7,29.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-180,2026-12-23,2026-12-23 10:12:54 EST,Domantas Sabonis,SAC,DAL,Offensive Rebounds,OVER,4.5,4.3,2,6,25,29.0,top_player_vs_soft_defense,0.0,False,,OPEN,injury: Day-To-Day,,,False
-20261223-181,2026-12-23,2026-12-23 10:12:54 EST,Walker Kessler,LAL,DEN,Offensive Rebounds,OVER,4.0,4.0,4,9,22,24.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-182,2026-12-23,2026-12-23 10:12:54 EST,Ivica Zubac,IND,PHX,Offensive Rebounds,OVER,4.5,4.0,5,1,30,31.0,top_player_vs_soft_defense,0.0,False,,OPEN,injury: Day-To-Day,,,True
-20261223-183,2026-12-23,2026-12-23 10:12:54 EST,Yves Missi,NO,OKC,Offensive Rebounds,OVER,3.5,3.6,7,8,23,22.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-184,2026-12-23,2026-12-23 10:12:54 EST,Rudy Gobert,MIN,MIL,Offensive Rebounds,OVER,4.0,3.4,8,5,26,24.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-185,2026-12-23,2026-12-23 10:12:54 EST,Giannis Antetokounmpo,MIA,CHI,Offensive Rebounds,OVER,2.5,3.3,9,7,24,21.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-186,2026-12-23,2026-12-23 10:12:54 EST,Dyson Daniels,ATL,DET,Offensive Rebounds,OVER,3.0,3.3,10,3,28,24.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-187,2026-12-23,2026-12-23 10:12:54 EST,Aday Mara,OKC,NO,Offensive Rebounds,OVER,,3.3,11,10,21,16.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-188,2026-12-23,2026-12-23 10:12:54 EST,Isaiah Hartenstein,OKC,NO,Offensive Rebounds,OVER,3.5,3.0,15,10,21,12.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-189,2026-12-23,2026-12-23 10:12:54 EST,Jarrett Allen,CLE,WSH,Offensive Rebounds,OVER,3.0,2.8,18,4,27,15.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-190,2026-12-23,2026-12-23 10:12:54 EST,Kevin Huerter,DET,ATL,Offensive Rebounds,UNDER,,0.4,225,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-191,2026-12-23,2026-12-23 10:12:54 EST,Keyonte George,UTAH,NY,Offensive Rebounds,UNDER,0.5,0.4,226,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-192,2026-12-23,2026-12-23 10:12:54 EST,Dennis Schröder,CHA,ORL,Offensive Rebounds,UNDER,,0.4,234,29,2,34.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-193,2026-12-23,2026-12-23 10:12:54 EST,Keon Ellis,BKN,SAS,Offensive Rebounds,UNDER,,0.4,236,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-194,2026-12-23,2026-12-23 10:12:54 EST,Isaiah Joe,DET,ATL,Offensive Rebounds,UNDER,,0.3,241,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-195,2026-12-23,2026-12-23 10:12:54 EST,Anfernee Simons,PHI,HOU,Offensive Rebounds,UNDER,,0.3,242,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-196,2026-12-23,2026-12-23 10:12:54 EST,Duncan Robinson,DET,ATL,Offensive Rebounds,UNDER,,0.2,243,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-197,2026-12-23,2026-12-23 10:12:54 EST,Mikel Brown Jr.,BKN,SAS,Offensive Rebounds,UNDER,,0.2,244,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-198,2026-12-23,2026-12-23 10:12:54 EST,Karl-Anthony Towns,NY,UTAH,Personal Fouls,OVER,3.5,3.4,5,7,24,25.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-199,2026-12-23,2026-12-23 10:12:54 EST,Zach Edey,MEM,TOR,Personal Fouls,OVER,,3.2,12,4,27,21.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-200,2026-12-23,2026-12-23 10:12:54 EST,Luka Dončić,LAL,DEN,Personal Fouls,OVER,2.5,3.2,14,8,23,15.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-201,2026-12-23,2026-12-23 10:12:54 EST,Jake LaRavia,LAL,DEN,Personal Fouls,OVER,,3.1,22,8,23,7.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-202,2026-12-23,2026-12-23 10:12:54 EST,Brice Sensabaugh,UTAH,NY,Personal Fouls,UNDER,1.5,1.6,227,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-203,2026-12-23,2026-12-23 10:12:54 EST,Reed Sheppard,HOU,PHI,Personal Fouls,UNDER,,1.4,237,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-204,2026-12-23,2026-12-23 10:12:54 EST,Trey Lyles,MIN,MIL,Personal Fouls,UNDER,,1.3,240,30,1,35.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-205,2026-12-23,2026-12-23 10:12:54 EST,Stephen Curry,GS,LAC,Personal Fouls,UNDER,,1.1,246,29,2,34.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,injury: Day-To-Day,,,True
-20261223-206,2026-12-23,2026-12-23 10:12:54 EST,Obi Toppin,IND,PHX,Personal Fouls,UNDER,,1.0,248,24,7,29.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-207,2026-12-23,2026-12-23 10:12:54 EST,Luka Dončić,LAL,DEN,Points,OVER,34.5,36.5,1,9,22,27.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-208,2026-12-23,2026-12-23 10:12:54 EST,Victor Wembanyama,SAS,BKN,Points,OVER,30.5,31.9,2,10,21,25.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-209,2026-12-23,2026-12-23 10:12:54 EST,Shai Gilgeous-Alexander,OKC,NO,Points,OVER,32.5,30.9,3,3,28,31.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,True
-20261223-210,2026-12-23,2026-12-23 10:12:54 EST,Stephen Curry,GS,LAC,Points,OVER,25.5,28.9,4,7,24,26.0,top_player_vs_soft_defense,0.0,False,,OPEN,injury: Day-To-Day,,,False
-20261223-211,2026-12-23,2026-12-23 10:12:54 EST,Giannis Antetokounmpo,MIA,CHI,Points,OVER,28.5,27.4,7,2,29,28.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-212,2026-12-23,2026-12-23 10:12:54 EST,Cooper Flagg,DAL,SAC,Points,OVER,28.5,26.7,8,4,27,25.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-213,2026-12-23,2026-12-23 10:12:54 EST,Jalen Brunson,NY,UTAH,Points,OVER,27.0,25.4,11,5,26,21.0,top_player_vs_soft_defense,0.0,False,,OPEN,injury: Day-To-Day,,,False
-20261223-214,2026-12-23,2026-12-23 10:12:54 EST,Austin Reaves,LAL,DEN,Points,OVER,23.5,25.4,12,9,22,16.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-215,2026-12-23,2026-12-23 10:12:54 EST,Anthony Davis,WSH,CLE,Points,OVER,22.5,24.3,16,6,25,15.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-216,2026-12-23,2026-12-23 10:12:54 EST,Allen Graves,TOR,MEM,Points,UNDER,8.5,6.2,231,24,7,29.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-217,2026-12-23,2026-12-23 10:12:54 EST,Kentavious Caldwell-Pope,PHI,HOU,Points,UNDER,7.0,5.9,235,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-218,2026-12-23,2026-12-23 10:12:54 EST,Pete Nance,MIL,MIN,Points,UNDER,,5.9,236,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-219,2026-12-23,2026-12-23 10:12:54 EST,Mitchell Robinson,BOS,POR,Points,UNDER,,5.5,241,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-220,2026-12-23,2026-12-23 10:12:54 EST,Ryan Kalkbrenner,CHA,ORL,Points,UNDER,6.0,5.0,242,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-221,2026-12-23,2026-12-23 10:12:54 EST,Royce O'Neale,CHA,ORL,Points,UNDER,,4.9,243,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-222,2026-12-23,2026-12-23 10:12:54 EST,Dean Wade,PHI,HOU,Points,UNDER,5.5,4.6,244,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-223,2026-12-23,2026-12-23 10:12:54 EST,Keon Ellis,BKN,SAS,Points,UNDER,,4.5,245,29,2,34.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,True
-20261223-224,2026-12-23,2026-12-23 10:12:54 EST,Sion James,CHA,ORL,Points,UNDER,,4.3,248,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,True
-20261223-225,2026-12-23,2026-12-23 10:12:54 EST,Luka Dončić,LAL,DEN,Pts+Asts,OVER,42.5,44.3,1,9,22,27.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-226,2026-12-23,2026-12-23 10:12:54 EST,Shai Gilgeous-Alexander,OKC,NO,Pts+Asts,OVER,37.5,36.0,2,3,28,32.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,True
-20261223-227,2026-12-23,2026-12-23 10:12:54 EST,Cooper Flagg,DAL,SAC,Pts+Asts,OVER,37.5,34.4,5,4,27,28.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,True
-20261223-228,2026-12-23,2026-12-23 10:12:54 EST,Stephen Curry,GS,LAC,Pts+Asts,OVER,30.5,33.0,7,7,24,23.0,top_player_vs_soft_defense,0.0,False,,OPEN,injury: Day-To-Day,,,False
-20261223-229,2026-12-23,2026-12-23 10:12:54 EST,Giannis Antetokounmpo,MIA,CHI,Pts+Asts,OVER,33.5,32.7,8,2,29,27.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-230,2026-12-23,2026-12-23 10:12:54 EST,Jalen Brunson,NY,UTAH,Pts+Asts,OVER,32.5,31.4,14,10,21,13.0,top_player_vs_soft_defense,0.0,False,,OPEN,injury: Day-To-Day,,,False
-20261223-231,2026-12-23,2026-12-23 10:12:54 EST,Austin Reaves,LAL,DEN,Pts+Asts,OVER,28.5,30.6,16,9,22,12.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-232,2026-12-23,2026-12-23 10:12:54 EST,Donovan Mitchell,CLE,WSH,Pts+Asts,OVER,31.5,30.3,17,8,23,12.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-233,2026-12-23,2026-12-23 10:12:54 EST,Anthony Davis,WSH,CLE,Pts+Asts,OVER,25.5,26.8,23,5,26,9.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-234,2026-12-23,2026-12-23 10:12:54 EST,Svi Mykhailiuk,UTAH,NY,Pts+Asts,UNDER,,8.4,225,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-235,2026-12-23,2026-12-23 10:12:54 EST,Grant Williams,CHA,ORL,Pts+Asts,UNDER,,7.8,228,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-236,2026-12-23,2026-12-23 10:12:54 EST,Nate Ament,MIL,MIN,Pts+Asts,UNDER,,7.6,232,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,injury: Day-To-Day,,,False
-20261223-237,2026-12-23,2026-12-23 10:12:54 EST,Pete Nance,MIL,MIN,Pts+Asts,UNDER,,7.5,233,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-238,2026-12-23,2026-12-23 10:12:54 EST,Kentavious Caldwell-Pope,PHI,HOU,Pts+Asts,UNDER,9.0,7.4,234,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-239,2026-12-23,2026-12-23 10:12:54 EST,Allen Graves,TOR,MEM,Pts+Asts,UNDER,,6.9,238,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-240,2026-12-23,2026-12-23 10:12:54 EST,Mitchell Robinson,BOS,POR,Pts+Asts,UNDER,,6.4,241,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-241,2026-12-23,2026-12-23 10:12:54 EST,Sion James,CHA,ORL,Pts+Asts,UNDER,,6.4,242,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-242,2026-12-23,2026-12-23 10:12:54 EST,Dean Wade,PHI,HOU,Pts+Asts,UNDER,7.5,6.4,244,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-243,2026-12-23,2026-12-23 10:12:54 EST,Ryan Kalkbrenner,CHA,ORL,Pts+Asts,UNDER,7.5,6.3,245,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-244,2026-12-23,2026-12-23 10:12:54 EST,Keon Ellis,BKN,SAS,Pts+Asts,UNDER,,6.0,246,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,True
-20261223-245,2026-12-23,2026-12-23 10:12:54 EST,Royce O'Neale,CHA,ORL,Pts+Asts,UNDER,,5.6,248,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-246,2026-12-23,2026-12-23 10:12:54 EST,Luka Dončić,LAL,DEN,Pts+Rebs,OVER,41.5,43.2,2,10,21,25.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-247,2026-12-23,2026-12-23 10:12:54 EST,Giannis Antetokounmpo,MIA,CHI,Pts+Rebs,OVER,40.5,40.1,3,3,28,31.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,True
-20261223-248,2026-12-23,2026-12-23 10:12:54 EST,Anthony Davis,WSH,CLE,Pts+Rebs,OVER,33.5,35.6,4,8,23,25.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-249,2026-12-23,2026-12-23 10:12:54 EST,Shai Gilgeous-Alexander,OKC,NO,Pts+Rebs,OVER,36.5,35.0,5,2,29,30.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,True
-20261223-250,2026-12-23,2026-12-23 10:12:54 EST,Karl-Anthony Towns,NY,UTAH,Pts+Rebs,OVER,36.5,34.7,8,6,25,23.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-251,2026-12-23,2026-12-23 10:12:54 EST,Cooper Flagg,DAL,SAC,Pts+Rebs,OVER,36.5,33.6,10,4,27,23.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-252,2026-12-23,2026-12-23 10:12:54 EST,Stephen Curry,GS,LAC,Pts+Rebs,OVER,29.5,32.5,11,5,26,21.0,top_player_vs_soft_defense,0.0,False,,OPEN,injury: Day-To-Day,,,False
-20261223-253,2026-12-23,2026-12-23 10:12:54 EST,Donovan Mitchell,CLE,WSH,Pts+Rebs,OVER,30.5,29.4,17,7,24,13.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-254,2026-12-23,2026-12-23 10:12:54 EST,Austin Reaves,LAL,DEN,Pts+Rebs,OVER,28.5,29.4,18,10,21,9.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-255,2026-12-23,2026-12-23 10:12:54 EST,Bam Adebayo,MIA,CHI,Pts+Rebs,OVER,29.5,28.8,21,3,28,13.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-256,2026-12-23,2026-12-23 10:12:54 EST,Jalen Brunson,NY,UTAH,Pts+Rebs,OVER,30.5,28.3,24,6,25,7.0,top_player_vs_soft_defense,0.0,False,,OPEN,injury: Day-To-Day,,,False
-20261223-257,2026-12-23,2026-12-23 10:12:54 EST,Jamal Shead,TOR,MEM,Pts+Rebs,UNDER,10.5,9.6,230,24,7,29.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-258,2026-12-23,2026-12-23 10:12:54 EST,Grant Williams,CHA,ORL,Pts+Rebs,UNDER,9.5,9.6,233,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-259,2026-12-23,2026-12-23 10:12:54 EST,Svi Mykhailiuk,UTAH,NY,Pts+Rebs,UNDER,,9.0,235,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-260,2026-12-23,2026-12-23 10:12:54 EST,Dean Wade,PHI,HOU,Pts+Rebs,UNDER,10.0,8.8,236,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-261,2026-12-23,2026-12-23 10:12:54 EST,Pete Nance,MIL,MIN,Pts+Rebs,UNDER,,8.6,239,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-262,2026-12-23,2026-12-23 10:12:54 EST,Kentavious Caldwell-Pope,PHI,HOU,Pts+Rebs,UNDER,9.5,8.4,243,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-263,2026-12-23,2026-12-23 10:12:54 EST,Royce O'Neale,CHA,ORL,Pts+Rebs,UNDER,,8.0,245,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,True
-20261223-264,2026-12-23,2026-12-23 10:12:54 EST,Sion James,CHA,ORL,Pts+Rebs,UNDER,,7.5,247,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,True
-20261223-265,2026-12-23,2026-12-23 10:12:54 EST,Keon Ellis,BKN,SAS,Pts+Rebs,UNDER,,6.1,249,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-266,2026-12-23,2026-12-23 10:12:54 EST,Luka Dončić,LAL,DEN,Pts+Rebs+Asts,OVER,49.5,51.0,1,9,22,27.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-267,2026-12-23,2026-12-23 10:12:54 EST,Giannis Antetokounmpo,MIA,CHI,Pts+Rebs+Asts,OVER,46.5,45.4,3,3,28,31.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,True
-20261223-268,2026-12-23,2026-12-23 10:12:54 EST,Cooper Flagg,DAL,SAC,Pts+Rebs+Asts,OVER,44.5,41.3,6,5,26,26.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-269,2026-12-23,2026-12-23 10:12:54 EST,Shai Gilgeous-Alexander,OKC,NO,Pts+Rebs+Asts,OVER,42.5,40.1,8,2,29,27.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-270,2026-12-23,2026-12-23 10:12:54 EST,Karl-Anthony Towns,NY,UTAH,Pts+Rebs+Asts,OVER,40.5,38.8,10,10,21,17.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-271,2026-12-23,2026-12-23 10:12:54 EST,Anthony Davis,WSH,CLE,Pts+Rebs+Asts,OVER,36.5,38.1,12,7,24,18.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-272,2026-12-23,2026-12-23 10:12:54 EST,Stephen Curry,GS,LAC,Pts+Rebs+Asts,OVER,33.5,36.6,15,6,25,16.0,top_player_vs_soft_defense,0.0,False,,OPEN,injury: Day-To-Day,,,False
-20261223-273,2026-12-23,2026-12-23 10:12:54 EST,Donovan Mitchell,CLE,WSH,Pts+Rebs+Asts,OVER,35.5,34.6,20,4,27,13.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-274,2026-12-23,2026-12-23 10:12:54 EST,Austin Reaves,LAL,DEN,Pts+Rebs+Asts,OVER,33.5,34.6,21,9,22,7.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-275,2026-12-23,2026-12-23 10:12:54 EST,Jalen Brunson,NY,UTAH,Pts+Rebs+Asts,OVER,35.5,34.3,22,10,21,5.0,top_player_vs_soft_defense,0.0,False,,OPEN,injury: Day-To-Day,,,False
-20261223-276,2026-12-23,2026-12-23 10:12:54 EST,Ryan Kalkbrenner,CHA,ORL,Pts+Rebs+Asts,UNDER,14.5,11.6,227,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-277,2026-12-23,2026-12-23 10:12:54 EST,Allen Graves,TOR,MEM,Pts+Rebs+Asts,UNDER,13.5,11.0,229,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-278,2026-12-23,2026-12-23 10:12:54 EST,Nate Ament,MIL,MIN,Pts+Rebs+Asts,UNDER,,10.7,231,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,injury: Day-To-Day,,,False
-20261223-279,2026-12-23,2026-12-23 10:12:54 EST,Svi Mykhailiuk,UTAH,NY,Pts+Rebs+Asts,UNDER,10.5,10.6,232,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-280,2026-12-23,2026-12-23 10:12:54 EST,Dean Wade,PHI,HOU,Pts+Rebs+Asts,UNDER,11.5,10.6,234,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-281,2026-12-23,2026-12-23 10:12:54 EST,Grant Williams,CHA,ORL,Pts+Rebs+Asts,UNDER,10.5,10.3,236,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-282,2026-12-23,2026-12-23 10:12:54 EST,Pete Nance,MIL,MIN,Pts+Rebs+Asts,UNDER,,10.2,237,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-283,2026-12-23,2026-12-23 10:12:54 EST,Kentavious Caldwell-Pope,PHI,HOU,Pts+Rebs+Asts,UNDER,11.5,9.9,241,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-284,2026-12-23,2026-12-23 10:12:54 EST,Sion James,CHA,ORL,Pts+Rebs+Asts,UNDER,,9.6,244,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-285,2026-12-23,2026-12-23 10:12:54 EST,Royce O'Neale,CHA,ORL,Pts+Rebs+Asts,UNDER,,8.7,247,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-286,2026-12-23,2026-12-23 10:12:54 EST,Keon Ellis,BKN,SAS,Pts+Rebs+Asts,UNDER,,7.6,248,24,7,29.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-287,2026-12-23,2026-12-23 10:12:54 EST,Giannis Antetokounmpo,MIA,CHI,Rebounds,OVER,12.5,12.7,3,7,24,27.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-288,2026-12-23,2026-12-23 10:12:54 EST,Isaiah Hartenstein,OKC,NO,Rebounds,OVER,,11.1,7,3,28,27.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-289,2026-12-23,2026-12-23 10:12:54 EST,Rudy Gobert,MIN,MIL,Rebounds,OVER,11.5,10.2,11,1,30,25.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-290,2026-12-23,2026-12-23 10:12:54 EST,Alperen Şengün,HOU,PHI,Rebounds,OVER,9.5,8.8,15,4,27,18.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-291,2026-12-23,2026-12-23 10:12:54 EST,Bam Adebayo,MIA,CHI,Rebounds,OVER,9.0,8.7,17,7,24,13.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-292,2026-12-23,2026-12-23 10:12:54 EST,Ausar Thompson,DET,ATL,Rebounds,OVER,8.0,8.5,20,9,22,8.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-293,2026-12-23,2026-12-23 10:12:54 EST,Jarrett Allen,CLE,WSH,Rebounds,OVER,8.5,8.3,22,2,29,13.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-294,2026-12-23,2026-12-23 10:12:54 EST,Dyson Daniels,ATL,DET,Rebounds,OVER,8.5,8.3,23,6,25,8.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-295,2026-12-23,2026-12-23 10:12:54 EST,Onyeka Okongwu,ATL,DET,Rebounds,OVER,,8.0,24,6,25,7.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-296,2026-12-23,2026-12-23 10:12:54 EST,DeMar DeRozan,DEN,LAL,Rebounds,UNDER,,2.4,229,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-297,2026-12-23,2026-12-23 10:12:54 EST,Kobe Sanders,LAC,GS,Rebounds,UNDER,,2.1,234,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-298,2026-12-23,2026-12-23 10:12:54 EST,Darius Garland,LAC,GS,Rebounds,UNDER,,2.1,235,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-299,2026-12-23,2026-12-23 10:12:54 EST,Jamal Shead,TOR,MEM,Rebounds,UNDER,,1.8,239,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-300,2026-12-23,2026-12-23 10:12:54 EST,Jerami Grant,MEM,TOR,Rebounds,UNDER,2.5,1.8,241,24,7,29.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-301,2026-12-23,2026-12-23 10:12:54 EST,Anfernee Simons,PHI,HOU,Rebounds,UNDER,,1.5,249,29,2,34.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,True
-20261223-302,2026-12-23,2026-12-23 10:12:54 EST,Giannis Antetokounmpo,MIA,CHI,Rebs+Asts,OVER,18.0,18.0,2,7,24,28.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-303,2026-12-23,2026-12-23 10:12:54 EST,Alperen Şengün,HOU,PHI,Rebs+Asts,OVER,16.0,16.2,5,5,26,27.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,True
-20261223-304,2026-12-23,2026-12-23 10:12:54 EST,Josh Giddey,CHI,MIA,Rebs+Asts,OVER,15.5,15.5,7,8,23,22.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-305,2026-12-23,2026-12-23 10:12:54 EST,Isaiah Hartenstein,OKC,NO,Rebs+Asts,OVER,14.5,14.6,11,3,28,23.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-306,2026-12-23,2026-12-23 10:12:54 EST,Luka Dončić,LAL,DEN,Rebs+Asts,OVER,14.5,14.5,13,6,25,18.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-307,2026-12-23,2026-12-23 10:12:54 EST,Ausar Thompson,DET,ATL,Rebs+Asts,OVER,13.5,14.4,14,10,21,13.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-308,2026-12-23,2026-12-23 10:12:54 EST,Anthony Davis,WSH,CLE,Rebs+Asts,OVER,13.5,13.8,18,9,22,10.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-309,2026-12-23,2026-12-23 10:12:54 EST,Walker Kessler,LAL,DEN,Rebs+Asts,OVER,13.5,13.5,20,6,25,11.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-310,2026-12-23,2026-12-23 10:12:54 EST,Sam Hauser,BOS,POR,Rebs+Asts,UNDER,,4.2,230,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-311,2026-12-23,2026-12-23 10:12:54 EST,Kentavious Caldwell-Pope,PHI,HOU,Rebs+Asts,UNDER,4.5,4.0,232,29,2,34.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-312,2026-12-23,2026-12-23 10:12:54 EST,Svi Mykhailiuk,UTAH,NY,Rebs+Asts,UNDER,,3.8,234,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-313,2026-12-23,2026-12-23 10:12:54 EST,Nate Ament,MIL,MIN,Rebs+Asts,UNDER,,3.8,235,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,injury: Day-To-Day,,,False
-20261223-314,2026-12-23,2026-12-23 10:12:54 EST,Royce O'Neale,CHA,ORL,Rebs+Asts,UNDER,,3.8,237,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-315,2026-12-23,2026-12-23 10:12:54 EST,Jerami Grant,MEM,TOR,Rebs+Asts,UNDER,,3.6,238,24,7,29.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-316,2026-12-23,2026-12-23 10:12:54 EST,Jamison Battle,TOR,MEM,Rebs+Asts,UNDER,,3.6,239,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-317,2026-12-23,2026-12-23 10:12:54 EST,Grant Williams,CHA,ORL,Rebs+Asts,UNDER,,3.2,244,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-318,2026-12-23,2026-12-23 10:12:54 EST,Anfernee Simons,PHI,HOU,Rebs+Asts,UNDER,,2.6,248,29,2,34.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,True
-20261223-319,2026-12-23,2026-12-23 10:12:54 EST,Paul George,BOS,POR,Steals,OVER,1.5,1.9,4,2,29,31.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,True
-20261223-320,2026-12-23,2026-12-23 10:12:54 EST,Bam Adebayo,MIA,CHI,Steals,OVER,,1.7,9,7,24,21.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-321,2026-12-23,2026-12-23 10:12:54 EST,Devin Vassell,SAS,BKN,Steals,OVER,,1.7,10,8,23,19.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-322,2026-12-23,2026-12-23 10:12:54 EST,Kris Dunn,LAC,GS,Steals,OVER,,1.6,11,6,25,20.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-323,2026-12-23,2026-12-23 10:12:54 EST,Christian Braun,DEN,LAL,Steals,OVER,,1.6,14,5,26,18.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-324,2026-12-23,2026-12-23 10:12:54 EST,Anthony Black,ORL,CHA,Steals,OVER,,1.5,19,10,21,8.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-325,2026-12-23,2026-12-23 10:12:54 EST,Nikola Jokić,DEN,LAL,Steals,OVER,,1.5,20,5,26,12.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-326,2026-12-23,2026-12-23 10:12:54 EST,Ausar Thompson,DET,ATL,Steals,OVER,1.5,1.5,23,4,27,10.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-327,2026-12-23,2026-12-23 10:12:54 EST,LaMelo Ball,MIN,MIL,Steals,OVER,,1.4,25,3,28,9.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-328,2026-12-23,2026-12-23 10:12:54 EST,Jerami Grant,MEM,TOR,Steals,UNDER,0.5,0.5,225,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-329,2026-12-23,2026-12-23 10:12:54 EST,Nic Claxton,CHI,MIA,Steals,UNDER,,0.5,226,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-330,2026-12-23,2026-12-23 10:12:54 EST,Svi Mykhailiuk,UTAH,NY,Steals,UNDER,,0.5,227,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-331,2026-12-23,2026-12-23 10:12:54 EST,Danny Wolf,BKN,SAS,Steals,UNDER,,0.5,228,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-332,2026-12-23,2026-12-23 10:12:54 EST,Matas Buzelis,CHI,MIA,Steals,UNDER,,0.4,229,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-333,2026-12-23,2026-12-23 10:12:54 EST,Obi Toppin,IND,PHX,Steals,UNDER,,0.4,233,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-334,2026-12-23,2026-12-23 10:12:54 EST,Noah Clowney,BKN,SAS,Steals,UNDER,,0.4,238,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-335,2026-12-23,2026-12-23 10:12:54 EST,Khaman Maluach,PHX,IND,Steals,UNDER,,0.4,239,24,7,29.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-336,2026-12-23,2026-12-23 10:12:54 EST,Tre Johnson,WSH,CLE,Steals,UNDER,,0.4,240,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-337,2026-12-23,2026-12-23 10:12:54 EST,Zach Edey,MEM,TOR,Steals,UNDER,,0.3,245,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,True
-20261223-338,2026-12-23,2026-12-23 10:12:54 EST,Isaiah Stewart,MEM,TOR,Steals,UNDER,,0.2,248,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,True
-20261223-339,2026-12-23,2026-12-23 10:12:54 EST,Ivica Zubac,IND,PHX,Steals,UNDER,,0.2,249,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,injury: Day-To-Day,,,False
-20261223-340,2026-12-23,2026-12-23 10:12:54 EST,Nikola Jokić,DEN,LAL,Turnovers,OVER,3.5,3.7,3,1,30,33.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,True
-20261223-341,2026-12-23,2026-12-23 10:12:54 EST,Deni Avdija,POR,BOS,Turnovers,OVER,,3.6,7,5,26,25.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-342,2026-12-23,2026-12-23 10:12:54 EST,Darius Acuff Jr.,SAC,DAL,Turnovers,OVER,3.5,3.3,10,7,24,20.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-343,2026-12-23,2026-12-23 10:12:54 EST,Josh Giddey,CHI,MIA,Turnovers,OVER,2.5,3.1,18,6,25,13.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-344,2026-12-23,2026-12-23 10:12:54 EST,Domantas Sabonis,SAC,DAL,Turnovers,OVER,,3.0,19,7,24,11.0,top_player_vs_soft_defense,0.0,False,,OPEN,injury: Day-To-Day,,,False
-20261223-345,2026-12-23,2026-12-23 10:12:54 EST,Cameron Boozer,MEM,TOR,Turnovers,OVER,,3.0,20,4,27,13.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-346,2026-12-23,2026-12-23 10:12:54 EST,Ja Morant,POR,BOS,Turnovers,OVER,,2.9,24,5,26,8.0,top_player_vs_soft_defense,0.0,False,,OPEN,injury: Day-To-Day,,,False
-20261223-347,2026-12-23,2026-12-23 10:12:54 EST,Tyrese Proctor,CLE,WSH,Turnovers,UNDER,,0.7,231,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-348,2026-12-23,2026-12-23 10:12:54 EST,Dominick Barlow,PHI,HOU,Turnovers,UNDER,0.5,0.6,234,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-349,2026-12-23,2026-12-23 10:12:54 EST,Royce O'Neale,CHA,ORL,Turnovers,UNDER,,0.6,236,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-350,2026-12-23,2026-12-23 10:12:54 EST,Grant Williams,CHA,ORL,Turnovers,UNDER,,0.6,237,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-351,2026-12-23,2026-12-23 10:12:54 EST,Kentavious Caldwell-Pope,PHI,HOU,Turnovers,UNDER,,0.6,238,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-352,2026-12-23,2026-12-23 10:12:54 EST,Anfernee Simons,PHI,HOU,Turnovers,UNDER,,0.5,240,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-353,2026-12-23,2026-12-23 10:12:54 EST,Sam Merrill,CLE,WSH,Turnovers,UNDER,0.5,0.5,241,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-354,2026-12-23,2026-12-23 10:12:54 EST,Dean Wade,PHI,HOU,Turnovers,UNDER,,0.4,246,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-355,2026-12-23,2026-12-23 10:12:54 EST,Sam Hauser,BOS,POR,Turnovers,UNDER,,0.2,249,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-356,2026-12-23,2026-12-23 10:12:54 EST,Giannis Antetokounmpo,MIA,CHI,Two Pointers Made,OVER,10.0,10.0,2,1,30,34.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,True
-20261223-357,2026-12-23,2026-12-23 10:12:54 EST,Shai Gilgeous-Alexander,OKC,NO,Two Pointers Made,OVER,,8.7,4,7,24,26.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-358,2026-12-23,2026-12-23 10:12:54 EST,Alperen Şengün,HOU,PHI,Two Pointers Made,OVER,8.0,7.6,9,4,27,24.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-359,2026-12-23,2026-12-23 10:12:54 EST,Cooper Flagg,DAL,SAC,Two Pointers Made,OVER,,7.4,10,3,28,24.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-360,2026-12-23,2026-12-23 10:12:54 EST,Luka Dončić,LAL,DEN,Two Pointers Made,OVER,,7.0,11,5,26,21.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-361,2026-12-23,2026-12-23 10:12:54 EST,Donovan Mitchell,CLE,WSH,Two Pointers Made,OVER,6.0,6.4,17,8,23,12.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-362,2026-12-23,2026-12-23 10:12:54 EST,Jaylen Brown,PHI,HOU,Two Pointers Made,OVER,6.5,6.1,20,10,21,7.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-363,2026-12-23,2026-12-23 10:12:54 EST,Amen Thompson,HOU,PHI,Two Pointers Made,OVER,6.0,5.9,22,4,27,11.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-364,2026-12-23,2026-12-23 10:12:54 EST,Austin Reaves,LAL,DEN,Two Pointers Made,OVER,,5.8,24,5,26,8.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-365,2026-12-23,2026-12-23 10:12:54 EST,Tyrese Maxey,PHI,HOU,Two Pointers Made,OVER,6.5,5.8,25,10,21,2.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
-20261223-366,2026-12-23,2026-12-23 10:12:54 EST,Sidy Cissoko,POR,BOS,Two Pointers Made,UNDER,,1.1,227,30,1,35.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-367,2026-12-23,2026-12-23 10:12:54 EST,Grant Williams,CHA,ORL,Two Pointers Made,UNDER,,1.0,233,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-368,2026-12-23,2026-12-23 10:12:54 EST,Julian Champagnie,SAS,BKN,Two Pointers Made,UNDER,,0.9,235,24,7,29.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-369,2026-12-23,2026-12-23 10:12:54 EST,Baylor Scheierman,BOS,POR,Two Pointers Made,UNDER,,0.9,236,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-370,2026-12-23,2026-12-23 10:12:54 EST,Sion James,CHA,ORL,Two Pointers Made,UNDER,,0.9,239,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-371,2026-12-23,2026-12-23 10:12:54 EST,Svi Mykhailiuk,UTAH,NY,Two Pointers Made,UNDER,,0.7,244,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-372,2026-12-23,2026-12-23 10:12:54 EST,Sam Hauser,BOS,POR,Two Pointers Made,UNDER,,0.6,245,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
-20261223-373,2026-12-23,2026-12-23 10:12:54 EST,Royce O'Neale,CHA,ORL,Two Pointers Made,UNDER,,0.3,249,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,True
+20261223-001,2026-12-23,2026-12-23 10:12:54 EST,Luka Dončić,LAL,DEN,3-PT Attempted,OVER,12.5,13.4,1,7,24,29.0,top_player_vs_soft_defense,0.0,False,8.0,MISS,,13.5,MISS,False
+20261223-002,2026-12-23,2026-12-23 10:12:54 EST,LaMelo Ball,MIN,MIL,3-PT Attempted,OVER,10.5,9.6,3,2,29,32.0,top_player_vs_soft_defense,0.0,False,5.0,MISS,,9.5,MISS,True
+20261223-003,2026-12-23,2026-12-23 10:12:54 EST,Lauri Markkanen,UTAH,NY,3-PT Attempted,OVER,9.0,9.0,8,4,27,25.0,top_player_vs_soft_defense,0.0,False,12.0,HIT,,9.0,HIT,False
+20261223-004,2026-12-23,2026-12-23 10:12:54 EST,Darius Acuff Jr.,SAC,DAL,3-PT Attempted,OVER,8.0,8.8,10,8,23,19.0,top_player_vs_soft_defense,0.0,False,13.0,HIT,,9.0,HIT,False
+20261223-005,2026-12-23,2026-12-23 10:12:54 EST,Toumani Camara,POR,BOS,3-PT Attempted,OVER,8.0,7.5,18,3,28,16.0,top_player_vs_soft_defense,0.0,False,11.0,HIT,,7.5,HIT,False
+20261223-006,2026-12-23,2026-12-23 10:12:54 EST,Day'Ron Sharpe,BKN,SAS,3-PT Attempted,UNDER,,0.9,225,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,injury: Day-To-Day,1.0,HIT,False
+20261223-007,2026-12-23,2026-12-23 10:12:54 EST,Neemias Queta,BOS,POR,3-PT Attempted,UNDER,,0.5,229,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,3.0,OPEN,injury: Day-To-Day,0.5,MISS,False
+20261223-008,2026-12-23,2026-12-23 10:12:54 EST,Zach Edey,MEM,TOR,3-PT Attempted,UNDER,,0.1,237,30,1,35.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,0.5,HIT,False
+20261223-009,2026-12-23,2026-12-23 10:12:54 EST,Charles Bassey,GS,LAC,3-PT Attempted,UNDER,,0.1,238,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,0.5,HIT,False
+20261223-010,2026-12-23,2026-12-23 10:12:54 EST,Ivica Zubac,IND,PHX,3-PT Attempted,UNDER,,0.0,241,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,injury: Day-To-Day,0.5,HIT,False
+20261223-011,2026-12-23,2026-12-23 10:12:54 EST,Mitchell Robinson,BOS,POR,3-PT Attempted,UNDER,,0.0,246,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,0.5,HIT,False
+20261223-012,2026-12-23,2026-12-23 10:12:54 EST,Luka Dončić,LAL,DEN,3-PT Made,OVER,4.5,4.8,1,5,26,31.0,top_player_vs_soft_defense,0.0,False,4.0,MISS,,5.0,MISS,True
+20261223-013,2026-12-23,2026-12-23 10:12:54 EST,LaMelo Ball,MIN,MIL,3-PT Made,OVER,,3.6,4,2,29,31.0,top_player_vs_soft_defense,0.0,False,1.0,OPEN,,3.5,MISS,True
+20261223-014,2026-12-23,2026-12-23 10:12:54 EST,Lauri Markkanen,UTAH,NY,3-PT Made,OVER,,3.2,10,10,21,17.0,top_player_vs_soft_defense,0.0,False,7.0,OPEN,,3.0,HIT,False
+20261223-015,2026-12-23,2026-12-23 10:12:54 EST,James Harden,CLE,WSH,3-PT Made,OVER,2.5,2.9,17,7,24,13.0,top_player_vs_soft_defense,0.0,False,5.0,HIT,,3.0,HIT,False
+20261223-016,2026-12-23,2026-12-23 10:12:54 EST,Darius Acuff Jr.,SAC,DAL,3-PT Made,OVER,,2.8,21,9,22,7.0,top_player_vs_soft_defense,0.0,False,6.0,OPEN,,3.0,HIT,False
+20261223-017,2026-12-23,2026-12-23 10:12:54 EST,Zach LaVine,SAC,DAL,3-PT Made,OVER,,2.8,23,9,22,5.0,top_player_vs_soft_defense,0.0,False,3.0,OPEN,,3.0,PUSH,False
+20261223-018,2026-12-23,2026-12-23 10:12:54 EST,Neemias Queta,BOS,POR,3-PT Made,UNDER,,0.3,225,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,3.0,OPEN,injury: Day-To-Day,0.5,MISS,False
+20261223-019,2026-12-23,2026-12-23 10:12:54 EST,Dominick Barlow,PHI,HOU,3-PT Made,UNDER,,0.2,230,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,0.5,HIT,False
+20261223-020,2026-12-23,2026-12-23 10:12:54 EST,Zach Edey,MEM,TOR,3-PT Made,UNDER,,0.1,233,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,0.5,HIT,False
+20261223-021,2026-12-23,2026-12-23 10:12:54 EST,Jakob Poeltl,TOR,MEM,3-PT Made,UNDER,,0.0,238,24,7,29.0,bottom_player_vs_tough_defense,0.0,False,,VOID,no box-score row (DNP/inactive),,VOID,False
+20261223-022,2026-12-23,2026-12-23 10:12:54 EST,Ausar Thompson,DET,ATL,3-PT Made,UNDER,,0.0,240,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,1.0,OPEN,,0.5,MISS,False
+20261223-023,2026-12-23,2026-12-23 10:12:54 EST,Mitchell Robinson,BOS,POR,3-PT Made,UNDER,,0.0,246,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,0.5,HIT,True
+20261223-024,2026-12-23,2026-12-23 10:12:54 EST,Trae Young,WSH,CLE,Assists,OVER,8.5,9.0,1,5,26,31.0,top_player_vs_soft_defense,0.0,False,6.0,MISS,,9.0,MISS,True
+20261223-025,2026-12-23,2026-12-23 10:12:54 EST,Davion Mitchell,MIA,CHI,Assists,OVER,8.5,8.9,2,7,24,28.0,top_player_vs_soft_defense,0.0,False,9.0,HIT,,9.0,PUSH,False
+20261223-026,2026-12-23,2026-12-23 10:12:54 EST,Nikola Jokić,DEN,LAL,Assists,OVER,8.5,8.9,3,9,22,25.0,top_player_vs_soft_defense,0.0,False,10.0,HIT,,9.0,HIT,False
+20261223-027,2026-12-23,2026-12-23 10:12:54 EST,Josh Giddey,CHI,MIA,Assists,OVER,8.5,8.9,4,6,25,27.0,top_player_vs_soft_defense,0.0,False,7.0,MISS,,9.0,MISS,False
+20261223-028,2026-12-23,2026-12-23 10:12:54 EST,Luka Dončić,LAL,DEN,Assists,OVER,7.5,7.8,7,4,27,26.0,top_player_vs_soft_defense,0.0,False,8.0,HIT,,8.0,PUSH,False
+20261223-029,2026-12-23,2026-12-23 10:12:54 EST,Darius Garland,LAC,GS,Assists,OVER,,7.0,14,2,29,21.0,top_player_vs_soft_defense,0.0,False,2.0,OPEN,,7.0,MISS,False
+20261223-030,2026-12-23,2026-12-23 10:12:54 EST,James Harden,CLE,WSH,Assists,OVER,7.0,6.6,19,1,30,17.0,top_player_vs_soft_defense,0.0,False,11.0,HIT,,6.5,HIT,False
+20261223-031,2026-12-23,2026-12-23 10:12:54 EST,LaMelo Ball,MIN,MIL,Assists,OVER,7.0,6.4,21,3,28,13.0,top_player_vs_soft_defense,0.0,False,8.0,HIT,,6.5,HIT,False
+20261223-032,2026-12-23,2026-12-23 10:12:54 EST,Anfernee Simons,PHI,HOU,Assists,UNDER,1.5,1.1,230,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,2.0,MISS,,1.0,MISS,False
+20261223-033,2026-12-23,2026-12-23 10:12:54 EST,Zach Edey,MEM,TOR,Assists,UNDER,,1.0,235,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,2.0,OPEN,,1.0,MISS,False
+20261223-034,2026-12-23,2026-12-23 10:12:54 EST,Mitchell Robinson,BOS,POR,Assists,UNDER,,0.9,237,30,1,35.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,1.0,HIT,False
+20261223-035,2026-12-23,2026-12-23 10:12:54 EST,Allen Graves,TOR,MEM,Assists,UNDER,,0.7,243,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,1.0,OPEN,,0.5,MISS,False
+20261223-036,2026-12-23,2026-12-23 10:12:54 EST,Nate Ament,MIL,MIN,Assists,UNDER,,0.7,244,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,,VOID,no box-score row (DNP/inactive),,VOID,False
+20261223-037,2026-12-23,2026-12-23 10:12:54 EST,Isaiah Stewart,MEM,TOR,Assists,UNDER,,0.6,246,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,0.5,HIT,True
+20261223-038,2026-12-23,2026-12-23 10:12:54 EST,Jamison Battle,TOR,MEM,Assists,UNDER,,0.5,247,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,,VOID,no box-score row (DNP/inactive),,VOID,True
+20261223-039,2026-12-23,2026-12-23 10:12:54 EST,Dominick Barlow,PHI,HOU,Assists,UNDER,,0.5,248,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,0.5,HIT,False
+20261223-040,2026-12-23,2026-12-23 10:12:54 EST,Cooper Flagg,DAL,SAC,Blks+Stls,OVER,2.5,3.1,4,8,23,25.0,top_player_vs_soft_defense,0.0,False,2.0,MISS,,3.0,MISS,False
+20261223-041,2026-12-23,2026-12-23 10:12:54 EST,Collin Murray-Boyles,TOR,MEM,Blks+Stls,OVER,,3.1,5,1,30,31.0,top_player_vs_soft_defense,0.0,False,3.0,OPEN,,3.0,PUSH,True
+20261223-042,2026-12-23,2026-12-23 10:12:54 EST,Ausar Thompson,DET,ATL,Blks+Stls,OVER,2.5,2.6,12,4,27,21.0,top_player_vs_soft_defense,0.0,False,3.0,HIT,,2.5,HIT,False
+20261223-043,2026-12-23,2026-12-23 10:12:54 EST,Daniel Gafford,DAL,SAC,Blks+Stls,OVER,,2.5,13,8,23,16.0,top_player_vs_soft_defense,0.0,False,0.0,OPEN,,2.5,MISS,False
+20261223-044,2026-12-23,2026-12-23 10:12:54 EST,Bam Adebayo,MIA,CHI,Blks+Stls,OVER,,2.4,16,9,22,12.0,top_player_vs_soft_defense,0.0,False,2.0,OPEN,,2.5,MISS,False
+20261223-045,2026-12-23,2026-12-23 10:12:54 EST,Giannis Antetokounmpo,MIA,CHI,Blks+Stls,OVER,,2.4,17,9,22,11.0,top_player_vs_soft_defense,0.0,False,3.0,OPEN,,2.5,HIT,False
+20261223-046,2026-12-23,2026-12-23 10:12:54 EST,Jaden McDaniels,MIN,MIL,Blks+Stls,OVER,,2.3,18,3,28,16.0,top_player_vs_soft_defense,0.0,False,1.0,OPEN,,2.5,MISS,False
+20261223-047,2026-12-23,2026-12-23 10:12:54 EST,Ivica Zubac,IND,PHX,Blks+Stls,UNDER,,0.7,233,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,1.0,OPEN,injury: Day-To-Day,0.5,MISS,False
+20261223-048,2026-12-23,2026-12-23 10:12:54 EST,Obi Toppin,IND,PHX,Blks+Stls,UNDER,,0.6,236,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,1.0,OPEN,,0.5,MISS,False
+20261223-049,2026-12-23,2026-12-23 10:12:54 EST,Svi Mykhailiuk,UTAH,NY,Blks+Stls,UNDER,,0.6,242,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,1.0,OPEN,,0.5,MISS,False
+20261223-050,2026-12-23,2026-12-23 10:12:54 EST,Tyrese Proctor,CLE,WSH,Blks+Stls,UNDER,,0.4,248,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,,VOID,no box-score row (DNP/inactive),,VOID,False
+20261223-051,2026-12-23,2026-12-23 10:12:54 EST,Tre Johnson,WSH,CLE,Blks+Stls,UNDER,,0.4,249,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,0.5,HIT,False
+20261223-052,2026-12-23,2026-12-23 10:12:54 EST,Aday Mara,OKC,NO,Blocked Shots,OVER,,1.7,5,2,29,30.0,top_player_vs_soft_defense,0.0,False,3.0,OPEN,,1.5,HIT,True
+20261223-053,2026-12-23,2026-12-23 10:12:54 EST,Daniel Gafford,DAL,SAC,Blocked Shots,OVER,,1.5,7,5,26,25.0,top_player_vs_soft_defense,0.0,False,0.0,OPEN,,1.5,MISS,False
+20261223-054,2026-12-23,2026-12-23 10:12:54 EST,Collin Murray-Boyles,TOR,MEM,Blocked Shots,OVER,,1.4,10,1,30,26.0,top_player_vs_soft_defense,0.0,False,0.0,OPEN,,1.5,MISS,False
+20261223-055,2026-12-23,2026-12-23 10:12:54 EST,Kel'el Ware,MIL,MIN,Blocked Shots,OVER,,1.2,13,3,28,21.0,top_player_vs_soft_defense,0.0,False,2.0,OPEN,,1.0,HIT,False
+20261223-056,2026-12-23,2026-12-23 10:12:54 EST,Ausar Thompson,DET,ATL,Blocked Shots,OVER,,1.1,20,6,25,11.0,top_player_vs_soft_defense,0.0,False,0.0,OPEN,,1.0,MISS,False
+20261223-057,2026-12-23,2026-12-23 10:12:54 EST,Isaiah Stewart,MEM,TOR,Blocked Shots,OVER,,1.1,23,4,27,10.0,top_player_vs_soft_defense,0.0,False,2.0,OPEN,,1.0,HIT,False
+20261223-058,2026-12-23,2026-12-23 10:12:54 EST,Julius Randle,BKN,SAS,Blocked Shots,UNDER,,0.1,226,30,1,35.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,0.5,HIT,False
+20261223-059,2026-12-23,2026-12-23 10:12:54 EST,Mikel Brown Jr.,BKN,SAS,Blocked Shots,UNDER,,0.1,228,30,1,35.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,0.5,HIT,False
+20261223-060,2026-12-23,2026-12-23 10:12:54 EST,Anfernee Simons,PHI,HOU,Blocked Shots,UNDER,,0.1,237,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,0.5,HIT,False
+20261223-061,2026-12-23,2026-12-23 10:12:54 EST,Tyrese Proctor,CLE,WSH,Blocked Shots,UNDER,,0.1,239,29,2,34.0,bottom_player_vs_tough_defense,0.0,False,,VOID,no box-score row (DNP/inactive),,VOID,False
+20261223-062,2026-12-23,2026-12-23 10:12:54 EST,Kevin Porter Jr.,ORL,CHA,Blocked Shots,UNDER,,0.0,243,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,1.0,OPEN,,0.5,MISS,False
+20261223-063,2026-12-23,2026-12-23 10:12:54 EST,Tre Johnson,WSH,CLE,Blocked Shots,UNDER,,0.0,246,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,0.5,HIT,True
+20261223-064,2026-12-23,2026-12-23 10:12:54 EST,Karl-Anthony Towns,NY,UTAH,Defensive Rebounds,OVER,10.0,10.3,1,10,21,26.0,top_player_vs_soft_defense,0.0,False,11.0,HIT,,10.5,HIT,False
+20261223-065,2026-12-23,2026-12-23 10:12:54 EST,Isaiah Hartenstein,OKC,NO,Defensive Rebounds,OVER,7.5,8.1,7,2,29,28.0,top_player_vs_soft_defense,0.0,False,8.0,HIT,,8.0,PUSH,False
+20261223-066,2026-12-23,2026-12-23 10:12:54 EST,Rudy Gobert,MIN,MIL,Defensive Rebounds,OVER,7.5,6.8,14,5,26,18.0,top_player_vs_soft_defense,0.0,False,10.0,HIT,,7.0,HIT,False
+20261223-067,2026-12-23,2026-12-23 10:12:54 EST,Ausar Thompson,DET,ATL,Defensive Rebounds,OVER,5.5,6.1,24,7,24,6.0,top_player_vs_soft_defense,0.0,False,6.0,HIT,,6.0,PUSH,False
+20261223-068,2026-12-23,2026-12-23 10:12:54 EST,Grant Williams,CHA,ORL,Defensive Rebounds,UNDER,,1.8,225,24,7,29.0,bottom_player_vs_tough_defense,0.0,False,1.0,OPEN,,2.0,HIT,False
+20261223-069,2026-12-23,2026-12-23 10:12:54 EST,Kobe Sanders,LAC,GS,Defensive Rebounds,UNDER,,1.7,228,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,2.0,OPEN,,1.5,MISS,False
+20261223-070,2026-12-23,2026-12-23 10:12:54 EST,Darius Garland,LAC,GS,Defensive Rebounds,UNDER,,1.7,229,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,1.5,HIT,False
+20261223-071,2026-12-23,2026-12-23 10:12:54 EST,Jamal Shead,TOR,MEM,Defensive Rebounds,UNDER,,1.4,239,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,1.0,OPEN,,1.5,HIT,False
+20261223-072,2026-12-23,2026-12-23 10:12:54 EST,Anfernee Simons,PHI,HOU,Defensive Rebounds,UNDER,,1.2,244,30,1,35.0,bottom_player_vs_tough_defense,0.0,False,2.0,OPEN,,1.0,MISS,False
+20261223-073,2026-12-23,2026-12-23 10:12:54 EST,Luka Dončić,LAL,DEN,FG Attempted,OVER,25.0,25.7,1,4,27,32.0,top_player_vs_soft_defense,0.0,False,15.0,MISS,,25.5,MISS,True
+20261223-074,2026-12-23,2026-12-23 10:12:54 EST,Jalen Brunson,NY,UTAH,FG Attempted,OVER,20.0,21.0,6,10,21,21.0,top_player_vs_soft_defense,0.0,False,20.0,PUSH,injury: Day-To-Day,21.0,MISS,False
+20261223-075,2026-12-23,2026-12-23 10:12:54 EST,Devin Booker,PHX,IND,FG Attempted,OVER,22.5,19.2,9,8,23,20.0,top_player_vs_soft_defense,0.0,False,20.0,MISS,,19.0,HIT,False
+20261223-076,2026-12-23,2026-12-23 10:12:54 EST,Donovan Mitchell,CLE,WSH,FG Attempted,OVER,19.0,18.7,10,2,29,25.0,top_player_vs_soft_defense,0.0,False,15.0,MISS,,18.5,MISS,False
+20261223-077,2026-12-23,2026-12-23 10:12:54 EST,Anthony Davis,WSH,CLE,FG Attempted,OVER,17.0,17.6,15,7,24,15.0,top_player_vs_soft_defense,0.0,False,,VOID,no box-score row (DNP/inactive),,VOID,False
+20261223-078,2026-12-23,2026-12-23 10:12:54 EST,Giannis Antetokounmpo,MIA,CHI,FG Attempted,OVER,17.0,17.6,16,1,30,20.0,top_player_vs_soft_defense,0.0,False,18.0,HIT,,17.5,HIT,False
+20261223-079,2026-12-23,2026-12-23 10:12:54 EST,Austin Reaves,LAL,DEN,FG Attempted,OVER,17.0,17.5,17,4,27,16.0,top_player_vs_soft_defense,0.0,False,17.0,PUSH,,17.5,MISS,False
+20261223-080,2026-12-23,2026-12-23 10:12:54 EST,LaMelo Ball,MIN,MIL,FG Attempted,OVER,18.5,16.8,22,3,28,12.0,top_player_vs_soft_defense,0.0,False,11.0,MISS,,17.0,MISS,False
+20261223-081,2026-12-23,2026-12-23 10:12:54 EST,Baylor Scheierman,BOS,POR,FG Attempted,UNDER,5.0,5.4,227,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,4.0,HIT,,5.5,HIT,False
+20261223-082,2026-12-23,2026-12-23 10:12:54 EST,Jusuf Nurkić,UTAH,NY,FG Attempted,UNDER,5.0,5.1,233,24,7,29.0,bottom_player_vs_tough_defense,0.0,False,3.0,HIT,,5.0,HIT,False
+20261223-083,2026-12-23,2026-12-23 10:12:54 EST,Sion James,CHA,ORL,FG Attempted,UNDER,,4.7,237,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,2.0,OPEN,,4.5,HIT,False
+20261223-084,2026-12-23,2026-12-23 10:12:54 EST,Royce O'Neale,CHA,ORL,FG Attempted,UNDER,,4.5,239,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,,VOID,no box-score row (DNP/inactive),,VOID,False
+20261223-085,2026-12-23,2026-12-23 10:12:54 EST,Kris Murray,MEM,TOR,FG Attempted,UNDER,,3.9,244,30,1,35.0,bottom_player_vs_tough_defense,0.0,False,3.0,OPEN,,4.0,HIT,False
+20261223-086,2026-12-23,2026-12-23 10:12:54 EST,Mitchell Robinson,BOS,POR,FG Attempted,UNDER,,3.2,248,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,1.0,OPEN,,3.0,HIT,False
+20261223-087,2026-12-23,2026-12-23 10:12:54 EST,Ryan Kalkbrenner,CHA,ORL,FG Attempted,UNDER,,2.9,249,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,5.0,OPEN,,3.0,MISS,True
+20261223-088,2026-12-23,2026-12-23 10:12:54 EST,Luka Dončić,LAL,DEN,FG Made,OVER,,11.8,1,4,27,32.0,top_player_vs_soft_defense,0.0,False,7.0,OPEN,,12.0,MISS,True
+20261223-089,2026-12-23,2026-12-23 10:12:54 EST,Shai Gilgeous-Alexander,OKC,NO,FG Made,OVER,11.5,10.9,4,9,22,24.0,top_player_vs_soft_defense,0.0,False,7.0,MISS,,11.0,MISS,False
+20261223-090,2026-12-23,2026-12-23 10:12:54 EST,Giannis Antetokounmpo,MIA,CHI,FG Made,OVER,10.5,10.6,5,1,30,31.0,top_player_vs_soft_defense,0.0,False,12.0,HIT,,10.5,HIT,True
+20261223-091,2026-12-23,2026-12-23 10:12:54 EST,Anthony Davis,WSH,CLE,FG Made,OVER,8.5,9.2,7,8,23,22.0,top_player_vs_soft_defense,0.0,False,,VOID,no box-score row (DNP/inactive),,VOID,False
+20261223-092,2026-12-23,2026-12-23 10:12:54 EST,Cooper Flagg,DAL,SAC,FG Made,OVER,,9.0,9,6,25,22.0,top_player_vs_soft_defense,0.0,False,9.0,OPEN,,9.0,PUSH,False
+20261223-093,2026-12-23,2026-12-23 10:12:54 EST,Donovan Mitchell,CLE,WSH,FG Made,OVER,9.0,9.0,10,7,24,20.0,top_player_vs_soft_defense,0.0,False,9.0,PUSH,,9.0,PUSH,False
+20261223-094,2026-12-23,2026-12-23 10:12:54 EST,Stephen Curry,GS,LAC,FG Made,OVER,,8.6,15,3,28,19.0,top_player_vs_soft_defense,0.0,False,8.0,OPEN,injury: Day-To-Day,8.5,MISS,False
+20261223-095,2026-12-23,2026-12-23 10:12:54 EST,Alperen Şengün,HOU,PHI,FG Made,OVER,,8.5,18,10,21,9.0,top_player_vs_soft_defense,0.0,False,10.0,OPEN,,8.5,HIT,False
+20261223-096,2026-12-23,2026-12-23 10:12:54 EST,Austin Reaves,LAL,DEN,FG Made,OVER,8.0,8.3,19,4,27,14.0,top_player_vs_soft_defense,0.0,False,7.0,MISS,,8.5,MISS,False
+20261223-097,2026-12-23,2026-12-23 10:12:54 EST,Sidy Cissoko,POR,BOS,FG Made,UNDER,,2.3,228,30,1,35.0,bottom_player_vs_tough_defense,0.0,False,4.0,OPEN,,2.5,MISS,False
+20261223-098,2026-12-23,2026-12-23 10:12:54 EST,Svi Mykhailiuk,UTAH,NY,FG Made,UNDER,,2.3,231,29,2,34.0,bottom_player_vs_tough_defense,0.0,False,2.0,OPEN,,2.5,HIT,False
+20261223-099,2026-12-23,2026-12-23 10:12:54 EST,Baylor Scheierman,BOS,POR,FG Made,UNDER,,2.3,232,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,2.0,OPEN,,2.5,HIT,False
+20261223-100,2026-12-23,2026-12-23 10:12:54 EST,Nate Ament,MIL,MIN,FG Made,UNDER,,2.3,233,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,,VOID,no box-score row (DNP/inactive),,VOID,False
+20261223-101,2026-12-23,2026-12-23 10:12:54 EST,Allen Graves,TOR,MEM,FG Made,UNDER,,2.2,236,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,2.0,HIT,False
+20261223-102,2026-12-23,2026-12-23 10:12:54 EST,Mitchell Robinson,BOS,POR,FG Made,UNDER,,2.2,238,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,2.0,HIT,False
+20261223-103,2026-12-23,2026-12-23 10:12:54 EST,Pete Nance,MIL,MIN,FG Made,UNDER,,2.1,240,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,1.0,OPEN,,2.0,HIT,False
+20261223-104,2026-12-23,2026-12-23 10:12:54 EST,Ryan Kalkbrenner,CHA,ORL,FG Made,UNDER,,2.0,242,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,3.0,OPEN,,2.0,MISS,False
+20261223-105,2026-12-23,2026-12-23 10:12:54 EST,Kris Murray,MEM,TOR,FG Made,UNDER,,1.9,243,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,2.0,OPEN,,2.0,PUSH,False
+20261223-106,2026-12-23,2026-12-23 10:12:54 EST,Royce O'Neale,CHA,ORL,FG Made,UNDER,,1.6,245,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,,VOID,no box-score row (DNP/inactive),,VOID,True
+20261223-107,2026-12-23,2026-12-23 10:12:54 EST,Sion James,CHA,ORL,FG Made,UNDER,,1.6,246,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,1.0,OPEN,,1.5,HIT,True
+20261223-108,2026-12-23,2026-12-23 10:12:54 EST,Keon Ellis,BKN,SAS,FG Made,UNDER,,1.5,248,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,,VOID,no box-score row (DNP/inactive),,VOID,False
+20261223-109,2026-12-23,2026-12-23 10:12:54 EST,Luka Dončić,LAL,DEN,Fantasy Score,OVER,,58.04,2,9,22,26.0,top_player_vs_soft_defense,0.0,False,38.4,OPEN,,58.0,MISS,False
+20261223-110,2026-12-23,2026-12-23 10:12:54 EST,Giannis Antetokounmpo,MIA,CHI,Fantasy Score,OVER,56.5,54.69,3,3,28,31.0,top_player_vs_soft_defense,0.0,False,50.3,MISS,,54.5,MISS,True
+20261223-111,2026-12-23,2026-12-23 10:12:54 EST,Cooper Flagg,DAL,SAC,Fantasy Score,OVER,,52.33,4,4,27,29.0,top_player_vs_soft_defense,0.0,False,70.9,OPEN,,52.5,HIT,True
+20261223-112,2026-12-23,2026-12-23 10:12:54 EST,Anthony Davis,WSH,CLE,Fantasy Score,OVER,45.5,48.21,7,8,23,22.0,top_player_vs_soft_defense,0.0,False,,VOID,no box-score row (DNP/inactive),,VOID,False
+20261223-113,2026-12-23,2026-12-23 10:12:54 EST,Shai Gilgeous-Alexander,OKC,NO,Fantasy Score,OVER,,47.17,9,2,29,26.0,top_player_vs_soft_defense,0.0,False,33.8,OPEN,,47.0,MISS,False
+20261223-114,2026-12-23,2026-12-23 10:12:54 EST,Karl-Anthony Towns,NY,UTAH,Fantasy Score,OVER,46.5,45.43,12,5,26,20.0,top_player_vs_soft_defense,0.0,False,54.5,HIT,,45.5,HIT,False
+20261223-115,2026-12-23,2026-12-23 10:12:54 EST,Donovan Mitchell,CLE,WSH,Fantasy Score,OVER,42.5,41.26,16,6,25,15.0,top_player_vs_soft_defense,0.0,False,40.4,MISS,,41.5,MISS,False
+20261223-116,2026-12-23,2026-12-23 10:12:54 EST,Bam Adebayo,MIA,CHI,Fantasy Score,OVER,41.5,41.09,17,3,28,17.0,top_player_vs_soft_defense,0.0,False,25.7,MISS,,41.0,MISS,False
+20261223-117,2026-12-23,2026-12-23 10:12:54 EST,Stephen Curry,GS,LAC,Fantasy Score,OVER,,40.47,19,7,24,11.0,top_player_vs_soft_defense,0.0,False,56.5,OPEN,injury: Day-To-Day,40.5,HIT,False
+20261223-118,2026-12-23,2026-12-23 10:12:54 EST,Jalen Brunson,NY,UTAH,Fantasy Score,OVER,39.5,39.08,22,5,26,10.0,top_player_vs_soft_defense,0.0,False,39.9,HIT,injury: Day-To-Day,39.0,HIT,False
+20261223-119,2026-12-23,2026-12-23 10:12:54 EST,Austin Reaves,LAL,DEN,Fantasy Score,OVER,,38.7,25,9,22,3.0,top_player_vs_soft_defense,0.0,False,24.6,OPEN,,38.5,MISS,False
+20261223-120,2026-12-23,2026-12-23 10:12:54 EST,Jamison Battle,TOR,MEM,Fantasy Score,UNDER,,15.27,227,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,,VOID,no box-score row (DNP/inactive),,VOID,False
+20261223-121,2026-12-23,2026-12-23 10:12:54 EST,Allen Graves,TOR,MEM,Fantasy Score,UNDER,,14.87,228,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,11.1,OPEN,,15.0,HIT,False
+20261223-122,2026-12-23,2026-12-23 10:12:54 EST,Kris Murray,MEM,TOR,Fantasy Score,UNDER,,14.41,232,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,14.2,OPEN,,14.5,HIT,False
+20261223-123,2026-12-23,2026-12-23 10:12:54 EST,Kentavious Caldwell-Pope,PHI,HOU,Fantasy Score,UNDER,,14.15,234,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,14.3,OPEN,,14.0,MISS,False
+20261223-124,2026-12-23,2026-12-23 10:12:54 EST,Anfernee Simons,PHI,HOU,Fantasy Score,UNDER,,13.75,235,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,20.4,OPEN,,14.0,MISS,False
+20261223-125,2026-12-23,2026-12-23 10:12:54 EST,Grant Williams,CHA,ORL,Fantasy Score,UNDER,,13.55,237,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,21.7,OPEN,,13.5,MISS,False
+20261223-126,2026-12-23,2026-12-23 10:12:54 EST,Svi Mykhailiuk,UTAH,NY,Fantasy Score,UNDER,,12.84,240,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,13.7,OPEN,,13.0,MISS,False
+20261223-127,2026-12-23,2026-12-23 10:12:54 EST,Pete Nance,MIL,MIN,Fantasy Score,UNDER,,12.64,242,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,11.1,OPEN,,12.5,HIT,False
+20261223-128,2026-12-23,2026-12-23 10:12:54 EST,Nate Ament,MIL,MIN,Fantasy Score,UNDER,,12.47,243,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,,VOID,no box-score row (DNP/inactive),,VOID,False
+20261223-129,2026-12-23,2026-12-23 10:12:54 EST,Sion James,CHA,ORL,Fantasy Score,UNDER,,11.79,245,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,15.7,OPEN,,12.0,MISS,False
+20261223-130,2026-12-23,2026-12-23 10:12:54 EST,Keon Ellis,BKN,SAS,Fantasy Score,UNDER,,11.67,246,29,2,34.0,bottom_player_vs_tough_defense,0.0,False,,VOID,no box-score row (DNP/inactive),,VOID,True
+20261223-131,2026-12-23,2026-12-23 10:12:54 EST,Royce O'Neale,CHA,ORL,Fantasy Score,UNDER,,10.87,248,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,,VOID,no box-score row (DNP/inactive),,VOID,False
+20261223-132,2026-12-23,2026-12-23 10:12:54 EST,Giannis Antetokounmpo,MIA,CHI,Free Throws Attempted,OVER,9.5,9.4,2,7,24,28.0,top_player_vs_soft_defense,0.0,False,2.0,MISS,,9.5,MISS,False
+20261223-133,2026-12-23,2026-12-23 10:12:54 EST,Cooper Flagg,DAL,SAC,Free Throws Attempted,OVER,,8.2,4,3,28,30.0,top_player_vs_soft_defense,0.0,False,23.0,OPEN,,8.0,HIT,True
+20261223-134,2026-12-23,2026-12-23 10:12:54 EST,Victor Wembanyama,SAS,BKN,Free Throws Attempted,OVER,,8.2,5,6,25,26.0,top_player_vs_soft_defense,0.0,False,13.0,OPEN,,8.0,HIT,False
+20261223-135,2026-12-23,2026-12-23 10:12:54 EST,Shai Gilgeous-Alexander,OKC,NO,Free Throws Attempted,OVER,9.0,8.2,6,2,29,29.0,top_player_vs_soft_defense,0.0,False,3.0,MISS,,8.0,MISS,False
+20261223-136,2026-12-23,2026-12-23 10:12:54 EST,Jayson Tatum,BOS,POR,Free Throws Attempted,OVER,7.0,8.1,8,4,27,25.0,top_player_vs_soft_defense,0.0,False,9.0,HIT,,8.0,HIT,False
+20261223-137,2026-12-23,2026-12-23 10:12:54 EST,Bam Adebayo,MIA,CHI,Free Throws Attempted,OVER,6.5,7.3,12,7,24,18.0,top_player_vs_soft_defense,0.0,False,0.0,MISS,,7.5,MISS,False
+20261223-138,2026-12-23,2026-12-23 10:12:54 EST,Jalen Brunson,NY,UTAH,Free Throws Attempted,OVER,6.0,6.2,22,1,30,14.0,top_player_vs_soft_defense,0.0,False,9.0,HIT,injury: Day-To-Day,6.0,HIT,False
+20261223-139,2026-12-23,2026-12-23 10:12:54 EST,Tyrese Proctor,CLE,WSH,Free Throws Attempted,UNDER,,0.8,228,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,,VOID,no box-score row (DNP/inactive),,VOID,False
+20261223-140,2026-12-23,2026-12-23 10:12:54 EST,Reed Sheppard,HOU,PHI,Free Throws Attempted,UNDER,,0.7,229,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,0.5,HIT,False
+20261223-141,2026-12-23,2026-12-23 10:12:54 EST,Max Strus,LAC,GS,Free Throws Attempted,UNDER,,0.7,232,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,0.5,HIT,False
+20261223-142,2026-12-23,2026-12-23 10:12:54 EST,Meleek Thomas,CLE,WSH,Free Throws Attempted,UNDER,,0.6,235,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,0.5,HIT,False
+20261223-143,2026-12-23,2026-12-23 10:12:54 EST,Dominick Barlow,PHI,HOU,Free Throws Attempted,UNDER,1.5,0.6,236,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,0.0,HIT,,0.5,HIT,False
+20261223-144,2026-12-23,2026-12-23 10:12:54 EST,Matisse Thybulle,LAL,DEN,Free Throws Attempted,UNDER,,0.6,238,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,0.5,HIT,False
+20261223-145,2026-12-23,2026-12-23 10:12:54 EST,Patrick Williams,CHI,MIA,Free Throws Attempted,UNDER,,0.5,242,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,,VOID,no box-score row (DNP/inactive),,VOID,False
+20261223-146,2026-12-23,2026-12-23 10:12:54 EST,Kentavious Caldwell-Pope,PHI,HOU,Free Throws Attempted,UNDER,,0.5,243,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,0.5,HIT,False
+20261223-147,2026-12-23,2026-12-23 10:12:54 EST,Buddy Hield,CHI,MIA,Free Throws Attempted,UNDER,,0.4,244,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,3.0,OPEN,,0.5,MISS,False
+20261223-148,2026-12-23,2026-12-23 10:12:54 EST,Cooper Flagg,DAL,SAC,Free Throws Made,OVER,,7.2,2,5,26,30.0,top_player_vs_soft_defense,0.0,False,19.0,OPEN,,7.0,HIT,True
+20261223-149,2026-12-23,2026-12-23 10:12:54 EST,Shai Gilgeous-Alexander,OKC,NO,Free Throws Made,OVER,,7.0,5,2,29,30.0,top_player_vs_soft_defense,0.0,False,3.0,OPEN,,7.0,MISS,True
+20261223-150,2026-12-23,2026-12-23 10:12:54 EST,Jayson Tatum,BOS,POR,Free Throws Made,OVER,5.5,6.8,7,4,27,26.0,top_player_vs_soft_defense,0.0,False,6.0,HIT,,7.0,MISS,False
+20261223-151,2026-12-23,2026-12-23 10:12:54 EST,Victor Wembanyama,SAS,BKN,Free Throws Made,OVER,6.5,6.5,9,6,25,22.0,top_player_vs_soft_defense,0.0,False,10.0,HIT,,6.5,HIT,False
+20261223-152,2026-12-23,2026-12-23 10:12:54 EST,Giannis Antetokounmpo,MIA,CHI,Free Throws Made,OVER,6.0,5.8,13,7,24,17.0,top_player_vs_soft_defense,0.0,False,2.0,MISS,,6.0,MISS,False
+20261223-153,2026-12-23,2026-12-23 10:12:54 EST,Bam Adebayo,MIA,CHI,Free Throws Made,OVER,,5.4,17,7,24,13.0,top_player_vs_soft_defense,0.0,False,0.0,OPEN,,5.5,MISS,False
+20261223-154,2026-12-23,2026-12-23 10:12:54 EST,Anthony Davis,WSH,CLE,Free Throws Made,OVER,4.5,5.2,22,10,21,5.0,top_player_vs_soft_defense,0.0,False,,VOID,no box-score row (DNP/inactive),,VOID,False
+20261223-155,2026-12-23,2026-12-23 10:12:54 EST,Trae Young,WSH,CLE,Free Throws Made,OVER,,5.2,24,10,21,3.0,top_player_vs_soft_defense,0.0,False,7.0,OPEN,,5.0,HIT,False
+20261223-156,2026-12-23,2026-12-23 10:12:54 EST,Jalen Brunson,NY,UTAH,Free Throws Made,OVER,,4.9,25,1,30,11.0,top_player_vs_soft_defense,0.0,False,9.0,OPEN,injury: Day-To-Day,5.0,HIT,False
+20261223-157,2026-12-23,2026-12-23 10:12:54 EST,Tyrese Proctor,CLE,WSH,Free Throws Made,UNDER,,0.6,227,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,,VOID,no box-score row (DNP/inactive),,VOID,False
+20261223-158,2026-12-23,2026-12-23 10:12:54 EST,Dean Wade,PHI,HOU,Free Throws Made,UNDER,,0.5,229,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,0.5,HIT,False
+20261223-159,2026-12-23,2026-12-23 10:12:54 EST,Matisse Thybulle,LAL,DEN,Free Throws Made,UNDER,,0.5,230,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,0.5,HIT,False
+20261223-160,2026-12-23,2026-12-23 10:12:54 EST,Patrick Williams,CHI,MIA,Free Throws Made,UNDER,,0.5,231,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,,VOID,no box-score row (DNP/inactive),,VOID,False
+20261223-161,2026-12-23,2026-12-23 10:12:54 EST,Jordan Goodwin,PHX,IND,Free Throws Made,UNDER,,0.5,233,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,0.5,HIT,False
+20261223-162,2026-12-23,2026-12-23 10:12:54 EST,Herbert Jones,NO,OKC,Free Throws Made,UNDER,,0.5,235,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,0.5,HIT,False
+20261223-163,2026-12-23,2026-12-23 10:12:54 EST,Meleek Thomas,CLE,WSH,Free Throws Made,UNDER,,0.4,237,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,0.5,HIT,False
+20261223-164,2026-12-23,2026-12-23 10:12:54 EST,Buddy Hield,CHI,MIA,Free Throws Made,UNDER,,0.4,238,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,2.0,OPEN,,0.5,MISS,False
+20261223-165,2026-12-23,2026-12-23 10:12:54 EST,Kentavious Caldwell-Pope,PHI,HOU,Free Throws Made,UNDER,,0.4,241,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,0.5,HIT,False
+20261223-166,2026-12-23,2026-12-23 10:12:54 EST,Dominick Barlow,PHI,HOU,Free Throws Made,UNDER,,0.3,243,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,0.5,HIT,False
+20261223-167,2026-12-23,2026-12-23 10:12:54 EST,Luka Dončić,LAL,DEN,Minutes Played,OVER,,36.4,2,2,29,33.0,top_player_vs_soft_defense,0.0,False,24.0,OPEN,,36.5,MISS,True
+20261223-168,2026-12-23,2026-12-23 10:12:54 EST,Austin Reaves,LAL,DEN,Minutes Played,OVER,,36.3,3,2,29,32.0,top_player_vs_soft_defense,0.0,False,27.0,OPEN,,36.5,MISS,True
+20261223-169,2026-12-23,2026-12-23 10:12:54 EST,Jalen Brunson,NY,UTAH,Minutes Played,OVER,,35.3,8,9,22,20.0,top_player_vs_soft_defense,0.0,False,38.0,OPEN,injury: Day-To-Day,35.5,HIT,False
+20261223-170,2026-12-23,2026-12-23 10:12:54 EST,Davion Mitchell,MIA,CHI,Minutes Played,OVER,,35.2,9,7,24,21.0,top_player_vs_soft_defense,0.0,False,32.0,OPEN,,35.0,MISS,False
+20261223-171,2026-12-23,2026-12-23 10:12:54 EST,Shai Gilgeous-Alexander,OKC,NO,Minutes Played,OVER,,34.4,17,1,30,19.0,top_player_vs_soft_defense,0.0,False,35.0,OPEN,,34.5,HIT,False
+20261223-172,2026-12-23,2026-12-23 10:12:54 EST,Donovan Mitchell,CLE,WSH,Minutes Played,OVER,,34.1,22,5,26,10.0,top_player_vs_soft_defense,0.0,False,34.0,OPEN,,34.0,PUSH,False
+20261223-173,2026-12-23,2026-12-23 10:12:54 EST,Desmond Bane,ORL,CHA,Minutes Played,OVER,,34.0,23,3,28,11.0,top_player_vs_soft_defense,0.0,False,39.0,OPEN,,34.0,HIT,False
+20261223-174,2026-12-23,2026-12-23 10:12:54 EST,Michael Porter Jr.,BKN,SAS,Minutes Played,OVER,,33.9,25,10,21,2.0,top_player_vs_soft_defense,0.0,False,28.0,OPEN,,34.0,MISS,False
+20261223-175,2026-12-23,2026-12-23 10:12:54 EST,Reed Sheppard,HOU,PHI,Minutes Played,UNDER,,19.5,229,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,17.0,OPEN,,19.5,HIT,False
+20261223-176,2026-12-23,2026-12-23 10:12:54 EST,Morez Johnson Jr.,DAL,SAC,Minutes Played,UNDER,,19.1,234,29,2,34.0,bottom_player_vs_tough_defense,0.0,False,33.0,OPEN,,19.0,MISS,False
+20261223-177,2026-12-23,2026-12-23 10:12:54 EST,Nate Ament,MIL,MIN,Minutes Played,UNDER,,19.0,235,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,,VOID,no box-score row (DNP/inactive),,VOID,False
+20261223-178,2026-12-23,2026-12-23 10:12:54 EST,Tre Johnson,WSH,CLE,Minutes Played,UNDER,,18.6,242,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,24.0,OPEN,,18.5,MISS,False
+20261223-179,2026-12-23,2026-12-23 10:12:54 EST,Dominick Barlow,PHI,HOU,Minutes Played,UNDER,,18.2,245,24,7,29.0,bottom_player_vs_tough_defense,0.0,False,13.0,OPEN,,18.0,HIT,False
+20261223-180,2026-12-23,2026-12-23 10:12:54 EST,Domantas Sabonis,SAC,DAL,Offensive Rebounds,OVER,4.5,4.3,2,6,25,29.0,top_player_vs_soft_defense,0.0,False,3.0,MISS,injury: Day-To-Day,4.5,MISS,False
+20261223-181,2026-12-23,2026-12-23 10:12:54 EST,Walker Kessler,LAL,DEN,Offensive Rebounds,OVER,4.0,4.0,4,9,22,24.0,top_player_vs_soft_defense,0.0,False,1.0,MISS,,4.0,MISS,False
+20261223-182,2026-12-23,2026-12-23 10:12:54 EST,Ivica Zubac,IND,PHX,Offensive Rebounds,OVER,4.5,4.0,5,1,30,31.0,top_player_vs_soft_defense,0.0,False,4.0,MISS,injury: Day-To-Day,4.0,PUSH,True
+20261223-183,2026-12-23,2026-12-23 10:12:54 EST,Yves Missi,NO,OKC,Offensive Rebounds,OVER,3.5,3.6,7,8,23,22.0,top_player_vs_soft_defense,0.0,False,4.0,HIT,,3.5,HIT,False
+20261223-184,2026-12-23,2026-12-23 10:12:54 EST,Rudy Gobert,MIN,MIL,Offensive Rebounds,OVER,4.0,3.4,8,5,26,24.0,top_player_vs_soft_defense,0.0,False,8.0,HIT,,3.5,HIT,False
+20261223-185,2026-12-23,2026-12-23 10:12:54 EST,Giannis Antetokounmpo,MIA,CHI,Offensive Rebounds,OVER,2.5,3.3,9,7,24,21.0,top_player_vs_soft_defense,0.0,False,3.0,HIT,,3.5,MISS,False
+20261223-186,2026-12-23,2026-12-23 10:12:54 EST,Dyson Daniels,ATL,DET,Offensive Rebounds,OVER,3.0,3.3,10,3,28,24.0,top_player_vs_soft_defense,0.0,False,0.0,MISS,,3.5,MISS,False
+20261223-187,2026-12-23,2026-12-23 10:12:54 EST,Aday Mara,OKC,NO,Offensive Rebounds,OVER,,3.3,11,10,21,16.0,top_player_vs_soft_defense,0.0,False,4.0,OPEN,,3.5,HIT,False
+20261223-188,2026-12-23,2026-12-23 10:12:54 EST,Isaiah Hartenstein,OKC,NO,Offensive Rebounds,OVER,3.5,3.0,15,10,21,12.0,top_player_vs_soft_defense,0.0,False,3.0,MISS,,3.0,PUSH,False
+20261223-189,2026-12-23,2026-12-23 10:12:54 EST,Jarrett Allen,CLE,WSH,Offensive Rebounds,OVER,3.0,2.8,18,4,27,15.0,top_player_vs_soft_defense,0.0,False,2.0,MISS,,3.0,MISS,False
+20261223-190,2026-12-23,2026-12-23 10:12:54 EST,Kevin Huerter,DET,ATL,Offensive Rebounds,UNDER,,0.4,225,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,2.0,OPEN,,0.5,MISS,False
+20261223-191,2026-12-23,2026-12-23 10:12:54 EST,Keyonte George,UTAH,NY,Offensive Rebounds,UNDER,0.5,0.4,226,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,1.0,MISS,,0.5,MISS,False
+20261223-192,2026-12-23,2026-12-23 10:12:54 EST,Dennis Schröder,CHA,ORL,Offensive Rebounds,UNDER,,0.4,234,29,2,34.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,0.5,HIT,False
+20261223-193,2026-12-23,2026-12-23 10:12:54 EST,Keon Ellis,BKN,SAS,Offensive Rebounds,UNDER,,0.4,236,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,,VOID,no box-score row (DNP/inactive),,VOID,False
+20261223-194,2026-12-23,2026-12-23 10:12:54 EST,Isaiah Joe,DET,ATL,Offensive Rebounds,UNDER,,0.3,241,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,1.0,OPEN,,0.5,MISS,False
+20261223-195,2026-12-23,2026-12-23 10:12:54 EST,Anfernee Simons,PHI,HOU,Offensive Rebounds,UNDER,,0.3,242,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,0.5,HIT,False
+20261223-196,2026-12-23,2026-12-23 10:12:54 EST,Duncan Robinson,DET,ATL,Offensive Rebounds,UNDER,,0.2,243,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,0.5,HIT,False
+20261223-197,2026-12-23,2026-12-23 10:12:54 EST,Mikel Brown Jr.,BKN,SAS,Offensive Rebounds,UNDER,,0.2,244,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,0.5,HIT,False
+20261223-198,2026-12-23,2026-12-23 10:12:54 EST,Karl-Anthony Towns,NY,UTAH,Personal Fouls,OVER,3.5,3.4,5,7,24,25.0,top_player_vs_soft_defense,0.0,False,3.0,MISS,,3.5,MISS,False
+20261223-199,2026-12-23,2026-12-23 10:12:54 EST,Zach Edey,MEM,TOR,Personal Fouls,OVER,,3.2,12,4,27,21.0,top_player_vs_soft_defense,0.0,False,4.0,OPEN,,3.0,HIT,False
+20261223-200,2026-12-23,2026-12-23 10:12:54 EST,Luka Dončić,LAL,DEN,Personal Fouls,OVER,2.5,3.2,14,8,23,15.0,top_player_vs_soft_defense,0.0,False,2.0,MISS,,3.0,MISS,False
+20261223-201,2026-12-23,2026-12-23 10:12:54 EST,Jake LaRavia,LAL,DEN,Personal Fouls,OVER,,3.1,22,8,23,7.0,top_player_vs_soft_defense,0.0,False,1.0,OPEN,,3.0,MISS,False
+20261223-202,2026-12-23,2026-12-23 10:12:54 EST,Brice Sensabaugh,UTAH,NY,Personal Fouls,UNDER,1.5,1.6,227,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,2.0,MISS,,1.5,MISS,False
+20261223-203,2026-12-23,2026-12-23 10:12:54 EST,Reed Sheppard,HOU,PHI,Personal Fouls,UNDER,,1.4,237,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,2.0,OPEN,,1.5,MISS,False
+20261223-204,2026-12-23,2026-12-23 10:12:54 EST,Trey Lyles,MIN,MIL,Personal Fouls,UNDER,,1.3,240,30,1,35.0,bottom_player_vs_tough_defense,0.0,False,1.0,OPEN,,1.5,HIT,False
+20261223-205,2026-12-23,2026-12-23 10:12:54 EST,Stephen Curry,GS,LAC,Personal Fouls,UNDER,,1.1,246,29,2,34.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,injury: Day-To-Day,1.0,HIT,True
+20261223-206,2026-12-23,2026-12-23 10:12:54 EST,Obi Toppin,IND,PHX,Personal Fouls,UNDER,,1.0,248,24,7,29.0,bottom_player_vs_tough_defense,0.0,False,1.0,OPEN,,1.0,PUSH,False
+20261223-207,2026-12-23,2026-12-23 10:12:54 EST,Luka Dončić,LAL,DEN,Points,OVER,34.5,36.5,1,9,22,27.0,top_player_vs_soft_defense,0.0,False,24.0,MISS,,36.5,MISS,False
+20261223-208,2026-12-23,2026-12-23 10:12:54 EST,Victor Wembanyama,SAS,BKN,Points,OVER,30.5,31.9,2,10,21,25.0,top_player_vs_soft_defense,0.0,False,25.0,MISS,,32.0,MISS,False
+20261223-209,2026-12-23,2026-12-23 10:12:54 EST,Shai Gilgeous-Alexander,OKC,NO,Points,OVER,32.5,30.9,3,3,28,31.0,top_player_vs_soft_defense,0.0,False,20.0,MISS,,31.0,MISS,True
+20261223-210,2026-12-23,2026-12-23 10:12:54 EST,Stephen Curry,GS,LAC,Points,OVER,25.5,28.9,4,7,24,26.0,top_player_vs_soft_defense,0.0,False,32.0,HIT,injury: Day-To-Day,29.0,HIT,False
+20261223-211,2026-12-23,2026-12-23 10:12:54 EST,Giannis Antetokounmpo,MIA,CHI,Points,OVER,28.5,27.4,7,2,29,28.0,top_player_vs_soft_defense,0.0,False,28.0,MISS,,27.5,HIT,False
+20261223-212,2026-12-23,2026-12-23 10:12:54 EST,Cooper Flagg,DAL,SAC,Points,OVER,28.5,26.7,8,4,27,25.0,top_player_vs_soft_defense,0.0,False,39.0,HIT,,26.5,HIT,False
+20261223-213,2026-12-23,2026-12-23 10:12:54 EST,Jalen Brunson,NY,UTAH,Points,OVER,27.0,25.4,11,5,26,21.0,top_player_vs_soft_defense,0.0,False,29.0,HIT,injury: Day-To-Day,25.5,HIT,False
+20261223-214,2026-12-23,2026-12-23 10:12:54 EST,Austin Reaves,LAL,DEN,Points,OVER,23.5,25.4,12,9,22,16.0,top_player_vs_soft_defense,0.0,False,18.0,MISS,,25.5,MISS,False
+20261223-215,2026-12-23,2026-12-23 10:12:54 EST,Anthony Davis,WSH,CLE,Points,OVER,22.5,24.3,16,6,25,15.0,top_player_vs_soft_defense,0.0,False,,VOID,no box-score row (DNP/inactive),,VOID,False
+20261223-216,2026-12-23,2026-12-23 10:12:54 EST,Allen Graves,TOR,MEM,Points,UNDER,8.5,6.2,231,24,7,29.0,bottom_player_vs_tough_defense,0.0,False,3.0,HIT,,6.0,HIT,False
+20261223-217,2026-12-23,2026-12-23 10:12:54 EST,Kentavious Caldwell-Pope,PHI,HOU,Points,UNDER,7.0,5.9,235,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,5.0,HIT,,6.0,HIT,False
+20261223-218,2026-12-23,2026-12-23 10:12:54 EST,Pete Nance,MIL,MIN,Points,UNDER,,5.9,236,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,4.0,OPEN,,6.0,HIT,False
+20261223-219,2026-12-23,2026-12-23 10:12:54 EST,Mitchell Robinson,BOS,POR,Points,UNDER,,5.5,241,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,4.0,OPEN,,5.5,HIT,False
+20261223-220,2026-12-23,2026-12-23 10:12:54 EST,Ryan Kalkbrenner,CHA,ORL,Points,UNDER,6.0,5.0,242,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,7.0,MISS,,5.0,MISS,False
+20261223-221,2026-12-23,2026-12-23 10:12:54 EST,Royce O'Neale,CHA,ORL,Points,UNDER,,4.9,243,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,,VOID,no box-score row (DNP/inactive),,VOID,False
+20261223-222,2026-12-23,2026-12-23 10:12:54 EST,Dean Wade,PHI,HOU,Points,UNDER,5.5,4.6,244,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,6.0,MISS,,4.5,MISS,False
+20261223-223,2026-12-23,2026-12-23 10:12:54 EST,Keon Ellis,BKN,SAS,Points,UNDER,,4.5,245,29,2,34.0,bottom_player_vs_tough_defense,0.0,False,,VOID,no box-score row (DNP/inactive),,VOID,True
+20261223-224,2026-12-23,2026-12-23 10:12:54 EST,Sion James,CHA,ORL,Points,UNDER,,4.3,248,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,4.0,OPEN,,4.5,HIT,True
+20261223-225,2026-12-23,2026-12-23 10:12:54 EST,Luka Dončić,LAL,DEN,Pts+Asts,OVER,42.5,44.3,1,9,22,27.0,top_player_vs_soft_defense,0.0,False,32.0,MISS,,44.5,MISS,False
+20261223-226,2026-12-23,2026-12-23 10:12:54 EST,Shai Gilgeous-Alexander,OKC,NO,Pts+Asts,OVER,37.5,36.0,2,3,28,32.0,top_player_vs_soft_defense,0.0,False,24.0,MISS,,36.0,MISS,True
+20261223-227,2026-12-23,2026-12-23 10:12:54 EST,Cooper Flagg,DAL,SAC,Pts+Asts,OVER,37.5,34.4,5,4,27,28.0,top_player_vs_soft_defense,0.0,False,54.0,HIT,,34.5,HIT,True
+20261223-228,2026-12-23,2026-12-23 10:12:54 EST,Stephen Curry,GS,LAC,Pts+Asts,OVER,30.5,33.0,7,7,24,23.0,top_player_vs_soft_defense,0.0,False,35.0,HIT,injury: Day-To-Day,33.0,HIT,False
+20261223-229,2026-12-23,2026-12-23 10:12:54 EST,Giannis Antetokounmpo,MIA,CHI,Pts+Asts,OVER,33.5,32.7,8,2,29,27.0,top_player_vs_soft_defense,0.0,False,31.0,MISS,,32.5,MISS,False
+20261223-230,2026-12-23,2026-12-23 10:12:54 EST,Jalen Brunson,NY,UTAH,Pts+Asts,OVER,32.5,31.4,14,10,21,13.0,top_player_vs_soft_defense,0.0,False,36.0,HIT,injury: Day-To-Day,31.5,HIT,False
+20261223-231,2026-12-23,2026-12-23 10:12:54 EST,Austin Reaves,LAL,DEN,Pts+Asts,OVER,28.5,30.6,16,9,22,12.0,top_player_vs_soft_defense,0.0,False,22.0,MISS,,30.5,MISS,False
+20261223-232,2026-12-23,2026-12-23 10:12:54 EST,Donovan Mitchell,CLE,WSH,Pts+Asts,OVER,31.5,30.3,17,8,23,12.0,top_player_vs_soft_defense,0.0,False,27.0,MISS,,30.5,MISS,False
+20261223-233,2026-12-23,2026-12-23 10:12:54 EST,Anthony Davis,WSH,CLE,Pts+Asts,OVER,25.5,26.8,23,5,26,9.0,top_player_vs_soft_defense,0.0,False,,VOID,no box-score row (DNP/inactive),,VOID,False
+20261223-234,2026-12-23,2026-12-23 10:12:54 EST,Svi Mykhailiuk,UTAH,NY,Pts+Asts,UNDER,,8.4,225,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,9.0,OPEN,,8.5,MISS,False
+20261223-235,2026-12-23,2026-12-23 10:12:54 EST,Grant Williams,CHA,ORL,Pts+Asts,UNDER,,7.8,228,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,21.0,OPEN,,8.0,MISS,False
+20261223-236,2026-12-23,2026-12-23 10:12:54 EST,Nate Ament,MIL,MIN,Pts+Asts,UNDER,,7.6,232,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,,VOID,no box-score row (DNP/inactive),,VOID,False
+20261223-237,2026-12-23,2026-12-23 10:12:54 EST,Pete Nance,MIL,MIN,Pts+Asts,UNDER,,7.5,233,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,5.0,OPEN,,7.5,HIT,False
+20261223-238,2026-12-23,2026-12-23 10:12:54 EST,Kentavious Caldwell-Pope,PHI,HOU,Pts+Asts,UNDER,9.0,7.4,234,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,6.0,HIT,,7.5,HIT,False
+20261223-239,2026-12-23,2026-12-23 10:12:54 EST,Allen Graves,TOR,MEM,Pts+Asts,UNDER,,6.9,238,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,4.0,OPEN,,7.0,HIT,False
+20261223-240,2026-12-23,2026-12-23 10:12:54 EST,Mitchell Robinson,BOS,POR,Pts+Asts,UNDER,,6.4,241,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,4.0,OPEN,,6.5,HIT,False
+20261223-241,2026-12-23,2026-12-23 10:12:54 EST,Sion James,CHA,ORL,Pts+Asts,UNDER,,6.4,242,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,7.0,OPEN,,6.5,MISS,False
+20261223-242,2026-12-23,2026-12-23 10:12:54 EST,Dean Wade,PHI,HOU,Pts+Asts,UNDER,7.5,6.4,244,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,8.0,MISS,,6.5,MISS,False
+20261223-243,2026-12-23,2026-12-23 10:12:54 EST,Ryan Kalkbrenner,CHA,ORL,Pts+Asts,UNDER,7.5,6.3,245,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,13.0,MISS,,6.5,MISS,False
+20261223-244,2026-12-23,2026-12-23 10:12:54 EST,Keon Ellis,BKN,SAS,Pts+Asts,UNDER,,6.0,246,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,,VOID,no box-score row (DNP/inactive),,VOID,True
+20261223-245,2026-12-23,2026-12-23 10:12:54 EST,Royce O'Neale,CHA,ORL,Pts+Asts,UNDER,,5.6,248,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,,VOID,no box-score row (DNP/inactive),,VOID,False
+20261223-246,2026-12-23,2026-12-23 10:12:54 EST,Luka Dončić,LAL,DEN,Pts+Rebs,OVER,41.5,43.2,2,10,21,25.0,top_player_vs_soft_defense,0.0,False,26.0,MISS,,43.0,MISS,False
+20261223-247,2026-12-23,2026-12-23 10:12:54 EST,Giannis Antetokounmpo,MIA,CHI,Pts+Rebs,OVER,40.5,40.1,3,3,28,31.0,top_player_vs_soft_defense,0.0,False,37.0,MISS,,40.0,MISS,True
+20261223-248,2026-12-23,2026-12-23 10:12:54 EST,Anthony Davis,WSH,CLE,Pts+Rebs,OVER,33.5,35.6,4,8,23,25.0,top_player_vs_soft_defense,0.0,False,,VOID,no box-score row (DNP/inactive),,VOID,False
+20261223-249,2026-12-23,2026-12-23 10:12:54 EST,Shai Gilgeous-Alexander,OKC,NO,Pts+Rebs,OVER,36.5,35.0,5,2,29,30.0,top_player_vs_soft_defense,0.0,False,24.0,MISS,,35.0,MISS,True
+20261223-250,2026-12-23,2026-12-23 10:12:54 EST,Karl-Anthony Towns,NY,UTAH,Pts+Rebs,OVER,36.5,34.7,8,6,25,23.0,top_player_vs_soft_defense,0.0,False,37.0,HIT,,34.5,HIT,False
+20261223-251,2026-12-23,2026-12-23 10:12:54 EST,Cooper Flagg,DAL,SAC,Pts+Rebs,OVER,36.5,33.6,10,4,27,23.0,top_player_vs_soft_defense,0.0,False,46.0,HIT,,33.5,HIT,False
+20261223-252,2026-12-23,2026-12-23 10:12:54 EST,Stephen Curry,GS,LAC,Pts+Rebs,OVER,29.5,32.5,11,5,26,21.0,top_player_vs_soft_defense,0.0,False,42.0,HIT,injury: Day-To-Day,32.5,HIT,False
+20261223-253,2026-12-23,2026-12-23 10:12:54 EST,Donovan Mitchell,CLE,WSH,Pts+Rebs,OVER,30.5,29.4,17,7,24,13.0,top_player_vs_soft_defense,0.0,False,23.0,MISS,,29.5,MISS,False
+20261223-254,2026-12-23,2026-12-23 10:12:54 EST,Austin Reaves,LAL,DEN,Pts+Rebs,OVER,28.5,29.4,18,10,21,9.0,top_player_vs_soft_defense,0.0,False,21.0,MISS,,29.5,MISS,False
+20261223-255,2026-12-23,2026-12-23 10:12:54 EST,Bam Adebayo,MIA,CHI,Pts+Rebs,OVER,29.5,28.8,21,3,28,13.0,top_player_vs_soft_defense,0.0,False,10.0,MISS,,29.0,MISS,False
+20261223-256,2026-12-23,2026-12-23 10:12:54 EST,Jalen Brunson,NY,UTAH,Pts+Rebs,OVER,30.5,28.3,24,6,25,7.0,top_player_vs_soft_defense,0.0,False,31.0,HIT,injury: Day-To-Day,28.5,HIT,False
+20261223-257,2026-12-23,2026-12-23 10:12:54 EST,Jamal Shead,TOR,MEM,Pts+Rebs,UNDER,10.5,9.6,230,24,7,29.0,bottom_player_vs_tough_defense,0.0,False,16.0,MISS,,9.5,MISS,False
+20261223-258,2026-12-23,2026-12-23 10:12:54 EST,Grant Williams,CHA,ORL,Pts+Rebs,UNDER,9.5,9.6,233,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,21.0,MISS,,9.5,MISS,False
+20261223-259,2026-12-23,2026-12-23 10:12:54 EST,Svi Mykhailiuk,UTAH,NY,Pts+Rebs,UNDER,,9.0,235,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,7.0,OPEN,,9.0,HIT,False
+20261223-260,2026-12-23,2026-12-23 10:12:54 EST,Dean Wade,PHI,HOU,Pts+Rebs,UNDER,10.0,8.8,236,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,11.0,MISS,,9.0,MISS,False
+20261223-261,2026-12-23,2026-12-23 10:12:54 EST,Pete Nance,MIL,MIN,Pts+Rebs,UNDER,,8.6,239,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,7.0,OPEN,,8.5,HIT,False
+20261223-262,2026-12-23,2026-12-23 10:12:54 EST,Kentavious Caldwell-Pope,PHI,HOU,Pts+Rebs,UNDER,9.5,8.4,243,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,9.0,HIT,,8.5,MISS,False
+20261223-263,2026-12-23,2026-12-23 10:12:54 EST,Royce O'Neale,CHA,ORL,Pts+Rebs,UNDER,,8.0,245,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,,VOID,no box-score row (DNP/inactive),,VOID,True
+20261223-264,2026-12-23,2026-12-23 10:12:54 EST,Sion James,CHA,ORL,Pts+Rebs,UNDER,,7.5,247,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,5.0,OPEN,,7.5,HIT,True
+20261223-265,2026-12-23,2026-12-23 10:12:54 EST,Keon Ellis,BKN,SAS,Pts+Rebs,UNDER,,6.1,249,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,,VOID,no box-score row (DNP/inactive),,VOID,False
+20261223-266,2026-12-23,2026-12-23 10:12:54 EST,Luka Dončić,LAL,DEN,Pts+Rebs+Asts,OVER,49.5,51.0,1,9,22,27.0,top_player_vs_soft_defense,0.0,False,34.0,MISS,,51.0,MISS,False
+20261223-267,2026-12-23,2026-12-23 10:12:54 EST,Giannis Antetokounmpo,MIA,CHI,Pts+Rebs+Asts,OVER,46.5,45.4,3,3,28,31.0,top_player_vs_soft_defense,0.0,False,40.0,MISS,,45.5,MISS,True
+20261223-268,2026-12-23,2026-12-23 10:12:54 EST,Cooper Flagg,DAL,SAC,Pts+Rebs+Asts,OVER,44.5,41.3,6,5,26,26.0,top_player_vs_soft_defense,0.0,False,61.0,HIT,,41.5,HIT,False
+20261223-269,2026-12-23,2026-12-23 10:12:54 EST,Shai Gilgeous-Alexander,OKC,NO,Pts+Rebs+Asts,OVER,42.5,40.1,8,2,29,27.0,top_player_vs_soft_defense,0.0,False,28.0,MISS,,40.0,MISS,False
+20261223-270,2026-12-23,2026-12-23 10:12:54 EST,Karl-Anthony Towns,NY,UTAH,Pts+Rebs+Asts,OVER,40.5,38.8,10,10,21,17.0,top_player_vs_soft_defense,0.0,False,40.0,MISS,,39.0,HIT,False
+20261223-271,2026-12-23,2026-12-23 10:12:54 EST,Anthony Davis,WSH,CLE,Pts+Rebs+Asts,OVER,36.5,38.1,12,7,24,18.0,top_player_vs_soft_defense,0.0,False,,VOID,no box-score row (DNP/inactive),,VOID,False
+20261223-272,2026-12-23,2026-12-23 10:12:54 EST,Stephen Curry,GS,LAC,Pts+Rebs+Asts,OVER,33.5,36.6,15,6,25,16.0,top_player_vs_soft_defense,0.0,False,45.0,HIT,injury: Day-To-Day,36.5,HIT,False
+20261223-273,2026-12-23,2026-12-23 10:12:54 EST,Donovan Mitchell,CLE,WSH,Pts+Rebs+Asts,OVER,35.5,34.6,20,4,27,13.0,top_player_vs_soft_defense,0.0,False,29.0,MISS,,34.5,MISS,False
+20261223-274,2026-12-23,2026-12-23 10:12:54 EST,Austin Reaves,LAL,DEN,Pts+Rebs+Asts,OVER,33.5,34.6,21,9,22,7.0,top_player_vs_soft_defense,0.0,False,25.0,MISS,,34.5,MISS,False
+20261223-275,2026-12-23,2026-12-23 10:12:54 EST,Jalen Brunson,NY,UTAH,Pts+Rebs+Asts,OVER,35.5,34.3,22,10,21,5.0,top_player_vs_soft_defense,0.0,False,38.0,HIT,injury: Day-To-Day,34.5,HIT,False
+20261223-276,2026-12-23,2026-12-23 10:12:54 EST,Ryan Kalkbrenner,CHA,ORL,Pts+Rebs+Asts,UNDER,14.5,11.6,227,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,22.0,MISS,,11.5,MISS,False
+20261223-277,2026-12-23,2026-12-23 10:12:54 EST,Allen Graves,TOR,MEM,Pts+Rebs+Asts,UNDER,13.5,11.0,229,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,12.0,HIT,,11.0,MISS,False
+20261223-278,2026-12-23,2026-12-23 10:12:54 EST,Nate Ament,MIL,MIN,Pts+Rebs+Asts,UNDER,,10.7,231,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,,VOID,no box-score row (DNP/inactive),,VOID,False
+20261223-279,2026-12-23,2026-12-23 10:12:54 EST,Svi Mykhailiuk,UTAH,NY,Pts+Rebs+Asts,UNDER,10.5,10.6,232,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,10.0,HIT,,10.5,HIT,False
+20261223-280,2026-12-23,2026-12-23 10:12:54 EST,Dean Wade,PHI,HOU,Pts+Rebs+Asts,UNDER,11.5,10.6,234,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,13.0,MISS,,10.5,MISS,False
+20261223-281,2026-12-23,2026-12-23 10:12:54 EST,Grant Williams,CHA,ORL,Pts+Rebs+Asts,UNDER,10.5,10.3,236,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,22.0,MISS,,10.5,MISS,False
+20261223-282,2026-12-23,2026-12-23 10:12:54 EST,Pete Nance,MIL,MIN,Pts+Rebs+Asts,UNDER,,10.2,237,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,8.0,OPEN,,10.0,HIT,False
+20261223-283,2026-12-23,2026-12-23 10:12:54 EST,Kentavious Caldwell-Pope,PHI,HOU,Pts+Rebs+Asts,UNDER,11.5,9.9,241,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,10.0,HIT,,10.0,PUSH,False
+20261223-284,2026-12-23,2026-12-23 10:12:54 EST,Sion James,CHA,ORL,Pts+Rebs+Asts,UNDER,,9.6,244,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,8.0,OPEN,,9.5,HIT,False
+20261223-285,2026-12-23,2026-12-23 10:12:54 EST,Royce O'Neale,CHA,ORL,Pts+Rebs+Asts,UNDER,,8.7,247,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,,VOID,no box-score row (DNP/inactive),,VOID,False
+20261223-286,2026-12-23,2026-12-23 10:12:54 EST,Keon Ellis,BKN,SAS,Pts+Rebs+Asts,UNDER,,7.6,248,24,7,29.0,bottom_player_vs_tough_defense,0.0,False,,VOID,no box-score row (DNP/inactive),,VOID,False
+20261223-287,2026-12-23,2026-12-23 10:12:54 EST,Giannis Antetokounmpo,MIA,CHI,Rebounds,OVER,12.5,12.7,3,7,24,27.0,top_player_vs_soft_defense,0.0,False,9.0,MISS,,12.5,MISS,False
+20261223-288,2026-12-23,2026-12-23 10:12:54 EST,Isaiah Hartenstein,OKC,NO,Rebounds,OVER,,11.1,7,3,28,27.0,top_player_vs_soft_defense,0.0,False,11.0,OPEN,,11.0,PUSH,False
+20261223-289,2026-12-23,2026-12-23 10:12:54 EST,Rudy Gobert,MIN,MIL,Rebounds,OVER,11.5,10.2,11,1,30,25.0,top_player_vs_soft_defense,0.0,False,18.0,HIT,,10.0,HIT,False
+20261223-290,2026-12-23,2026-12-23 10:12:54 EST,Alperen Şengün,HOU,PHI,Rebounds,OVER,9.5,8.8,15,4,27,18.0,top_player_vs_soft_defense,0.0,False,11.0,HIT,,9.0,HIT,False
+20261223-291,2026-12-23,2026-12-23 10:12:54 EST,Bam Adebayo,MIA,CHI,Rebounds,OVER,9.0,8.7,17,7,24,13.0,top_player_vs_soft_defense,0.0,False,6.0,MISS,,8.5,MISS,False
+20261223-292,2026-12-23,2026-12-23 10:12:54 EST,Ausar Thompson,DET,ATL,Rebounds,OVER,8.0,8.5,20,9,22,8.0,top_player_vs_soft_defense,0.0,False,8.0,PUSH,,8.5,MISS,False
+20261223-293,2026-12-23,2026-12-23 10:12:54 EST,Jarrett Allen,CLE,WSH,Rebounds,OVER,8.5,8.3,22,2,29,13.0,top_player_vs_soft_defense,0.0,False,11.0,HIT,,8.5,HIT,False
+20261223-294,2026-12-23,2026-12-23 10:12:54 EST,Dyson Daniels,ATL,DET,Rebounds,OVER,8.5,8.3,23,6,25,8.0,top_player_vs_soft_defense,0.0,False,6.0,MISS,,8.5,MISS,False
+20261223-295,2026-12-23,2026-12-23 10:12:54 EST,Onyeka Okongwu,ATL,DET,Rebounds,OVER,,8.0,24,6,25,7.0,top_player_vs_soft_defense,0.0,False,5.0,OPEN,,8.0,MISS,False
+20261223-296,2026-12-23,2026-12-23 10:12:54 EST,DeMar DeRozan,DEN,LAL,Rebounds,UNDER,,2.4,229,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,1.0,OPEN,,2.5,HIT,False
+20261223-297,2026-12-23,2026-12-23 10:12:54 EST,Kobe Sanders,LAC,GS,Rebounds,UNDER,,2.1,234,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,4.0,OPEN,,2.0,MISS,False
+20261223-298,2026-12-23,2026-12-23 10:12:54 EST,Darius Garland,LAC,GS,Rebounds,UNDER,,2.1,235,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,2.0,HIT,False
+20261223-299,2026-12-23,2026-12-23 10:12:54 EST,Jamal Shead,TOR,MEM,Rebounds,UNDER,,1.8,239,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,2.0,OPEN,,2.0,PUSH,False
+20261223-300,2026-12-23,2026-12-23 10:12:54 EST,Jerami Grant,MEM,TOR,Rebounds,UNDER,2.5,1.8,241,24,7,29.0,bottom_player_vs_tough_defense,0.0,False,4.0,MISS,,2.0,MISS,False
+20261223-301,2026-12-23,2026-12-23 10:12:54 EST,Anfernee Simons,PHI,HOU,Rebounds,UNDER,,1.5,249,29,2,34.0,bottom_player_vs_tough_defense,0.0,False,2.0,OPEN,,1.5,MISS,True
+20261223-302,2026-12-23,2026-12-23 10:12:54 EST,Giannis Antetokounmpo,MIA,CHI,Rebs+Asts,OVER,18.0,18.0,2,7,24,28.0,top_player_vs_soft_defense,0.0,False,12.0,MISS,,18.0,MISS,False
+20261223-303,2026-12-23,2026-12-23 10:12:54 EST,Alperen Şengün,HOU,PHI,Rebs+Asts,OVER,16.0,16.2,5,5,26,27.0,top_player_vs_soft_defense,0.0,False,18.0,HIT,,16.0,HIT,True
+20261223-304,2026-12-23,2026-12-23 10:12:54 EST,Josh Giddey,CHI,MIA,Rebs+Asts,OVER,15.5,15.5,7,8,23,22.0,top_player_vs_soft_defense,0.0,False,14.0,MISS,,15.5,MISS,False
+20261223-305,2026-12-23,2026-12-23 10:12:54 EST,Isaiah Hartenstein,OKC,NO,Rebs+Asts,OVER,14.5,14.6,11,3,28,23.0,top_player_vs_soft_defense,0.0,False,17.0,HIT,,14.5,HIT,False
+20261223-306,2026-12-23,2026-12-23 10:12:54 EST,Luka Dončić,LAL,DEN,Rebs+Asts,OVER,14.5,14.5,13,6,25,18.0,top_player_vs_soft_defense,0.0,False,10.0,MISS,,14.5,MISS,False
+20261223-307,2026-12-23,2026-12-23 10:12:54 EST,Ausar Thompson,DET,ATL,Rebs+Asts,OVER,13.5,14.4,14,10,21,13.0,top_player_vs_soft_defense,0.0,False,10.0,MISS,,14.5,MISS,False
+20261223-308,2026-12-23,2026-12-23 10:12:54 EST,Anthony Davis,WSH,CLE,Rebs+Asts,OVER,13.5,13.8,18,9,22,10.0,top_player_vs_soft_defense,0.0,False,,VOID,no box-score row (DNP/inactive),,VOID,False
+20261223-309,2026-12-23,2026-12-23 10:12:54 EST,Walker Kessler,LAL,DEN,Rebs+Asts,OVER,13.5,13.5,20,6,25,11.0,top_player_vs_soft_defense,0.0,False,4.0,MISS,,13.5,MISS,False
+20261223-310,2026-12-23,2026-12-23 10:12:54 EST,Sam Hauser,BOS,POR,Rebs+Asts,UNDER,,4.2,230,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,4.0,OPEN,,4.0,PUSH,False
+20261223-311,2026-12-23,2026-12-23 10:12:54 EST,Kentavious Caldwell-Pope,PHI,HOU,Rebs+Asts,UNDER,4.5,4.0,232,29,2,34.0,bottom_player_vs_tough_defense,0.0,False,5.0,MISS,,4.0,MISS,False
+20261223-312,2026-12-23,2026-12-23 10:12:54 EST,Svi Mykhailiuk,UTAH,NY,Rebs+Asts,UNDER,,3.8,234,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,4.0,OPEN,,4.0,PUSH,False
+20261223-313,2026-12-23,2026-12-23 10:12:54 EST,Nate Ament,MIL,MIN,Rebs+Asts,UNDER,,3.8,235,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,,VOID,no box-score row (DNP/inactive),,VOID,False
+20261223-314,2026-12-23,2026-12-23 10:12:54 EST,Royce O'Neale,CHA,ORL,Rebs+Asts,UNDER,,3.8,237,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,,VOID,no box-score row (DNP/inactive),,VOID,False
+20261223-315,2026-12-23,2026-12-23 10:12:54 EST,Jerami Grant,MEM,TOR,Rebs+Asts,UNDER,,3.6,238,24,7,29.0,bottom_player_vs_tough_defense,0.0,False,5.0,OPEN,,3.5,MISS,False
+20261223-316,2026-12-23,2026-12-23 10:12:54 EST,Jamison Battle,TOR,MEM,Rebs+Asts,UNDER,,3.6,239,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,,VOID,no box-score row (DNP/inactive),,VOID,False
+20261223-317,2026-12-23,2026-12-23 10:12:54 EST,Grant Williams,CHA,ORL,Rebs+Asts,UNDER,,3.2,244,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,2.0,OPEN,,3.0,HIT,False
+20261223-318,2026-12-23,2026-12-23 10:12:54 EST,Anfernee Simons,PHI,HOU,Rebs+Asts,UNDER,,2.6,248,29,2,34.0,bottom_player_vs_tough_defense,0.0,False,4.0,OPEN,,2.5,MISS,True
+20261223-319,2026-12-23,2026-12-23 10:12:54 EST,Paul George,BOS,POR,Steals,OVER,1.5,1.9,4,2,29,31.0,top_player_vs_soft_defense,0.0,False,2.0,HIT,,2.0,PUSH,True
+20261223-320,2026-12-23,2026-12-23 10:12:54 EST,Bam Adebayo,MIA,CHI,Steals,OVER,,1.7,9,7,24,21.0,top_player_vs_soft_defense,0.0,False,2.0,OPEN,,1.5,HIT,False
+20261223-321,2026-12-23,2026-12-23 10:12:54 EST,Devin Vassell,SAS,BKN,Steals,OVER,,1.7,10,8,23,19.0,top_player_vs_soft_defense,0.0,False,0.0,OPEN,,1.5,MISS,False
+20261223-322,2026-12-23,2026-12-23 10:12:54 EST,Kris Dunn,LAC,GS,Steals,OVER,,1.6,11,6,25,20.0,top_player_vs_soft_defense,0.0,False,5.0,OPEN,,1.5,HIT,False
+20261223-323,2026-12-23,2026-12-23 10:12:54 EST,Christian Braun,DEN,LAL,Steals,OVER,,1.6,14,5,26,18.0,top_player_vs_soft_defense,0.0,False,0.0,OPEN,,1.5,MISS,False
+20261223-324,2026-12-23,2026-12-23 10:12:54 EST,Anthony Black,ORL,CHA,Steals,OVER,,1.5,19,10,21,8.0,top_player_vs_soft_defense,0.0,False,2.0,OPEN,,1.5,HIT,False
+20261223-325,2026-12-23,2026-12-23 10:12:54 EST,Nikola Jokić,DEN,LAL,Steals,OVER,,1.5,20,5,26,12.0,top_player_vs_soft_defense,0.0,False,1.0,OPEN,,1.5,MISS,False
+20261223-326,2026-12-23,2026-12-23 10:12:54 EST,Ausar Thompson,DET,ATL,Steals,OVER,1.5,1.5,23,4,27,10.0,top_player_vs_soft_defense,0.0,False,3.0,HIT,,1.5,HIT,False
+20261223-327,2026-12-23,2026-12-23 10:12:54 EST,LaMelo Ball,MIN,MIL,Steals,OVER,,1.4,25,3,28,9.0,top_player_vs_soft_defense,0.0,False,0.0,OPEN,,1.5,MISS,False
+20261223-328,2026-12-23,2026-12-23 10:12:54 EST,Jerami Grant,MEM,TOR,Steals,UNDER,0.5,0.5,225,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,0.0,HIT,,0.5,HIT,False
+20261223-329,2026-12-23,2026-12-23 10:12:54 EST,Nic Claxton,CHI,MIA,Steals,UNDER,,0.5,226,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,0.5,HIT,False
+20261223-330,2026-12-23,2026-12-23 10:12:54 EST,Svi Mykhailiuk,UTAH,NY,Steals,UNDER,,0.5,227,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,1.0,OPEN,,0.5,MISS,False
+20261223-331,2026-12-23,2026-12-23 10:12:54 EST,Danny Wolf,BKN,SAS,Steals,UNDER,,0.5,228,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,0.5,HIT,False
+20261223-332,2026-12-23,2026-12-23 10:12:54 EST,Matas Buzelis,CHI,MIA,Steals,UNDER,,0.4,229,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,0.5,HIT,False
+20261223-333,2026-12-23,2026-12-23 10:12:54 EST,Obi Toppin,IND,PHX,Steals,UNDER,,0.4,233,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,0.5,HIT,False
+20261223-334,2026-12-23,2026-12-23 10:12:54 EST,Noah Clowney,BKN,SAS,Steals,UNDER,,0.4,238,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,0.5,HIT,False
+20261223-335,2026-12-23,2026-12-23 10:12:54 EST,Khaman Maluach,PHX,IND,Steals,UNDER,,0.4,239,24,7,29.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,0.5,HIT,False
+20261223-336,2026-12-23,2026-12-23 10:12:54 EST,Tre Johnson,WSH,CLE,Steals,UNDER,,0.4,240,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,0.5,HIT,False
+20261223-337,2026-12-23,2026-12-23 10:12:54 EST,Zach Edey,MEM,TOR,Steals,UNDER,,0.3,245,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,0.5,HIT,True
+20261223-338,2026-12-23,2026-12-23 10:12:54 EST,Isaiah Stewart,MEM,TOR,Steals,UNDER,,0.2,248,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,0.5,HIT,True
+20261223-339,2026-12-23,2026-12-23 10:12:54 EST,Ivica Zubac,IND,PHX,Steals,UNDER,,0.2,249,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,injury: Day-To-Day,0.5,HIT,False
+20261223-340,2026-12-23,2026-12-23 10:12:54 EST,Nikola Jokić,DEN,LAL,Turnovers,OVER,3.5,3.7,3,1,30,33.0,top_player_vs_soft_defense,0.0,False,2.0,MISS,,3.5,MISS,True
+20261223-341,2026-12-23,2026-12-23 10:12:54 EST,Deni Avdija,POR,BOS,Turnovers,OVER,,3.6,7,5,26,25.0,top_player_vs_soft_defense,0.0,False,6.0,OPEN,,3.5,HIT,False
+20261223-342,2026-12-23,2026-12-23 10:12:54 EST,Darius Acuff Jr.,SAC,DAL,Turnovers,OVER,3.5,3.3,10,7,24,20.0,top_player_vs_soft_defense,0.0,False,4.0,HIT,,3.5,HIT,False
+20261223-343,2026-12-23,2026-12-23 10:12:54 EST,Josh Giddey,CHI,MIA,Turnovers,OVER,2.5,3.1,18,6,25,13.0,top_player_vs_soft_defense,0.0,False,2.0,MISS,,3.0,MISS,False
+20261223-344,2026-12-23,2026-12-23 10:12:54 EST,Domantas Sabonis,SAC,DAL,Turnovers,OVER,,3.0,19,7,24,11.0,top_player_vs_soft_defense,0.0,False,3.0,OPEN,injury: Day-To-Day,3.0,PUSH,False
+20261223-345,2026-12-23,2026-12-23 10:12:54 EST,Cameron Boozer,MEM,TOR,Turnovers,OVER,,3.0,20,4,27,13.0,top_player_vs_soft_defense,0.0,False,5.0,OPEN,,3.0,HIT,False
+20261223-346,2026-12-23,2026-12-23 10:12:54 EST,Ja Morant,POR,BOS,Turnovers,OVER,,2.9,24,5,26,8.0,top_player_vs_soft_defense,0.0,False,,VOID,no box-score row (DNP/inactive),,VOID,False
+20261223-347,2026-12-23,2026-12-23 10:12:54 EST,Tyrese Proctor,CLE,WSH,Turnovers,UNDER,,0.7,231,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,,VOID,no box-score row (DNP/inactive),,VOID,False
+20261223-348,2026-12-23,2026-12-23 10:12:54 EST,Dominick Barlow,PHI,HOU,Turnovers,UNDER,0.5,0.6,234,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,1.0,MISS,,0.5,MISS,False
+20261223-349,2026-12-23,2026-12-23 10:12:54 EST,Royce O'Neale,CHA,ORL,Turnovers,UNDER,,0.6,236,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,,VOID,no box-score row (DNP/inactive),,VOID,False
+20261223-350,2026-12-23,2026-12-23 10:12:54 EST,Grant Williams,CHA,ORL,Turnovers,UNDER,,0.6,237,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,1.0,OPEN,,0.5,MISS,False
+20261223-351,2026-12-23,2026-12-23 10:12:54 EST,Kentavious Caldwell-Pope,PHI,HOU,Turnovers,UNDER,,0.6,238,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,0.5,HIT,False
+20261223-352,2026-12-23,2026-12-23 10:12:54 EST,Anfernee Simons,PHI,HOU,Turnovers,UNDER,,0.5,240,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,0.5,HIT,False
+20261223-353,2026-12-23,2026-12-23 10:12:54 EST,Sam Merrill,CLE,WSH,Turnovers,UNDER,0.5,0.5,241,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,1.0,MISS,,0.5,MISS,False
+20261223-354,2026-12-23,2026-12-23 10:12:54 EST,Dean Wade,PHI,HOU,Turnovers,UNDER,,0.4,246,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,0.5,HIT,False
+20261223-355,2026-12-23,2026-12-23 10:12:54 EST,Sam Hauser,BOS,POR,Turnovers,UNDER,,0.2,249,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,0.5,HIT,False
+20261223-356,2026-12-23,2026-12-23 10:12:54 EST,Giannis Antetokounmpo,MIA,CHI,Two Pointers Made,OVER,10.0,10.0,2,1,30,34.0,top_player_vs_soft_defense,0.0,False,10.0,PUSH,,10.0,PUSH,True
+20261223-357,2026-12-23,2026-12-23 10:12:54 EST,Shai Gilgeous-Alexander,OKC,NO,Two Pointers Made,OVER,,8.7,4,7,24,26.0,top_player_vs_soft_defense,0.0,False,4.0,OPEN,,8.5,MISS,False
+20261223-358,2026-12-23,2026-12-23 10:12:54 EST,Alperen Şengün,HOU,PHI,Two Pointers Made,OVER,8.0,7.6,9,4,27,24.0,top_player_vs_soft_defense,0.0,False,9.0,HIT,,7.5,HIT,False
+20261223-359,2026-12-23,2026-12-23 10:12:54 EST,Cooper Flagg,DAL,SAC,Two Pointers Made,OVER,,7.4,10,3,28,24.0,top_player_vs_soft_defense,0.0,False,7.0,OPEN,,7.5,MISS,False
+20261223-360,2026-12-23,2026-12-23 10:12:54 EST,Luka Dončić,LAL,DEN,Two Pointers Made,OVER,,7.0,11,5,26,21.0,top_player_vs_soft_defense,0.0,False,3.0,OPEN,,7.0,MISS,False
+20261223-361,2026-12-23,2026-12-23 10:12:54 EST,Donovan Mitchell,CLE,WSH,Two Pointers Made,OVER,6.0,6.4,17,8,23,12.0,top_player_vs_soft_defense,0.0,False,7.0,HIT,,6.5,HIT,False
+20261223-362,2026-12-23,2026-12-23 10:12:54 EST,Jaylen Brown,PHI,HOU,Two Pointers Made,OVER,6.5,6.1,20,10,21,7.0,top_player_vs_soft_defense,0.0,False,4.0,MISS,,6.0,MISS,False
+20261223-363,2026-12-23,2026-12-23 10:12:54 EST,Amen Thompson,HOU,PHI,Two Pointers Made,OVER,6.0,5.9,22,4,27,11.0,top_player_vs_soft_defense,0.0,False,6.0,PUSH,,6.0,PUSH,False
+20261223-364,2026-12-23,2026-12-23 10:12:54 EST,Austin Reaves,LAL,DEN,Two Pointers Made,OVER,,5.8,24,5,26,8.0,top_player_vs_soft_defense,0.0,False,6.0,OPEN,,6.0,PUSH,False
+20261223-365,2026-12-23,2026-12-23 10:12:54 EST,Tyrese Maxey,PHI,HOU,Two Pointers Made,OVER,6.5,5.8,25,10,21,2.0,top_player_vs_soft_defense,0.0,False,6.0,MISS,,6.0,PUSH,False
+20261223-366,2026-12-23,2026-12-23 10:12:54 EST,Sidy Cissoko,POR,BOS,Two Pointers Made,UNDER,,1.1,227,30,1,35.0,bottom_player_vs_tough_defense,0.0,False,1.0,OPEN,,1.0,PUSH,False
+20261223-367,2026-12-23,2026-12-23 10:12:54 EST,Grant Williams,CHA,ORL,Two Pointers Made,UNDER,,1.0,233,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,4.0,OPEN,,1.0,MISS,False
+20261223-368,2026-12-23,2026-12-23 10:12:54 EST,Julian Champagnie,SAS,BKN,Two Pointers Made,UNDER,,0.9,235,24,7,29.0,bottom_player_vs_tough_defense,0.0,False,2.0,OPEN,,1.0,MISS,False
+20261223-369,2026-12-23,2026-12-23 10:12:54 EST,Baylor Scheierman,BOS,POR,Two Pointers Made,UNDER,,0.9,236,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,1.0,HIT,False
+20261223-370,2026-12-23,2026-12-23 10:12:54 EST,Sion James,CHA,ORL,Two Pointers Made,UNDER,,0.9,239,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,1.0,OPEN,,1.0,PUSH,False
+20261223-371,2026-12-23,2026-12-23 10:12:54 EST,Svi Mykhailiuk,UTAH,NY,Two Pointers Made,UNDER,,0.7,244,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,0.5,HIT,False
+20261223-372,2026-12-23,2026-12-23 10:12:54 EST,Sam Hauser,BOS,POR,Two Pointers Made,UNDER,,0.6,245,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,0.0,OPEN,,0.5,HIT,False
+20261223-373,2026-12-23,2026-12-23 10:12:54 EST,Royce O'Neale,CHA,ORL,Two Pointers Made,UNDER,,0.3,249,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,,VOID,no box-score row (DNP/inactive),,VOID,True
+20261225-001,2026-12-25,2026-12-24 10:14:18 EST,Stephen Curry,GS,DEN,3-PT Attempted,OVER,,10.4,2,5,26,30.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,True
+20261225-002,2026-12-25,2026-12-24 10:14:18 EST,LaMelo Ball,MIN,OKC,3-PT Attempted,OVER,,9.4,4,1,30,32.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,True
+20261225-003,2026-12-25,2026-12-24 10:14:18 EST,Klay Thompson,MIA,BOS,3-PT Attempted,OVER,,8.9,10,2,29,25.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261225-004,2026-12-25,2026-12-24 10:14:18 EST,Jayson Tatum,BOS,MIA,3-PT Attempted,OVER,,8.8,11,10,21,16.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261225-005,2026-12-25,2026-12-24 10:14:18 EST,Paul George,BOS,MIA,3-PT Attempted,OVER,,7.9,16,10,21,11.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261225-006,2026-12-25,2026-12-24 10:14:18 EST,Jamal Murray,DEN,GS,3-PT Attempted,OVER,,7.3,21,9,22,7.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261225-007,2026-12-25,2026-12-24 10:14:18 EST,Isaiah Hartenstein,OKC,MIN,3-PT Attempted,UNDER,,0.4,229,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-008,2026-12-25,2026-12-24 10:14:18 EST,Walker Kessler,LAL,PHI,3-PT Attempted,UNDER,,0.1,238,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-009,2026-12-25,2026-12-24 10:14:18 EST,Aday Mara,OKC,MIN,3-PT Attempted,UNDER,,0.0,244,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,True
+20261225-010,2026-12-25,2026-12-24 10:14:18 EST,Stephen Curry,GS,DEN,3-PT Made,OVER,,4.8,2,5,26,30.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,True
+20261225-011,2026-12-25,2026-12-24 10:14:18 EST,LaMelo Ball,MIN,OKC,3-PT Made,OVER,,3.5,6,1,30,30.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261225-012,2026-12-25,2026-12-24 10:14:18 EST,Jamal Murray,DEN,GS,3-PT Made,OVER,2.5,3.2,10,7,24,20.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261225-013,2026-12-25,2026-12-24 10:14:18 EST,Jayson Tatum,BOS,MIA,3-PT Made,OVER,,3.1,12,4,27,21.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261225-014,2026-12-25,2026-12-24 10:14:18 EST,Paul George,BOS,MIA,3-PT Made,OVER,,3.1,13,4,27,20.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261225-015,2026-12-25,2026-12-24 10:14:18 EST,Brandin Podziemski,GS,DEN,3-PT Made,OVER,,2.9,19,5,26,13.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261225-016,2026-12-25,2026-12-24 10:14:18 EST,Isaiah Hartenstein,OKC,MIN,3-PT Made,UNDER,,0.1,231,29,2,34.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-017,2026-12-25,2026-12-24 10:14:18 EST,Walker Kessler,LAL,PHI,3-PT Made,UNDER,,0.0,238,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-018,2026-12-25,2026-12-24 10:14:18 EST,Aday Mara,OKC,MIN,3-PT Made,UNDER,,0.0,240,29,2,34.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-019,2026-12-25,2026-12-24 10:14:18 EST,Nikola Jokić,DEN,GS,Assists,OVER,,8.9,1,2,29,34.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,True
+20261225-020,2026-12-25,2026-12-24 10:14:18 EST,Jayson Tatum,BOS,MIA,Assists,OVER,,6.8,18,3,28,16.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261225-021,2026-12-25,2026-12-24 10:14:18 EST,Bobby Portis,MIA,BOS,Assists,UNDER,,1.1,228,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-022,2026-12-25,2026-12-24 10:14:18 EST,Jamal Murray,DEN,GS,Blks+Stls,OVER,,2.3,20,9,22,8.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261225-023,2026-12-25,2026-12-24 10:14:18 EST,Nikola Jokić,DEN,GS,Blks+Stls,OVER,,2.3,22,9,22,6.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261225-024,2026-12-25,2026-12-24 10:14:18 EST,Trey Lyles,MIN,OKC,Blks+Stls,UNDER,,0.8,224,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-025,2026-12-25,2026-12-24 10:14:18 EST,Payton Pritchard,BOS,MIA,Blks+Stls,UNDER,,0.8,228,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-026,2026-12-25,2026-12-24 10:14:18 EST,Victor Wembanyama,SAS,NY,Blocked Shots,OVER,,3.7,1,8,23,28.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261225-027,2026-12-25,2026-12-24 10:14:18 EST,Aday Mara,OKC,MIN,Blocked Shots,OVER,,1.8,5,3,28,29.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,True
+20261225-028,2026-12-25,2026-12-24 10:14:18 EST,Payton Pritchard,BOS,MIA,Blocked Shots,UNDER,,0.1,228,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-029,2026-12-25,2026-12-24 10:14:18 EST,Pelle Larsson,MIA,BOS,Blocked Shots,UNDER,,0.1,231,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-030,2026-12-25,2026-12-24 10:14:18 EST,Anfernee Simons,PHI,LAL,Blocked Shots,UNDER,,0.1,236,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-031,2026-12-25,2026-12-24 10:14:18 EST,Ryan Conwell,MIA,BOS,Blocked Shots,UNDER,,0.1,238,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-032,2026-12-25,2026-12-24 10:14:18 EST,Baylor Scheierman,BOS,MIA,Blocked Shots,UNDER,,0.0,247,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,True
+20261225-033,2026-12-25,2026-12-24 10:14:18 EST,Walker Kessler,LAL,PHI,Defensive Rebounds,OVER,,7.2,9,1,30,27.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261225-034,2026-12-25,2026-12-24 10:14:18 EST,Jayson Tatum,BOS,MIA,Defensive Rebounds,OVER,,6.1,24,10,21,3.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261225-035,2026-12-25,2026-12-24 10:14:18 EST,Luka Dončić,LAL,PHI,Defensive Rebounds,OVER,,6.0,25,1,30,11.0,top_player_vs_soft_defense,0.0,False,,OPEN,injury: Day-To-Day,,,False
+20261225-036,2026-12-25,2026-12-24 10:14:18 EST,Andrew Wiggins,MIA,BOS,Defensive Rebounds,UNDER,,1.8,227,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-037,2026-12-25,2026-12-24 10:14:18 EST,Anfernee Simons,PHI,LAL,Defensive Rebounds,UNDER,,1.2,243,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-038,2026-12-25,2026-12-24 10:14:18 EST,Ryan Conwell,MIA,BOS,Defensive Rebounds,UNDER,,1.1,247,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-039,2026-12-25,2026-12-24 10:14:18 EST,Jalen Brunson,NY,SAS,FG Attempted,OVER,,21.0,6,9,22,22.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261225-040,2026-12-25,2026-12-24 10:14:18 EST,Jayson Tatum,BOS,MIA,FG Attempted,OVER,,20.7,7,4,27,26.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261225-041,2026-12-25,2026-12-24 10:14:18 EST,Stephen Curry,GS,DEN,FG Attempted,OVER,,16.8,21,5,26,11.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261225-042,2026-12-25,2026-12-24 10:14:18 EST,LaMelo Ball,MIN,OKC,FG Attempted,OVER,,16.5,24,6,25,7.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261225-043,2026-12-25,2026-12-24 10:14:18 EST,Kentavious Caldwell-Pope,PHI,LAL,FG Attempted,UNDER,,4.8,234,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-044,2026-12-25,2026-12-24 10:14:18 EST,Dean Wade,PHI,LAL,FG Attempted,UNDER,,3.8,246,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-045,2026-12-25,2026-12-24 10:14:18 EST,Luka Dončić,LAL,PHI,FG Made,OVER,,11.6,1,10,21,26.0,top_player_vs_soft_defense,0.0,False,,OPEN,injury: Day-To-Day,,,False
+20261225-046,2026-12-25,2026-12-24 10:14:18 EST,Jayson Tatum,BOS,MIA,FG Made,OVER,,8.9,12,4,27,21.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261225-047,2026-12-25,2026-12-24 10:14:18 EST,Stephen Curry,GS,DEN,FG Made,OVER,,8.5,17,6,25,14.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261225-048,2026-12-25,2026-12-24 10:14:18 EST,Austin Reaves,LAL,PHI,FG Made,OVER,,8.3,19,10,21,8.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261225-049,2026-12-25,2026-12-24 10:14:18 EST,Nikola Jokić,DEN,GS,Fantasy Score,OVER,,51.95,5,9,22,23.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261225-050,2026-12-25,2026-12-24 10:14:18 EST,Jayson Tatum,BOS,MIA,Fantasy Score,OVER,,47.62,8,10,21,19.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261225-051,2026-12-25,2026-12-24 10:14:18 EST,Jamal Murray,DEN,GS,Fantasy Score,OVER,,44.4,14,9,22,14.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261225-052,2026-12-25,2026-12-24 10:14:18 EST,Bennett Stirtz,OKC,MIN,Fantasy Score,UNDER,,16.03,224,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-053,2026-12-25,2026-12-24 10:14:18 EST,Ryan Conwell,MIA,BOS,Fantasy Score,UNDER,,14.41,231,30,1,35.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-054,2026-12-25,2026-12-24 10:14:18 EST,Matisse Thybulle,LAL,PHI,Free Throws Attempted,UNDER,,0.6,237,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-055,2026-12-25,2026-12-24 10:14:18 EST,Mikal Bridges,NY,SAS,Free Throws Attempted,UNDER,,0.5,240,30,1,35.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-056,2026-12-25,2026-12-24 10:14:18 EST,Sam Hauser,BOS,MIA,Free Throws Attempted,UNDER,,0.2,248,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-057,2026-12-25,2026-12-24 10:14:18 EST,Josh Hart,NY,SAS,Free Throws Made,UNDER,,0.6,225,30,1,35.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-058,2026-12-25,2026-12-24 10:14:18 EST,Draymond Green,GS,DEN,Free Throws Made,UNDER,,0.5,230,27,4,32.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-059,2026-12-25,2026-12-24 10:14:18 EST,Matisse Thybulle,LAL,PHI,Free Throws Made,UNDER,,0.5,234,28,3,33.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-060,2026-12-25,2026-12-24 10:14:18 EST,Mikal Bridges,NY,SAS,Free Throws Made,UNDER,,0.4,239,30,1,35.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-061,2026-12-25,2026-12-24 10:14:18 EST,Sam Hauser,BOS,MIA,Free Throws Made,UNDER,,0.2,247,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-062,2026-12-25,2026-12-24 10:14:18 EST,Davion Mitchell,MIA,BOS,Minutes Played,OVER,,35.1,10,5,26,22.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261225-063,2026-12-25,2026-12-24 10:14:18 EST,Rudy Gobert,MIN,OKC,Offensive Rebounds,OVER,,3.5,8,7,24,22.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261225-064,2026-12-25,2026-12-24 10:14:18 EST,Yaxel Lendeborg,GS,DEN,Offensive Rebounds,OVER,,2.6,23,9,22,5.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261225-065,2026-12-25,2026-12-24 10:14:18 EST,Devin Vassell,SAS,NY,Personal Fouls,UNDER,,1.6,232,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-066,2026-12-25,2026-12-24 10:14:18 EST,Sandro Mamukelashvili,LAL,PHI,Personal Fouls,UNDER,,1.5,234,25,6,30.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-067,2026-12-25,2026-12-24 10:14:18 EST,Stephen Curry,GS,DEN,Points,OVER,,29.1,4,10,21,23.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261225-068,2026-12-25,2026-12-24 10:14:18 EST,Jayson Tatum,BOS,MIA,Points,OVER,27.5,27.7,6,6,25,25.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261225-069,2026-12-25,2026-12-24 10:14:18 EST,Jayson Tatum,BOS,MIA,Pts+Asts,OVER,34.5,34.5,5,5,26,27.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,True
+20261225-070,2026-12-25,2026-12-24 10:14:18 EST,Stephen Curry,GS,DEN,Pts+Asts,OVER,31.5,33.2,7,9,22,21.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261225-071,2026-12-25,2026-12-24 10:14:18 EST,Bobby Portis,MIA,BOS,Pts+Asts,UNDER,,8.2,227,30,1,35.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-072,2026-12-25,2026-12-24 10:14:18 EST,Jayson Tatum,BOS,MIA,Pts+Rebs,OVER,35.5,34.8,7,7,24,23.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261225-073,2026-12-25,2026-12-24 10:14:18 EST,Stephen Curry,GS,DEN,Pts+Rebs,OVER,31.5,33.0,11,10,21,16.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261225-074,2026-12-25,2026-12-24 10:14:18 EST,Ryan Conwell,MIA,BOS,Pts+Rebs,UNDER,,10.1,226,30,1,35.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-075,2026-12-25,2026-12-24 10:14:18 EST,Jayson Tatum,BOS,MIA,Pts+Rebs+Asts,OVER,43.5,41.6,6,6,25,25.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261225-076,2026-12-25,2026-12-24 10:14:18 EST,Stephen Curry,GS,DEN,Pts+Rebs+Asts,OVER,35.5,37.1,15,9,22,13.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261225-077,2026-12-25,2026-12-24 10:14:18 EST,Ryan Conwell,MIA,BOS,Pts+Rebs+Asts,UNDER,,11.6,227,30,1,35.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-078,2026-12-25,2026-12-24 10:14:18 EST,Walker Kessler,LAL,PHI,Rebounds,OVER,12.5,11.2,6,4,27,27.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261225-079,2026-12-25,2026-12-24 10:14:18 EST,DeMar DeRozan,DEN,GS,Rebounds,UNDER,,2.3,227,23,8,28.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-080,2026-12-25,2026-12-24 10:14:18 EST,Bennett Stirtz,OKC,MIN,Rebounds,UNDER,,1.9,238,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-081,2026-12-25,2026-12-24 10:14:18 EST,Anfernee Simons,PHI,LAL,Rebounds,UNDER,,1.5,248,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-082,2026-12-25,2026-12-24 10:14:18 EST,Luka Dončić,LAL,PHI,Rebs+Asts,OVER,14.5,14.3,13,6,25,18.0,top_player_vs_soft_defense,0.0,False,,OPEN,injury: Day-To-Day,,,False
+20261225-083,2026-12-25,2026-12-24 10:14:18 EST,Jayson Tatum,BOS,MIA,Rebs+Asts,OVER,15.0,13.9,18,5,26,14.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261225-084,2026-12-25,2026-12-24 10:14:18 EST,Walker Kessler,LAL,PHI,Rebs+Asts,OVER,14.5,13.2,21,6,25,10.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261225-085,2026-12-25,2026-12-24 10:14:18 EST,Klay Thompson,MIA,BOS,Rebs+Asts,UNDER,,4.1,227,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-086,2026-12-25,2026-12-24 10:14:18 EST,Andrew Wiggins,MIA,BOS,Rebs+Asts,UNDER,,4.1,229,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-087,2026-12-25,2026-12-24 10:14:18 EST,Bennett Stirtz,OKC,MIN,Rebs+Asts,UNDER,4.5,3.6,239,26,5,31.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-088,2026-12-25,2026-12-24 10:14:18 EST,Ryan Conwell,MIA,BOS,Rebs+Asts,UNDER,,3.3,241,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-089,2026-12-25,2026-12-24 10:14:18 EST,VJ Edgecombe,PHI,LAL,Steals,OVER,,1.7,10,3,28,24.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261225-090,2026-12-25,2026-12-24 10:14:18 EST,Christian Braun,DEN,GS,Steals,OVER,,1.6,11,5,26,21.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261225-091,2026-12-25,2026-12-24 10:14:18 EST,Nikola Jokić,DEN,GS,Steals,OVER,,1.5,24,5,26,8.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261225-092,2026-12-25,2026-12-24 10:14:18 EST,Neemias Queta,BOS,MIA,Steals,UNDER,,0.4,231,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-093,2026-12-25,2026-12-24 10:14:18 EST,Trey Lyles,MIN,OKC,Steals,UNDER,,0.4,234,29,2,34.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-094,2026-12-25,2026-12-24 10:14:18 EST,Charles Bassey,GS,DEN,Steals,UNDER,,0.4,235,21,10,26.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-095,2026-12-25,2026-12-24 10:14:18 EST,Jayson Tatum,BOS,MIA,Turnovers,OVER,,3.6,8,7,24,22.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261225-096,2026-12-25,2026-12-24 10:14:18 EST,Giannis Antetokounmpo,MIA,BOS,Turnovers,OVER,,3.1,15,5,26,17.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261225-097,2026-12-25,2026-12-24 10:14:18 EST,Trey Lyles,MIN,OKC,Turnovers,UNDER,0.5,0.7,231,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-098,2026-12-25,2026-12-24 10:14:18 EST,Luka Dončić,LAL,PHI,Two Pointers Made,OVER,,6.8,11,4,27,22.0,top_player_vs_soft_defense,0.0,False,,OPEN,injury: Day-To-Day,,,False
+20261225-099,2026-12-25,2026-12-24 10:14:18 EST,Austin Reaves,LAL,PHI,Two Pointers Made,OVER,,5.8,25,4,27,8.0,top_player_vs_soft_defense,0.0,False,,OPEN,,,,False
+20261225-100,2026-12-25,2026-12-24 10:14:18 EST,Julian Champagnie,SAS,NY,Two Pointers Made,UNDER,,0.9,233,29,2,34.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-101,2026-12-25,2026-12-24 10:14:18 EST,Kentavious Caldwell-Pope,PHI,LAL,Two Pointers Made,UNDER,,0.7,241,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-102,2026-12-25,2026-12-24 10:14:18 EST,Ryan Conwell,MIA,BOS,Two Pointers Made,UNDER,,0.7,242,30,1,35.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
+20261225-103,2026-12-25,2026-12-24 10:14:18 EST,Dean Wade,PHI,LAL,Two Pointers Made,UNDER,,0.6,246,22,9,27.0,bottom_player_vs_tough_defense,0.0,False,,OPEN,,,,False
