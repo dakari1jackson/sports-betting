@@ -1,0 +1,3 @@
+asof,player,team,opponent,category,side,line,proj_minutes,base_minutes,minutes_bump,rate_per_min,proj_stat,edge,l10_hits,injury,reason,notes,hits,abs_edge
+2026-12-21,Dejounte Murray,PHX,MIN,Fantasy Score,UNDER,27.5,30.4,25.0,5.4,0.7308,22.22,-5.28,9/10,,minutes_x_rate_vs_line,,9,5.28
+2026-12-21,Karl-Anthony Towns,NYK,CLE,Fantasy Score,UNDER,47.5,33.0,33.0,0.0,1.2961,42.77,-4.73,8/10,,minutes_x_rate_vs_line,,8,4.73

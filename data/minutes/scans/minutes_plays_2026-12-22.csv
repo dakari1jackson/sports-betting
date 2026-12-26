@@ -1,0 +1,15 @@
+asof,player,team,opponent,category,side,line,proj_minutes,base_minutes,minutes_bump,rate_per_min,proj_stat,edge,l10_hits,injury,reason,notes,hits,abs_edge
+2026-12-22,Aday Mara,OKC,DET,Pts+Rebs+Asts,OVER,22.5,31.4,26.0,5.4,0.9885,31.04,8.54,7/10,,minutes_x_rate_vs_line,,7,8.54
+2026-12-22,Ausar Thompson,DET,OKC,Fantasy Score,OVER,35.5,36.0,30.0,6.0,1.2181,43.85,8.35,7/10,,minutes_x_rate_vs_line,,7,8.35
+2026-12-22,Jakob Poeltl,TOR,WAS,Pts+Rebs,OVER,18.5,35.0,29.0,6.0,0.7417,25.96,7.46,7/10,Day-To-Day,minutes_x_rate_vs_line,"Poeltl (oblique) is questionable for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports.",7,7.46
+2026-12-22,Jamal Shead,TOR,WAS,Fantasy Score,UNDER,24.5,22.9,20.0,2.9,0.8095,18.54,-5.96,9/10,,minutes_x_rate_vs_line,,9,5.96
+2026-12-22,Aday Mara,OKC,DET,Pts+Asts,OVER,13.5,31.4,26.0,5.4,0.6156,19.33,5.83,8/10,,minutes_x_rate_vs_line,,8,5.83
+2026-12-22,Jamison Battle,TOR,WAS,Points,OVER,8.0,27.4,22.0,5.4,0.5031,13.78,5.78,7/10,,minutes_x_rate_vs_line,,7,5.78
+2026-12-22,Paul Reed,DET,OKC,Pts+Rebs+Asts,OVER,16.5,28.4,23.0,5.4,0.7775,22.08,5.58,7/10,,minutes_x_rate_vs_line,,7,5.58
+2026-12-22,Daniss Jenkins,DET,OKC,Pts+Asts,OVER,19.5,38.0,33.0,6.0,0.6512,24.74,5.24,7/10,,minutes_x_rate_vs_line,,7,5.24
+2026-12-22,Paul Reed,DET,OKC,Pts+Rebs,OVER,14.5,28.4,23.0,5.4,0.6883,19.55,5.05,8/10,,minutes_x_rate_vs_line,,8,5.05
+2026-12-22,Ausar Thompson,DET,OKC,Pts+Asts,OVER,16.5,36.0,30.0,6.0,0.5901,21.24,4.74,8/10,,minutes_x_rate_vs_line,,8,4.74
+2026-12-22,Jamal Shead,TOR,WAS,Pts+Rebs+Asts,UNDER,18.5,22.9,20.0,2.9,0.6055,13.87,-4.63,9/10,,minutes_x_rate_vs_line,,9,4.63
+2026-12-22,Daniss Jenkins,DET,OKC,Pts+Rebs,OVER,18.5,38.0,33.0,6.0,0.6041,22.96,4.46,7/10,,minutes_x_rate_vs_line,,7,4.46
+2026-12-22,Paul Reed,DET,OKC,Points,OVER,8.5,28.4,23.0,5.4,0.4489,12.75,4.25,7/10,,minutes_x_rate_vs_line,,7,4.25
+2026-12-22,Daniss Jenkins,DET,OKC,Pts+Rebs+Asts,OVER,23.5,38.0,33.0,6.0,0.7265,27.61,4.11,7/10,,minutes_x_rate_vs_line,,7,4.11
