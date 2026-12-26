@@ -1,0 +1,17 @@
+captured_at_et,asof,book,market,event,player,side,line,price,open_line,open_price
+2026-12-26 08:31:05 EST,2026-12-26,DraftKings via ESPN,game_total,Portland Trail Blazers at Washington Wizards,,Over,223.5,-106,o223.5,-110
+2026-12-26 08:31:05 EST,2026-12-26,DraftKings via ESPN,game_total,Portland Trail Blazers at Washington Wizards,,Under,223.5,-115,u223.5,-110
+2026-12-26 08:31:05 EST,2026-12-26,DraftKings via ESPN,game_total,Charlotte Hornets at Atlanta Hawks,,Over,214.5,-110,o215.5,-114
+2026-12-26 08:31:05 EST,2026-12-26,DraftKings via ESPN,game_total,Charlotte Hornets at Atlanta Hawks,,Under,214.5,-110,u215.5,-106
+2026-12-26 08:31:05 EST,2026-12-26,DraftKings via ESPN,game_total,Indiana Pacers at Utah Jazz,,Over,232.5,-112,o233.5,-111
+2026-12-26 08:31:05 EST,2026-12-26,DraftKings via ESPN,game_total,Indiana Pacers at Utah Jazz,,Under,232.5,-108,u233.5,-109
+2026-12-26 08:31:05 EST,2026-12-26,DraftKings via ESPN,game_total,New Orleans Pelicans at Brooklyn Nets,,Over,225.5,-112,o225.5,-109
+2026-12-26 08:31:05 EST,2026-12-26,DraftKings via ESPN,game_total,New Orleans Pelicans at Brooklyn Nets,,Under,225.5,-108,u225.5,-111
+2026-12-26 08:31:05 EST,2026-12-26,DraftKings via ESPN,game_total,Toronto Raptors at Orlando Magic,,Over,216.5,-107,o216.5,-110
+2026-12-26 08:31:05 EST,2026-12-26,DraftKings via ESPN,game_total,Toronto Raptors at Orlando Magic,,Under,216.5,-113,u216.5,-110
+2026-12-26 08:31:05 EST,2026-12-26,DraftKings via ESPN,game_total,Detroit Pistons at Chicago Bulls,,Over,225.5,-108,o227.5,-110
+2026-12-26 08:31:05 EST,2026-12-26,DraftKings via ESPN,game_total,Detroit Pistons at Chicago Bulls,,Under,225.5,-112,u227.5,-110
+2026-12-26 08:31:05 EST,2026-12-26,DraftKings via ESPN,game_total,Phoenix Suns at Dallas Mavericks,,Over,221.5,-113,o222.5,-115
+2026-12-26 08:31:05 EST,2026-12-26,DraftKings via ESPN,game_total,Phoenix Suns at Dallas Mavericks,,Under,221.5,-107,u222.5,-105
+2026-12-26 08:31:05 EST,2026-12-26,DraftKings via ESPN,game_total,Memphis Grizzlies at LA Clippers,,Over,219.5,-113,o220.5,-109
+2026-12-26 08:31:05 EST,2026-12-26,DraftKings via ESPN,game_total,Memphis Grizzlies at LA Clippers,,Under,219.5,-107,u220.5,-111
