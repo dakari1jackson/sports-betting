@@ -1,45 +1,49 @@
 # Documented NBA betting rules
 
-Paper tests only. These rules come from published studies. They are not retuned after the result is known.
+Paper tests only. A published rule is not added to a live card until it has been screened on recent seasons.
 
 Minutes-under testing stays on its own card. This folder does not write the minutes ledger or the mismatch ledger.
 
-Lines are DraftKings spreads and totals from ESPN. The season backtest uses the line ESPN still stores after the game. The nightly card uses the line available when the card is saved. Break-even at -110 is 52.38%.
+Lines are the stored close from ESPN. Break-even at -110 is 52.38%. A screen pass needs at least 40 decided bets, a hit rate above 52.38%, and positive units on 2024-25, 2025-26, and 2026-27 through Dec 26.
 
-## Locked rules
+## Screen
 
-1. Levitt (2004), *The Economic Journal*. Bet the home underdog against the spread. Levitt reported NBA home underdogs covered 53.0% in 2002.
-2. Paul and Weinbach (2005), *Journal of Sports Economics*. Bet a home underdog getting 10 or more points. They reported 60.2% on 166 games from 1995-96 through 2001-02. Kochman and Goodwin (2012) found the same home-dog rule won 62.5% in 2002-03 through 2006-07, on only 40 games, and said the edge had shrunk.
-3. Ashman, Bowman, and Lambrinos (2010), *Journal of Sports Economics*. When the home team is playing the second night of a back-to-back and the visitor has 1 or 2 days of rest, bet the visitor against the spread. Home teams covered 45.45% in that spot. The paper said profitability evidence was weak.
-4. Paul and Weinbach (2005). Bet against a team that has won 4 or more straight games. They tested winning streaks of 2 or more and 4 or more, and reported that betting against winning streaks was profitable. If both teams are on a 4-game winning streak, no bet. Paul, Weinbach, and Humphreys (2011) later found that betting against the hot hand did not win more than an efficient market implies.
-5. Girdner, Davis, Fodor, and Kirch (2013), *Journal of Prediction Markets*. Bet the under on every game in week 1, defined as the first seven days of the season. They reported 58.2% unders in 2009-2012. Baryla, Borghesi, Dare, and Dennis (2007) had already reported a 56.72% early-season totals strategy. Week 1 of 2026-27 was Oct 20-26, so this rule has no live card until next October.
+Command: `python3 scripts/screen_documented_strategies.py`
 
-## Backtest through 2026-12-26
+Sample cleaning: NBA games only. Drop postponed 0-0 games, All-Star games, exhibitions, and the NBA Cup final.
 
-DraftKings lines via ESPN. 466 completed games. No missing spreads or totals.
+### Passed
 
-- Week-1 unders: 30/52, +5.27 units. Window closed.
-- Big home underdogs: 15/25, +3.64 units. Small sample.
-- Fade a 4-game winning streak: 44/76, +8.00 units.
-- Home underdogs: 94/197, -17.55 units.
-- Fade the home back-to-back: 20/46, -7.82 units.
+Davis and Krieger (2017), *Applied Economics*. Bet every NBA preseason underdog. Pick'em games omitted.
 
-None of these is a proven system. Three cleared the -110 break-even on this partial season. Two lost. The samples are one season, and several published edges failed in later papers.
+- 2024-25: 41/69, +9.27 units
+- 2025-26: 36/65, +3.73 units
+- 2026-27: 38/63, +9.55 units
+- Combined: 115/197, 58.4%, +22.55 units
+
+The window is closed until the next preseason. No live card tonight.
+
+The paper also said the bias is larger when the underdog gets 5 or more points. That subset was 51/90, +7.36 units combined, and 14/28 in the 2026-27 preseason. It is not a separate live rule. The 2026-27 preseason did not clear break-even.
+
+### Failed the recent screen
+
+- Levitt (2004) home underdogs: 607/1202, 50.5%, -43.18 units
+- Paul and Weinbach (2005) home underdogs of 10 or more: 100/208, 48.1%, -17.09 units
+- Paul and Weinbach (2005) underdogs of 10 or more: 330/678, 48.7%, -48.00 units
+- Paul and Weinbach (2005) fade a 4-game winning streak: 260/492, 52.8%, +4.36 units. The combined rate clears 52.38% by a thin margin, and 2024-25 lost, 98/203. Not added.
+- Ashman, Bowman, and Lambrinos (2010) fade the home back-to-back: 174/335, 51.9%, -2.82 units. 2024-25 won. The next two seasons lost.
+- Byrnes and Farinella momentum: 483/989, 48.8%, -66.91 units
+- Girdner, Davis, Fodor, and Kirch (2013) week-1 unders: 73/157, 46.5%, -17.64 units
+- Krieger, Pace, Clarke, and Girdner locked playoff seed, closing line: 13/33, 39.4%, -8.18 units. Under 40 decided bets, and the hit rate lost.
+
+Baryla, Borghesi, Dare, and Dennis (2007) was not scored. The abstract does not state the side or the early-season window, and the full text was not available.
 
 ## Nightly card
 
-`card_YYYY-MM-DD.csv` is saved before tip. Grade it after finals with:
+No screened rule is live on Dec 27. The earlier Dec 27 card of unscreened rules was withdrawn before tip.
 
 ```bash
-python3 scripts/research_documented_strategies.py --grade --asof YYYY-MM-DD
 python3 scripts/research_documented_strategies.py --card --asof YYYY-MM-DD
 ```
 
-Dec 27 morning card, before tip:
-- Sacramento +2.5 vs Utah
-- Golden State +1.5 vs Minnesota
-- Clippers +8.5 vs Philadelphia
-- Atlanta +5.5 vs San Antonio, fading a San Antonio winning streak
-- Philadelphia -8.5 at the Clippers, fading a Clippers back-to-back
-
-The Clippers game is on both the home-underdog card and the back-to-back fade. Those are opposite sides. They stay separate tests.
+That command writes an empty card until a rule has passed the screen and its window is open.

@@ -323,17 +323,17 @@ def main() -> int:
 
     if args.card:
         asof = date.fromisoformat(args.asof)
-        games = add_context(load_games(SEASON_START, asof))
-        slate = games[games["date"].eq(asof.isoformat()) & ~games["state"].eq("post")]
-        picks = []
-        for row in slate.itertuples(index=False):
-            picks.extend(picks_for_game(row))
-        card = pd.DataFrame(picks)
         path = OUT / f"card_{asof.isoformat()}.csv"
+        # No published rule cleared the recent-season screen for a live card.
+        # Preseason underdogs passed, and that window is closed until October.
+        card = pd.DataFrame(
+            columns=[
+                "date", "game_id", "away", "home", "rule", "side", "team", "line",
+                "home_spread", "total", "provider", "home_score", "away_score", "result",
+            ]
+        )
         card.to_csv(path, index=False)
-        print(f"card rows={len(card)} wrote {path.name}")
-        if not card.empty:
-            print(card.groupby("rule").size().to_string())
+        print(f"card rows=0 wrote {path.name}; no screened rule is live")
         return 0
 
     if args.grade:
@@ -343,6 +343,9 @@ def main() -> int:
             print(f"no card at {path}")
             return 0
         card = pd.read_csv(path)
+        if card.empty:
+            print("card empty; no screened rule was live")
+            return 0
         day_games = {g["game_id"]: g for g in fetch_day(asof)}
         for idx, row in card.iterrows():
             game = day_games.get(str(row.game_id))
