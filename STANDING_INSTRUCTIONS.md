@@ -69,6 +69,24 @@ See `data/scans/README_2026-12-23.md`.
 
 Find a repeatable strategy that holds up across platforms. Keep proposing new tests from the graded data. Do not treat one good night as a system.
 
+## 6a. Documented strategies
+
+Keep testing the minutes-under card. Also paper-test the five published rules in `data/research/README.md`. Do not change those rules after seeing results.
+
+After finals:
+
+```bash
+python3 scripts/research_documented_strategies.py --grade --asof YYYY-MM-DD
+```
+
+Before the next tip:
+
+```bash
+python3 scripts/research_documented_strategies.py --card --asof YYYY-MM-DD
+```
+
+Grade the research card separately from the prop cards. Week-1 totals unders have no live card until the next season opener.
+
 ## 7. Coherence
 
 Before changing a card, ledger, or timer, read this file and the latest scan notes. If the other agent already saved tonight's slate, do not save a second conflicting card. Grade what is already on this branch.

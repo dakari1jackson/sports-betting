@@ -1,0 +1,6 @@
+rule,hits,misses,pushes,decided,hit_rate,units_minus_110
+ashman_home_b2b_fade,20,26,0,46,0.4348,-7.82
+girdner_week1_under,30,22,0,52,0.5769,5.27
+levitt_home_underdog,94,103,0,197,0.4772,-17.55
+paul_weinbach_big_home_dog,15,10,0,25,0.6,3.64
+paul_weinbach_fade_4_game_streak,44,32,0,76,0.5789,8.0
