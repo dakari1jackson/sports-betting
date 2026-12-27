@@ -1,7 +1,7 @@
-asof,player,team,category,side,line,baseline_line,new_out,reason
-2026-12-26,Anthony Black,ORL,Pts+Rebs+Asts,OVER,21.5,21.5,Jase Richardson,teammate_newly_out_line_unchanged
-2026-12-26,Desmond Bane,ORL,Pts+Rebs+Asts,OVER,26.5,26.5,Jase Richardson,teammate_newly_out_line_unchanged
-2026-12-26,Jalen Suggs,ORL,Pts+Rebs+Asts,OVER,27.5,27.5,Jase Richardson,teammate_newly_out_line_unchanged
-2026-12-26,Kevin Porter Jr.,ORL,Pts+Rebs+Asts,OVER,16.5,16.5,Jase Richardson,teammate_newly_out_line_unchanged
-2026-12-26,Nikola Vučević,ORL,Pts+Rebs+Asts,OVER,20.5,20.5,Jase Richardson,teammate_newly_out_line_unchanged
-2026-12-26,Wendell Carter Jr.,ORL,Pts+Rebs+Asts,OVER,22.5,22.5,Jase Richardson,teammate_newly_out_line_unchanged
+asof,player,team,category,side,line,baseline_line,new_out,reason,actual,result
+2026-12-26,Anthony Black,ORL,Pts+Rebs+Asts,OVER,21.5,21.5,Jase Richardson,teammate_newly_out_line_unchanged,31.0,HIT
+2026-12-26,Desmond Bane,ORL,Pts+Rebs+Asts,OVER,26.5,26.5,Jase Richardson,teammate_newly_out_line_unchanged,37.0,HIT
+2026-12-26,Jalen Suggs,ORL,Pts+Rebs+Asts,OVER,27.5,27.5,Jase Richardson,teammate_newly_out_line_unchanged,18.0,MISS
+2026-12-26,Kevin Porter Jr.,ORL,Pts+Rebs+Asts,OVER,16.5,16.5,Jase Richardson,teammate_newly_out_line_unchanged,5.0,MISS
+2026-12-26,Nikola Vučević,ORL,Pts+Rebs+Asts,OVER,20.5,20.5,Jase Richardson,teammate_newly_out_line_unchanged,23.0,HIT
+2026-12-26,Wendell Carter Jr.,ORL,Pts+Rebs+Asts,OVER,22.5,22.5,Jase Richardson,teammate_newly_out_line_unchanged,23.0,HIT

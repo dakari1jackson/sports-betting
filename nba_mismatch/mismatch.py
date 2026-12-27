@@ -131,6 +131,14 @@ def _signal_row(
     }
 
 
+def _line_key(name: object) -> str:
+    import unicodedata
+
+    text = unicodedata.normalize("NFKD", str(name))
+    text = "".join(c for c in text if not unicodedata.combining(c))
+    return text.casefold().replace(".", "").replace("'", "").replace("-", " ").strip()
+
+
 def attach_prizepicks_lines(signals: pd.DataFrame, board: pd.DataFrame) -> pd.DataFrame:
     """Left-join resolved PrizePicks lines onto mismatch candidates."""
     if signals.empty:
@@ -148,9 +156,9 @@ def attach_prizepicks_lines(signals: pd.DataFrame, board: pd.DataFrame) -> pd.Da
     if "category_resolved" not in b.columns:
         b["category_resolved"] = b["category"]
     b = b[b["category_resolved"].notna()].copy()
-    b["player_key"] = b["player"].astype(str).str.casefold().str.strip()
+    b["player_key"] = b["player"].map(_line_key)
     s = signals.copy()
-    s["player_key"] = s["player"].astype(str).str.casefold().str.strip()
+    s["player_key"] = s["player"].map(_line_key)
     keep = ["player_key", "category_resolved", "line", "category"]
     if "odds_type" in b.columns:
         keep.append("odds_type")
