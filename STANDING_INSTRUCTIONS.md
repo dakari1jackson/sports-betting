@@ -71,21 +71,15 @@ Find a repeatable strategy that holds up across platforms. Keep proposing new te
 
 ## 6a. Documented strategies
 
-Keep testing the minutes-under card. Also paper-test the five published rules in `data/research/README.md`. Do not change those rules after seeing results.
+Keep testing the minutes-under card. Do not paper-test a published rule on a live card until it has passed the recent-season screen in `data/research/README.md`. Do not change a locked rule after seeing results.
 
-After finals:
-
-```bash
-python3 scripts/research_documented_strategies.py --grade --asof YYYY-MM-DD
-```
-
-Before the next tip:
+The only rule that passed is Davis and Krieger preseason underdogs. That window is closed until the next preseason. Do not card the rules that failed the screen.
 
 ```bash
 python3 scripts/research_documented_strategies.py --card --asof YYYY-MM-DD
 ```
 
-Grade the research card separately from the prop cards. Week-1 totals unders have no live card until the next season opener.
+The card command writes an empty card while no screened rule is live.
 
 ## 7. Coherence
 

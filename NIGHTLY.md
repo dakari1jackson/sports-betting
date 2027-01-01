@@ -6,7 +6,7 @@ Save the board and every candidate before tip, then grade after finals. Do not w
 
 Paper research only. Nothing in the ledgers is a placed bet unless `placed` is marked.
 
-Documented game-line rules live in `data/research/`. Grade and save them with `scripts/research_documented_strategies.py`. Keep the minutes-under card on its own.
+Documented game-line rules live in `data/research/`. Do not save a live research card unless a rule has passed the recent-season screen. Keep the minutes-under card on its own.
 
 ## Every night, before games
 
