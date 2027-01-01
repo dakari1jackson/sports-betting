@@ -1,0 +1,11 @@
+captured_at_et,asof,book,market,event,player,side,line,price,open_line,open_price
+2026-12-25 11:00:38 EST,2026-12-25,DraftKings via ESPN,game_total,San Antonio Spurs at New York Knicks,,Over,211.5,-112,o229.5,-110
+2026-12-25 11:00:38 EST,2026-12-25,DraftKings via ESPN,game_total,San Antonio Spurs at New York Knicks,,Under,211.5,-108,u229.5,-110
+2026-12-25 11:00:38 EST,2026-12-25,DraftKings via ESPN,game_total,Miami Heat at Boston Celtics,,Over,226.5,-109,o229.5,-105
+2026-12-25 11:00:38 EST,2026-12-25,DraftKings via ESPN,game_total,Miami Heat at Boston Celtics,,Under,226.5,-111,u229.5,-115
+2026-12-25 11:00:38 EST,2026-12-25,DraftKings via ESPN,game_total,Philadelphia 76ers at Los Angeles Lakers,,Over,219.5,-110,o234.5,-110
+2026-12-25 11:00:38 EST,2026-12-25,DraftKings via ESPN,game_total,Philadelphia 76ers at Los Angeles Lakers,,Under,219.5,-110,u234.5,-110
+2026-12-25 11:00:38 EST,2026-12-25,DraftKings via ESPN,game_total,Oklahoma City Thunder at Minnesota Timberwolves,,Over,223.5,-106,o231.5,-115
+2026-12-25 11:00:38 EST,2026-12-25,DraftKings via ESPN,game_total,Oklahoma City Thunder at Minnesota Timberwolves,,Under,223.5,-114,u231.5,-105
+2026-12-25 11:00:38 EST,2026-12-25,DraftKings via ESPN,game_total,Denver Nuggets at Golden State Warriors,,Over,234.5,-112,o233.5,-110
+2026-12-25 11:00:38 EST,2026-12-25,DraftKings via ESPN,game_total,Denver Nuggets at Golden State Warriors,,Under,234.5,-108,u233.5,-110

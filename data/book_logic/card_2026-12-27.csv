@@ -1,0 +1,20 @@
+asof,player,team,category,side,line,baseline_line,new_out,reason,actual,result
+2026-12-27,Kingston Flemings,ATL,Pts+Rebs+Asts,OVER,22.5,22.5,Corey Kispert,teammate_newly_out_line_unchanged,19.0,MISS
+2026-12-27,Luguentz Dort,ATL,Pts+Rebs+Asts,OVER,18.5,18.5,Corey Kispert,teammate_newly_out_line_unchanged,6.0,MISS
+2026-12-27,Nickeil Alexander-Walker,ATL,Pts+Rebs+Asts,OVER,28.5,28.5,Corey Kispert,teammate_newly_out_line_unchanged,9.0,MISS
+2026-12-27,Onyeka Okongwu,ATL,Pts+Rebs+Asts,OVER,26.5,26.5,Corey Kispert,teammate_newly_out_line_unchanged,24.0,MISS
+2026-12-27,Ausar Thompson,DET,Pts+Rebs+Asts,OVER,25.5,25.5,John Collins,teammate_newly_out_line_unchanged,34.0,HIT
+2026-12-27,Daniss Jenkins,DET,Pts+Rebs+Asts,OVER,23.5,23.5,John Collins,teammate_newly_out_line_unchanged,14.0,MISS
+2026-12-27,Isaiah Joe,DET,Pts+Rebs+Asts,OVER,21.5,21.5,John Collins,teammate_newly_out_line_unchanged,21.0,MISS
+2026-12-27,Anthony Black,ORL,Pts+Rebs+Asts,OVER,24.5,24.5,Jase Richardson,teammate_newly_out_line_unchanged,32.0,HIT
+2026-12-27,Desmond Bane,ORL,Pts+Rebs+Asts,OVER,31.5,31.5,Jase Richardson,teammate_newly_out_line_unchanged,25.0,MISS
+2026-12-27,Jalen Suggs,ORL,Pts+Rebs+Asts,OVER,28.5,28.5,Jase Richardson,teammate_newly_out_line_unchanged,14.0,MISS
+2026-12-27,Wendell Carter Jr.,ORL,Pts+Rebs+Asts,OVER,23.5,23.5,Jase Richardson,teammate_newly_out_line_unchanged,27.0,HIT
+2026-12-27,Deni Avdija,POR,Pts+Rebs+Asts,OVER,36.5,36.5,Robert Williams III,teammate_newly_out_line_unchanged,27.0,MISS
+2026-12-27,Ja Morant,POR,Pts+Rebs+Asts,OVER,30.5,30.5,Robert Williams III,teammate_newly_out_line_unchanged,21.0,MISS
+2026-12-27,Jrue Holiday,POR,Pts+Rebs+Asts,OVER,20.5,20.5,Robert Williams III,teammate_newly_out_line_unchanged,21.0,HIT
+2026-12-27,Carter Bryant,SAS,Pts+Rebs+Asts,OVER,10.5,10.5,Victor Wembanyama,teammate_newly_out_line_unchanged,25.0,HIT
+2026-12-27,Devin Vassell,SAS,Pts+Rebs+Asts,OVER,21.5,21.5,Victor Wembanyama,teammate_newly_out_line_unchanged,23.0,HIT
+2026-12-27,Julian Champagnie,SAS,Pts+Rebs+Asts,OVER,20.5,20.5,Victor Wembanyama,teammate_newly_out_line_unchanged,21.0,HIT
+2026-12-27,Luke Kornet,SAS,Pts+Rebs+Asts,OVER,15.5,15.5,Victor Wembanyama,teammate_newly_out_line_unchanged,9.0,MISS
+2026-12-27,Anthony Davis,WAS,Pts+Rebs+Asts,OVER,37.5,37.5,Kyshawn George,teammate_newly_out_line_unchanged,33.0,MISS

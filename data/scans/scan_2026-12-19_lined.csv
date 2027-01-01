@@ -1,0 +1,37 @@
+asof,category,side,reason,player,team,opponent,player_metric,player_rank,opp_metric_allowed,opp_soft_rank,opp_tough_rank,strength,status,core_top5,injury,line,board_category,odds_type
+2026-12-19,3-PT Attempted,OVER,top_player_vs_soft_defense,Luka Dončić,LAL,DEN,13.3,1,39.5,4,27,32.0,candidate,True,,12.0,3-PT Attempted,standard
+2026-12-19,Assists,OVER,top_player_vs_soft_defense,Nikola Jokić,DEN,LAL,8.8,3,27.4,8,23,26.0,candidate,False,,9.0,Assists,standard
+2026-12-19,Assists,OVER,top_player_vs_soft_defense,Luka Dončić,LAL,DEN,7.8,7,28.9,2,29,28.0,candidate,False,,7.0,Assists,standard
+2026-12-19,Assists,OVER,top_player_vs_soft_defense,Cooper Flagg,DAL,CHI,7.7,9,27.5,7,24,21.0,candidate,False,,8.5,Assists,standard
+2026-12-19,Blks+Stls,OVER,top_player_vs_soft_defense,Cooper Flagg,DAL,CHI,3.2,2,14.0,7,24,28.0,candidate,False,,2.5,Blks+Stls,standard
+2026-12-19,Blks+Stls,OVER,top_player_vs_soft_defense,Daniel Gafford,DAL,CHI,2.5,14,14.0,7,24,16.0,candidate,False,,2.5,Blks+Stls,standard
+2026-12-19,FG Attempted,OVER,top_player_vs_soft_defense,Luka Dončić,LAL,DEN,25.5,1,90.6,4,27,32.0,candidate,True,,25.0,FG Attempted,standard
+2026-12-19,FG Attempted,OVER,top_player_vs_soft_defense,Cooper Flagg,DAL,CHI,18.2,13,91.5,1,30,23.0,candidate,False,,22.0,FG Attempted,standard
+2026-12-19,FG Attempted,OVER,top_player_vs_soft_defense,Austin Reaves,LAL,DEN,17.4,18,90.6,4,27,15.0,candidate,False,,19.0,FG Attempted,standard
+2026-12-19,FG Made,OVER,top_player_vs_soft_defense,Luka Dončić,LAL,DEN,11.7,1,42.8,2,29,34.0,candidate,True,,11.0,FG Made,standard
+2026-12-19,FG Made,OVER,top_player_vs_soft_defense,Cooper Flagg,DAL,CHI,8.6,15,43.1,1,30,21.0,candidate,False,,10.0,FG Made,standard
+2026-12-19,Fantasy Score,OVER,top_player_vs_soft_defense,Luka Dončić,LAL,DEN,58.04,2,235.09,7,24,28.0,candidate,False,,51.5,Fantasy Score,standard
+2026-12-19,Fantasy Score,OVER,top_player_vs_soft_defense,Cooper Flagg,DAL,CHI,51.61,5,240.41,3,28,29.0,candidate,True,,55.5,Fantasy Score,standard
+2026-12-19,Fantasy Score,OVER,top_player_vs_soft_defense,Austin Reaves,LAL,DEN,38.72,25,235.09,7,24,5.0,candidate,False,,40.5,Fantasy Score,standard
+2026-12-19,Free Throws Attempted,OVER,top_player_vs_soft_defense,Cooper Flagg,DAL,CHI,8.0,7,25.3,8,23,22.0,candidate,False,,7.5,Free Throws Attempted,standard
+2026-12-19,Free Throws Made,OVER,top_player_vs_soft_defense,Cooper Flagg,DAL,CHI,7.1,3,19.7,8,23,26.0,candidate,False,,6.0,Free Throws Made,standard
+2026-12-19,Points,OVER,top_player_vs_soft_defense,Luka Dončić,LAL,DEN,36.4,1,116.2,7,24,29.0,candidate,False,,32.5,Points,standard
+2026-12-19,Points,OVER,top_player_vs_soft_defense,Cooper Flagg,DAL,CHI,25.8,9,118.5,3,28,25.0,candidate,False,,29.5,Points,standard
+2026-12-19,Points,OVER,top_player_vs_soft_defense,Austin Reaves,LAL,DEN,25.8,10,116.2,7,24,20.0,candidate,False,,25.5,Points,standard
+2026-12-19,Pts+Asts,OVER,top_player_vs_soft_defense,Luka Dončić,LAL,DEN,44.2,1,145.1,5,26,31.0,candidate,True,,40.5,Pts+Asts,standard
+2026-12-19,Pts+Asts,OVER,top_player_vs_soft_defense,Cooper Flagg,DAL,CHI,33.5,6,146.0,4,27,27.0,candidate,False,,37.5,Pts+Asts,standard
+2026-12-19,Pts+Asts,OVER,top_player_vs_soft_defense,Austin Reaves,LAL,DEN,30.8,15,145.1,5,26,17.0,candidate,False,,31.5,Pts+Asts,standard
+2026-12-19,Pts+Rebs,OVER,top_player_vs_soft_defense,Luka Dončić,LAL,DEN,43.1,2,160.4,9,22,26.0,candidate,False,,40.5,Pts+Rebs,standard
+2026-12-19,Pts+Rebs,OVER,top_player_vs_soft_defense,Cooper Flagg,DAL,CHI,32.6,10,163.3,3,28,24.0,candidate,False,,36.5,Pts+Rebs,standard
+2026-12-19,Pts+Rebs,OVER,top_player_vs_soft_defense,Austin Reaves,LAL,DEN,29.9,16,160.4,9,22,12.0,candidate,False,,30.5,Pts+Rebs,standard
+2026-12-19,Pts+Rebs+Asts,OVER,top_player_vs_soft_defense,Luka Dončić,LAL,DEN,50.9,1,189.3,6,25,30.0,candidate,False,,47.5,Pts+Rebs+Asts,standard
+2026-12-19,Pts+Rebs+Asts,OVER,top_player_vs_soft_defense,Cooper Flagg,DAL,CHI,40.3,7,190.8,4,27,26.0,candidate,False,,45.5,Pts+Rebs+Asts,standard
+2026-12-19,Pts+Rebs+Asts,OVER,top_player_vs_soft_defense,Austin Reaves,LAL,DEN,34.9,19,189.3,6,25,12.0,candidate,False,,36.5,Pts+Rebs+Asts,standard
+2026-12-19,Rebs+Asts,OVER,top_player_vs_soft_defense,Cooper Flagg,DAL,CHI,14.5,10,72.3,7,24,20.0,candidate,False,,16.0,Rebs+Asts,standard
+2026-12-19,Rebs+Asts,OVER,top_player_vs_soft_defense,Luka Dončić,LAL,DEN,14.5,11,73.1,4,27,22.0,candidate,False,,14.0,Rebs+Asts,standard
+2026-12-19,Rebs+Asts,OVER,top_player_vs_soft_defense,Walker Kessler,LAL,DEN,13.1,23,73.1,4,27,10.0,candidate,False,,13.5,Rebs+Asts,standard
+2026-12-19,Steals,OVER,top_player_vs_soft_defense,Cooper Flagg,DAL,CHI,2.2,3,9.0,7,24,27.0,candidate,False,,1.5,Steals,standard
+2026-12-19,Turnovers,OVER,top_player_vs_soft_defense,Nikola Jokić,DEN,LAL,3.8,2,17.8,1,30,34.0,candidate,True,,3.5,Turnovers,standard
+2026-12-19,Two Pointers Made,OVER,top_player_vs_soft_defense,Cooper Flagg,DAL,CHI,7.1,10,30.6,1,30,26.0,candidate,False,,8.5,Two Pointers Made,standard
+2026-12-19,Two Pointers Made,OVER,top_player_vs_soft_defense,Luka Dončić,LAL,DEN,6.9,11,28.6,4,27,22.0,candidate,False,,6.5,Two Pointers Made,standard
+2026-12-19,Two Pointers Made,OVER,top_player_vs_soft_defense,Austin Reaves,LAL,DEN,6.0,24,28.6,4,27,9.0,candidate,False,,5.5,Two Pointers Made,standard

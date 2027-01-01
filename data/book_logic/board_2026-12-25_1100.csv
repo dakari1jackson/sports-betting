@@ -1,0 +1,804 @@
+player,team,position,category,line,projection_id,start_time,odds_type,projection_type,status,is_promo,opponent_hint,player_key,team_key
+Aday Mara,OKC,C,Blks+Stls,2.5,18475300,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,aday mara,OKC
+Aday Mara,OKC,C,Defensive Rebounds,5.5,18480469,2026-12-25T20:10:00.000-05:00,standard,Single Stat,pre_game,False,MIN,aday mara,OKC
+Aday Mara,OKC,C,Dunks,2.5,18480062,2026-12-25T20:10:00.000-05:00,standard,Single Stat,pre_game,False,MIN,aday mara,OKC
+Aday Mara,OKC,C,Fantasy Score,32.5,18480715,2026-12-25T20:10:00.000-05:00,standard,Fantasy Score,pre_game,False,MIN,aday mara,OKC
+Aday Mara,OKC,C,Free Throws Attempted,2.5,18475422,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,aday mara,OKC
+Aday Mara,OKC,C,Free Throws Made,1.5,18475447,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,aday mara,OKC
+Aday Mara,OKC,C,Offensive Rebounds,3.0,18480461,2026-12-25T20:10:00.000-05:00,standard,Single Stat,pre_game,False,MIN,aday mara,OKC
+Aday Mara,OKC,C,Points,12.5,18474608,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,aday mara,OKC
+Aday Mara,OKC,C,Pts+Asts,15.5,18474652,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,aday mara,OKC
+Aday Mara,OKC,C,Pts+Rebs,21.5,18474704,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,aday mara,OKC
+Aday Mara,OKC,C,Pts+Rebs+Asts,23.5,18474735,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,aday mara,OKC
+Aday Mara,OKC,C,Rebounds,8.5,18474720,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,aday mara,OKC
+Aday Mara,OKC,C,Rebs+Asts,10.5,18474544,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,aday mara,OKC
+Aday Mara,OKC,C,Two Pointers Attempted,9.0,18482799,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,aday mara,OKC
+Aday Mara,OKC,C,Two Pointers Made,5.5,18475537,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,aday mara,OKC
+Adem Bona,PHI,F,FG Attempted,4.0,18477321,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,adem bona,PHI
+Adem Bona,PHI,F,Free Throws Attempted,1.5,18477387,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,adem bona,PHI
+Adem Bona,PHI,F,Points,5.5,18477254,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,adem bona,PHI
+Adem Bona,PHI,F,Pts+Rebs,11.5,18477266,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,adem bona,PHI
+Adem Bona,PHI,F,Pts+Rebs+Asts,12.5,18477250,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,adem bona,PHI
+Adem Bona,PHI,F,Rebounds,5.5,18477246,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,adem bona,PHI
+Adem Bona,PHI,F,Rebs+Asts,6.5,18477234,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,adem bona,PHI
+Adem Bona,PHI,F,Two Pointers Attempted,4.0,18477374,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,adem bona,PHI
+Alex Caruso,OKC,G,3-PT Attempted,4.0,18482780,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,alex caruso,OKC
+Alex Caruso,OKC,G,Assists,2.5,18485009,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,alex caruso,OKC
+Alex Caruso,OKC,G,FG Attempted,7.0,18476404,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,alex caruso,OKC
+Alex Caruso,OKC,G,Fantasy Score,21.5,18485667,2026-12-25T20:10:00.000-05:00,standard,Fantasy Score,pre_game,False,MIN,alex caruso,OKC
+Alex Caruso,OKC,G,Free Throws Attempted,1.5,18475416,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,alex caruso,OKC
+Alex Caruso,OKC,G,Points,8.5,18475286,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,alex caruso,OKC
+Alex Caruso,OKC,G,Pts+Asts,10.5,18475281,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,alex caruso,OKC
+Alex Caruso,OKC,G,Pts+Rebs,11.5,18487629,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,alex caruso,OKC
+Alex Caruso,OKC,G,Pts+Rebs+Asts,14.5,18475282,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,alex caruso,OKC
+Alex Caruso,OKC,G,Rebounds,3.5,18484994,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,alex caruso,OKC
+Alex Caruso,OKC,G,Rebs+Asts,6.0,18475283,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,alex caruso,OKC
+Anfernee Simons,PHI,G,3-PT Attempted,3.5,18477431,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,anfernee simons,PHI
+Anfernee Simons,PHI,G,Blks+Stls,0.5,18487000,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,anfernee simons,PHI
+Anfernee Simons,PHI,G,FG Attempted,5.0,18477382,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,anfernee simons,PHI
+Anfernee Simons,PHI,G,FG Made,2.5,18487106,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,anfernee simons,PHI
+Anfernee Simons,PHI,G,Points,6.5,18477295,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,anfernee simons,PHI
+Anfernee Simons,PHI,G,Turnovers,0.5,18477425,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,anfernee simons,PHI
+Anfernee Simons,PHI,G,Two Pointers Attempted,1.5,18478588,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,anfernee simons,PHI
+Austin Reaves,LAL,G,3-PT Attempted,7.0,18484551,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,austin reaves,LAL
+Austin Reaves,LAL,G,Assists,6.5,18482950,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,austin reaves,LAL
+Austin Reaves,LAL,G,FG Attempted,21.0,18484584,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,austin reaves,LAL
+Austin Reaves,LAL,G,FG Made,9.0,18484559,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,austin reaves,LAL
+Austin Reaves,LAL,G,Fantasy Score,45.5,18480664,2026-12-25T17:10:00.000-05:00,standard,Fantasy Score,pre_game,False,PHI,austin reaves,LAL
+Austin Reaves,LAL,G,Free Throws Attempted,9.0,18484556,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,austin reaves,LAL
+Austin Reaves,LAL,G,Free Throws Made,7.0,18487109,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,austin reaves,LAL
+Austin Reaves,LAL,G,Points,28.5,18409261,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,austin reaves,LAL
+Austin Reaves,LAL,G,Pts+Asts,35.5,18409229,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,austin reaves,LAL
+Austin Reaves,LAL,G,Pts+Rebs,33.5,18409248,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,austin reaves,LAL
+Austin Reaves,LAL,G,Pts+Rebs+Asts,40.5,18409253,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,austin reaves,LAL
+Austin Reaves,LAL,G,Rebounds,4.5,18409238,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,austin reaves,LAL
+Austin Reaves,LAL,G,Rebs+Asts,11.5,18409213,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,austin reaves,LAL
+Austin Reaves,LAL,G,Two Pointers Attempted,13.0,18486978,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,austin reaves,LAL
+Austin Reaves,LAL,G,Two Pointers Made,6.0,18484571,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,austin reaves,LAL
+Ayo Dosunmu,MIN,G,3-PT Attempted,5.5,18475409,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,ayo dosunmu,MIN
+Ayo Dosunmu,MIN,G,Assists,3.5,18475846,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,ayo dosunmu,MIN
+Ayo Dosunmu,MIN,G,Blks+Stls,1.5,18487083,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,ayo dosunmu,MIN
+Ayo Dosunmu,MIN,G,FG Attempted,14.0,18475539,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,ayo dosunmu,MIN
+Ayo Dosunmu,MIN,G,FG Made,7.0,18478676,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,ayo dosunmu,MIN
+Ayo Dosunmu,MIN,G,Fantasy Score,31.5,18480692,2026-12-25T20:10:00.000-05:00,standard,Fantasy Score,pre_game,False,OKC,ayo dosunmu,MIN
+Ayo Dosunmu,MIN,G,Points,18.5,18474689,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,ayo dosunmu,MIN
+Ayo Dosunmu,MIN,G,Pts+Asts,22.5,18474578,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,ayo dosunmu,MIN
+Ayo Dosunmu,MIN,G,Pts+Rebs,22.5,18474921,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,ayo dosunmu,MIN
+Ayo Dosunmu,MIN,G,Pts+Rebs+Asts,26.5,18474695,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,ayo dosunmu,MIN
+Ayo Dosunmu,MIN,G,Rebounds,4.0,18474671,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,ayo dosunmu,MIN
+Ayo Dosunmu,MIN,G,Rebs+Asts,8.0,18475340,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,ayo dosunmu,MIN
+Ayo Dosunmu,MIN,G,Two Pointers Attempted,8.5,18487092,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,ayo dosunmu,MIN
+Ayo Dosunmu,MIN,G,Two Pointers Made,4.5,18478583,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,ayo dosunmu,MIN
+Bam Adebayo,MIA,C-F,3-PT Attempted,4.0,18475156,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,bam adebayo,MIA
+Bam Adebayo,MIA,C-F,Blocked Shots,0.5,18408219,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,bam adebayo,MIA
+Bam Adebayo,MIA,C-F,Defensive Rebounds,6.5,18480466,2026-12-25T14:40:00.000-05:00,standard,Single Stat,pre_game,False,BOS,bam adebayo,MIA
+Bam Adebayo,MIA,C-F,FG Attempted,14.0,18475143,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,bam adebayo,MIA
+Bam Adebayo,MIA,C-F,FG Made,6.0,18475066,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,bam adebayo,MIA
+Bam Adebayo,MIA,C-F,Fantasy Score,38.5,18480646,2026-12-25T14:40:00.000-05:00,standard,Fantasy Score,pre_game,False,BOS,bam adebayo,MIA
+Bam Adebayo,MIA,C-F,Free Throws Attempted,6.0,18475130,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,bam adebayo,MIA
+Bam Adebayo,MIA,C-F,Free Throws Made,4.0,18475047,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,bam adebayo,MIA
+Bam Adebayo,MIA,C-F,Offensive Rebounds,2.0,18480458,2026-12-25T14:40:00.000-05:00,standard,Single Stat,pre_game,False,BOS,bam adebayo,MIA
+Bam Adebayo,MIA,C-F,Points,17.5,18408331,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,bam adebayo,MIA
+Bam Adebayo,MIA,C-F,Pts+Asts,20.5,18408256,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,bam adebayo,MIA
+Bam Adebayo,MIA,C-F,Pts+Rebs,26.5,18408295,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,bam adebayo,MIA
+Bam Adebayo,MIA,C-F,Pts+Rebs+Asts,29.5,18408318,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,bam adebayo,MIA
+Bam Adebayo,MIA,C-F,Rebounds,8.5,18475264,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,bam adebayo,MIA
+Bam Adebayo,MIA,C-F,Rebs+Asts,11.5,18488550,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,bam adebayo,MIA
+Bam Adebayo,MIA,C-F,Two Pointers Attempted,9.0,18486293,2026-12-25T14:40:00.000-05:00,standard,Single Stat,pre_game,False,BOS,bam adebayo,MIA
+Bam Adebayo,MIA,C-F,Two Pointers Made,4.5,18479240,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,bam adebayo,MIA
+Baylor Scheierman,BOS,G,Points,6.5,18485472,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,baylor scheierman,BOS
+Baylor Scheierman,BOS,G,Pts+Rebs,10.5,18483267,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,baylor scheierman,BOS
+Baylor Scheierman,BOS,G,Rebounds,4.0,18483270,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,baylor scheierman,BOS
+Bennett Stirtz,OKC,G,3-PT Attempted,4.0,18475431,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,bennett stirtz,OKC
+Bennett Stirtz,OKC,G,FG Attempted,6.0,18482812,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,bennett stirtz,OKC
+Bennett Stirtz,OKC,G,Fantasy Score,16.5,18480728,2026-12-25T20:10:00.000-05:00,standard,Fantasy Score,pre_game,False,MIN,bennett stirtz,OKC
+Bennett Stirtz,OKC,G,Points,8.0,18475807,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,bennett stirtz,OKC
+Bennett Stirtz,OKC,G,Pts+Asts,10.5,18482702,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,bennett stirtz,OKC
+Bennett Stirtz,OKC,G,Pts+Rebs,10.5,18474585,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,bennett stirtz,OKC
+Bennett Stirtz,OKC,G,Pts+Rebs+Asts,12.5,18479368,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,bennett stirtz,OKC
+Bennett Stirtz,OKC,G,Rebs+Asts,4.0,18474589,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,bennett stirtz,OKC
+Brandin Podziemski,GSW,G,3-PT Attempted,6.5,18483576,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,brandin podziemski,GSW
+Brandin Podziemski,GSW,G,3-PT Made,2.5,18483497,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,brandin podziemski,GSW
+Brandin Podziemski,GSW,G,Assists,4.0,18477090,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,brandin podziemski,GSW
+Brandin Podziemski,GSW,G,FG Attempted,12.0,18483549,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,brandin podziemski,GSW
+Brandin Podziemski,GSW,G,FG Made,5.0,18479075,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,brandin podziemski,GSW
+Brandin Podziemski,GSW,G,Fantasy Score,30.5,18480772,2026-12-25T22:40:00.000-05:00,standard,Fantasy Score,pre_game,False,DEN,brandin podziemski,GSW
+Brandin Podziemski,GSW,G,Free Throws Attempted,2.5,18483574,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,brandin podziemski,GSW
+Brandin Podziemski,GSW,G,Points,15.5,18477059,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,brandin podziemski,GSW
+Brandin Podziemski,GSW,G,Pts+Asts,19.5,18477122,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,brandin podziemski,GSW
+Brandin Podziemski,GSW,G,Pts+Rebs,20.5,18477034,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,brandin podziemski,GSW
+Brandin Podziemski,GSW,G,Pts+Rebs+Asts,25.5,18477098,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,brandin podziemski,GSW
+Brandin Podziemski,GSW,G,Rebs+Asts,9.5,18477553,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,brandin podziemski,GSW
+Brandin Podziemski,GSW,G,Two Pointers Attempted,5.5,18483539,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,brandin podziemski,GSW
+Cameron Johnson,DEN,F,3-PT Attempted,5.0,18487221,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,cameron johnson,DEN
+Cameron Johnson,DEN,F,FG Attempted,9.0,18483544,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,cameron johnson,DEN
+Cameron Johnson,DEN,F,FG Made,4.5,18487262,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,cameron johnson,DEN
+Cameron Johnson,DEN,F,Fantasy Score,22.5,18480750,2026-12-25T22:40:00.000-05:00,standard,Fantasy Score,pre_game,False,GSW,cameron johnson,DEN
+Cameron Johnson,DEN,F,Free Throws Attempted,1.5,18483572,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,cameron johnson,DEN
+Cameron Johnson,DEN,F,Points,11.5,18476877,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,cameron johnson,DEN
+Cameron Johnson,DEN,F,Pts+Asts,14.5,18476939,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,cameron johnson,DEN
+Cameron Johnson,DEN,F,Pts+Rebs,14.5,18476840,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,cameron johnson,DEN
+Cameron Johnson,DEN,F,Pts+Rebs+Asts,17.5,18476863,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,cameron johnson,DEN
+Cameron Johnson,DEN,F,Rebounds,3.0,18476888,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,cameron johnson,DEN
+Cameron Johnson,DEN,F,Rebs+Asts,5.5,18478504,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,cameron johnson,DEN
+Cameron Johnson,DEN,F,Two Pointers Attempted,3.5,18483537,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,cameron johnson,DEN
+Carter Bryant,SAS,F,FG Attempted,4.0,18476023,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,carter bryant,SAS
+Carter Bryant,SAS,F,Offensive Rebounds,0.5,18480339,2026-12-25T12:10:00.000-05:00,standard,Single Stat,pre_game,False,NYK,carter bryant,SAS
+Carter Bryant,SAS,F,Rebounds,2.5,18475917,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,carter bryant,SAS
+Carter Bryant,SAS,F,Steals,0.5,18486860,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,carter bryant,SAS
+Christian Braun,DEN,G,3-PT Attempted,3.5,18483585,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,christian braun,DEN
+Christian Braun,DEN,G,Blks+Stls,1.5,18483595,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,christian braun,DEN
+Christian Braun,DEN,G,FG Attempted,8.0,18483571,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,christian braun,DEN
+Christian Braun,DEN,G,FG Made,4.0,18478606,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,christian braun,DEN
+Christian Braun,DEN,G,Fantasy Score,23.0,18480756,2026-12-25T22:40:00.000-05:00,standard,Fantasy Score,pre_game,False,GSW,christian braun,DEN
+Christian Braun,DEN,G,Points,10.5,18476937,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,christian braun,DEN
+Christian Braun,DEN,G,Pts+Asts,12.5,18476835,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,christian braun,DEN
+Christian Braun,DEN,G,Pts+Rebs,14.5,18480276,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,christian braun,DEN
+Christian Braun,DEN,G,Pts+Rebs+Asts,16.5,18476925,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,christian braun,DEN
+Christian Braun,DEN,G,Rebounds,4.0,18478505,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,christian braun,DEN
+Christian Braun,DEN,G,Rebs+Asts,6.5,18477490,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,christian braun,DEN
+Christian Braun,DEN,G,Two Pointers Attempted,4.5,18483550,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,christian braun,DEN
+Christian Braun,DEN,G,Two Pointers Made,2.5,18478577,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,christian braun,DEN
+Collin Sexton,LAL,G,3-PT Attempted,3.5,18486997,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,collin sexton,LAL
+Collin Sexton,LAL,G,Assists,2.5,18488606,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,collin sexton,LAL
+Collin Sexton,LAL,G,FG Attempted,9.5,18487020,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,collin sexton,LAL
+Collin Sexton,LAL,G,FG Made,5.0,18486988,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,collin sexton,LAL
+Collin Sexton,LAL,G,Fantasy Score,22.5,18485668,2026-12-25T17:10:00.000-05:00,standard,Fantasy Score,pre_game,False,PHI,collin sexton,LAL
+Collin Sexton,LAL,G,Free Throws Attempted,3.5,18486992,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,collin sexton,LAL
+Collin Sexton,LAL,G,Points,14.0,18484402,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,collin sexton,LAL
+Collin Sexton,LAL,G,Pts+Asts,16.5,18484483,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,collin sexton,LAL
+Collin Sexton,LAL,G,Pts+Rebs,16.5,18484478,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,collin sexton,LAL
+Collin Sexton,LAL,G,Pts+Rebs+Asts,19.0,18484480,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,collin sexton,LAL
+Collin Sexton,LAL,G,Rebs+Asts,5.0,18484476,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,collin sexton,LAL
+Collin Sexton,LAL,G,Two Pointers Attempted,6.0,18486977,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,collin sexton,LAL
+Davion Mitchell,MIA,G,3-PT Attempted,5.0,18475159,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,davion mitchell,MIA
+Davion Mitchell,MIA,G,3-PT Made,1.5,18471123,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,davion mitchell,MIA
+Davion Mitchell,MIA,G,Assists,7.5,18471126,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,davion mitchell,MIA
+Davion Mitchell,MIA,G,FG Attempted,10.5,18475124,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,davion mitchell,MIA
+Davion Mitchell,MIA,G,FG Made,4.5,18475105,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,davion mitchell,MIA
+Davion Mitchell,MIA,G,Fantasy Score,29.5,18480650,2026-12-25T14:40:00.000-05:00,standard,Fantasy Score,pre_game,False,BOS,davion mitchell,MIA
+Davion Mitchell,MIA,G,Personal Fouls,2.5,18475181,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,davion mitchell,MIA
+Davion Mitchell,MIA,G,Points,12.5,18471139,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,davion mitchell,MIA
+Davion Mitchell,MIA,G,Pts+Asts,20.5,18471147,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,davion mitchell,MIA
+Davion Mitchell,MIA,G,Pts+Rebs,15.5,18474907,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,davion mitchell,MIA
+Davion Mitchell,MIA,G,Pts+Rebs+Asts,23.5,18471136,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,davion mitchell,MIA
+Davion Mitchell,MIA,G,Rebounds,2.5,18471130,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,davion mitchell,MIA
+Davion Mitchell,MIA,G,Rebs+Asts,10.5,18471131,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,davion mitchell,MIA
+Davion Mitchell,MIA,G,Two Pointers Attempted,5.5,18486926,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,davion mitchell,MIA
+Dean Wade,PHI,F-C,FG Attempted,3.5,18483812,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,dean wade,PHI
+Dean Wade,PHI,F-C,Points,3.5,18483144,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,dean wade,PHI
+Dean Wade,PHI,F-C,Pts+Rebs,8.0,18483811,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,dean wade,PHI
+Derrick Jones Jr.,DEN,F,Blocked Shots,0.5,18487228,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,derrick jones jr,DEN
+Derrick Jones Jr.,DEN,F,FG Attempted,6.0,18483568,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,derrick jones jr,DEN
+Derrick Jones Jr.,DEN,F,Points,8.0,18483482,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,derrick jones jr,DEN
+Derrick Jones Jr.,DEN,F,Pts+Asts,9.5,18481147,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,derrick jones jr,DEN
+Derrick Jones Jr.,DEN,F,Pts+Rebs,12.0,18476845,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,derrick jones jr,DEN
+Derrick Jones Jr.,DEN,F,Pts+Rebs+Asts,13.5,18477484,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,derrick jones jr,DEN
+Derrick Jones Jr.,DEN,F,Rebounds,3.5,18481336,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,derrick jones jr,DEN
+Derrick Jones Jr.,DEN,F,Turnovers,0.5,18478641,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,derrick jones jr,DEN
+Derrick White,BOS,G,3-PT Attempted,6.5,18475118,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,derrick white,BOS
+Derrick White,BOS,G,Assists,5.0,18473593,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,derrick white,BOS
+Derrick White,BOS,G,FG Attempted,12.0,18475190,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,derrick white,BOS
+Derrick White,BOS,G,FG Made,5.0,18475061,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,derrick white,BOS
+Derrick White,BOS,G,Fantasy Score,31.0,18480638,2026-12-25T14:40:00.000-05:00,standard,Fantasy Score,pre_game,False,MIA,derrick white,BOS
+Derrick White,BOS,G,Points,15.0,18470411,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,derrick white,BOS
+Derrick White,BOS,G,Pts+Asts,20.5,18470426,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,derrick white,BOS
+Derrick White,BOS,G,Pts+Rebs,18.5,18470406,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,derrick white,BOS
+Derrick White,BOS,G,Pts+Rebs+Asts,24.5,18470409,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,derrick white,BOS
+Derrick White,BOS,G,Rebounds,3.5,18470403,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,derrick white,BOS
+Derrick White,BOS,G,Two Pointers Attempted,6.0,18475168,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,derrick white,BOS
+Devin Vassell,SAS,G-F,3-PT Attempted,5.0,18486223,2026-12-25T12:10:00.000-05:00,standard,Single Stat,pre_game,False,NYK,devin vassell,SAS
+Devin Vassell,SAS,G-F,FG Attempted,9.0,18486184,2026-12-25T12:10:00.000-05:00,standard,Single Stat,pre_game,False,NYK,devin vassell,SAS
+Devin Vassell,SAS,G-F,FG Made,4.0,18475996,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,devin vassell,SAS
+Devin Vassell,SAS,G-F,Fantasy Score,23.5,18480625,2026-12-25T12:10:00.000-05:00,standard,Fantasy Score,pre_game,False,NYK,devin vassell,SAS
+Devin Vassell,SAS,G-F,Free Throws Made,1.5,18486829,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,devin vassell,SAS
+Devin Vassell,SAS,G-F,Offensive Rebounds,0.5,18480340,2026-12-25T12:10:00.000-05:00,standard,Single Stat,pre_game,False,NYK,devin vassell,SAS
+Devin Vassell,SAS,G-F,Points,11.5,18475891,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,devin vassell,SAS
+Devin Vassell,SAS,G-F,Pts+Asts,13.5,18476598,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,devin vassell,SAS
+Devin Vassell,SAS,G-F,Pts+Rebs,15.5,18475903,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,devin vassell,SAS
+Devin Vassell,SAS,G-F,Pts+Rebs+Asts,17.5,18475871,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,devin vassell,SAS
+Devin Vassell,SAS,G-F,Rebounds,3.5,18475925,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,devin vassell,SAS
+Devin Vassell,SAS,G-F,Rebs+Asts,6.0,18476661,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,devin vassell,SAS
+Devin Vassell,SAS,G-F,Two Pointers Attempted,3.5,18475973,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,devin vassell,SAS
+Draymond Green,GSW,F-C,3-PT Attempted,2.5,18487123,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,draymond green,GSW
+Draymond Green,GSW,F-C,Assists,6.5,18477079,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,draymond green,GSW
+Draymond Green,GSW,F-C,FG Attempted,5.0,18483551,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,draymond green,GSW
+Draymond Green,GSW,F-C,Fantasy Score,24.5,18480783,2026-12-25T22:40:00.000-05:00,standard,Fantasy Score,pre_game,False,DEN,draymond green,GSW
+Draymond Green,GSW,F-C,Pts+Rebs,10.5,18477026,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,draymond green,GSW
+Draymond Green,GSW,F-C,Pts+Rebs+Asts,17.5,18477111,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,draymond green,GSW
+Draymond Green,GSW,F-C,Rebs+Asts,11.5,18477031,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,draymond green,GSW
+Dylan Harper,SAS,G,3-PT Attempted,4.0,18476091,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,dylan harper,SAS
+Dylan Harper,SAS,G,Assists,5.0,18408662,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,dylan harper,SAS
+Dylan Harper,SAS,G,Dunks,0.5,18480047,2026-12-25T12:10:00.000-05:00,standard,Single Stat,pre_game,False,NYK,dylan harper,SAS
+Dylan Harper,SAS,G,FG Made,7.0,18476169,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,dylan harper,SAS
+Dylan Harper,SAS,G,Fantasy Score,32.5,18480627,2026-12-25T12:10:00.000-05:00,standard,Fantasy Score,pre_game,False,NYK,dylan harper,SAS
+Dylan Harper,SAS,G,Free Throws Attempted,3.5,18476027,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,dylan harper,SAS
+Dylan Harper,SAS,G,Free Throws Made,2.5,18476073,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,dylan harper,SAS
+Dylan Harper,SAS,G,Points,18.0,18408623,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,dylan harper,SAS
+Dylan Harper,SAS,G,Pts+Asts,23.5,18408684,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,dylan harper,SAS
+Dylan Harper,SAS,G,Pts+Rebs,23.5,18408693,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,dylan harper,SAS
+Dylan Harper,SAS,G,Pts+Rebs+Asts,28.5,18408605,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,dylan harper,SAS
+Dylan Harper,SAS,G,Rebounds,5.0,18458031,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,dylan harper,SAS
+Dylan Harper,SAS,G,Rebs+Asts,10.5,18408646,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,dylan harper,SAS
+Dylan Harper,SAS,G,Two Pointers Attempted,10.0,18476083,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,dylan harper,SAS
+Dylan Harper,SAS,G,Two Pointers Made,5.5,18486849,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,dylan harper,SAS
+Giannis Antetokounmpo,MIA,F,Assists,5.0,18408304,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,giannis antetokounmpo,MIA
+Giannis Antetokounmpo,MIA,F,Defensive Rebounds,9.5,18480467,2026-12-25T14:40:00.000-05:00,standard,Single Stat,pre_game,False,BOS,giannis antetokounmpo,MIA
+Giannis Antetokounmpo,MIA,F,Dunks,3.0,18480053,2026-12-25T14:40:00.000-05:00,standard,Single Stat,pre_game,False,BOS,giannis antetokounmpo,MIA
+Giannis Antetokounmpo,MIA,F,FG Attempted,17.5,18475178,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,giannis antetokounmpo,MIA
+Giannis Antetokounmpo,MIA,F,FG Made,10.5,18475070,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,giannis antetokounmpo,MIA
+Giannis Antetokounmpo,MIA,F,Fantasy Score,53.5,18480653,2026-12-25T14:40:00.000-05:00,standard,Fantasy Score,pre_game,False,BOS,giannis antetokounmpo,MIA
+Giannis Antetokounmpo,MIA,F,Free Throws Attempted,8.5,18475116,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,giannis antetokounmpo,MIA
+Giannis Antetokounmpo,MIA,F,Free Throws Made,5.0,18486929,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,giannis antetokounmpo,MIA
+Giannis Antetokounmpo,MIA,F,Offensive Rebounds,3.0,18480459,2026-12-25T14:40:00.000-05:00,standard,Single Stat,pre_game,False,BOS,giannis antetokounmpo,MIA
+Giannis Antetokounmpo,MIA,F,Points,26.5,18408264,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,giannis antetokounmpo,MIA
+Giannis Antetokounmpo,MIA,F,Pts+Asts,32.0,18408269,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,giannis antetokounmpo,MIA
+Giannis Antetokounmpo,MIA,F,Pts+Rebs,38.5,18408302,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,giannis antetokounmpo,MIA
+Giannis Antetokounmpo,MIA,F,Pts+Rebs+Asts,43.5,18408276,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,giannis antetokounmpo,MIA
+Giannis Antetokounmpo,MIA,F,Rebounds,12.0,18408281,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,giannis antetokounmpo,MIA
+Giannis Antetokounmpo,MIA,F,Rebs+Asts,17.5,18408233,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,giannis antetokounmpo,MIA
+Giannis Antetokounmpo,MIA,F,Two Pointers Attempted,15.5,18475194,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,giannis antetokounmpo,MIA
+Giannis Antetokounmpo,MIA,F,Two Pointers Made,10.0,18475088,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,giannis antetokounmpo,MIA
+Gui Santos,GSW,F,FG Attempted,6.5,18487237,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,gui santos,GSW
+Gui Santos,GSW,F,FG Made,3.5,18478702,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,gui santos,GSW
+Gui Santos,GSW,F,Fantasy Score,18.5,18480789,2026-12-25T22:40:00.000-05:00,standard,Fantasy Score,pre_game,False,DEN,gui santos,GSW
+Gui Santos,GSW,F,Points,8.5,18477128,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,gui santos,GSW
+Gui Santos,GSW,F,Pts+Asts,11.5,18477044,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,gui santos,GSW
+Gui Santos,GSW,F,Pts+Rebs,13.0,18482856,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,gui santos,GSW
+Gui Santos,GSW,F,Pts+Rebs+Asts,15.5,18477060,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,gui santos,GSW
+Gui Santos,GSW,F,Rebs+Asts,6.5,18477966,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,gui santos,GSW
+Gui Santos,GSW,F,Steals,0.5,18478691,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,gui santos,GSW
+Gui Santos,GSW,F,Two Pointers Attempted,3.5,18487119,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,gui santos,GSW
+Isaiah Hartenstein,OKC,C-F,Assists,4.0,18471235,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,isaiah hartenstein,OKC
+Isaiah Hartenstein,OKC,C-F,Defensive Rebounds,8.5,18480470,2026-12-25T20:10:00.000-05:00,standard,Single Stat,pre_game,False,MIN,isaiah hartenstein,OKC
+Isaiah Hartenstein,OKC,C-F,FG Attempted,7.0,18475552,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,isaiah hartenstein,OKC
+Isaiah Hartenstein,OKC,C-F,FG Made,4.0,18487423,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,isaiah hartenstein,OKC
+Isaiah Hartenstein,OKC,C-F,Fantasy Score,31.5,18480734,2026-12-25T20:10:00.000-05:00,standard,Fantasy Score,pre_game,False,MIN,isaiah hartenstein,OKC
+Isaiah Hartenstein,OKC,C-F,Free Throws Attempted,1.5,18476208,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,isaiah hartenstein,OKC
+Isaiah Hartenstein,OKC,C-F,Offensive Rebounds,3.0,18480462,2026-12-25T20:10:00.000-05:00,standard,Single Stat,pre_game,False,MIN,isaiah hartenstein,OKC
+Isaiah Hartenstein,OKC,C-F,Points,9.5,18471240,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,isaiah hartenstein,OKC
+Isaiah Hartenstein,OKC,C-F,Pts+Rebs,21.5,18471248,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,isaiah hartenstein,OKC
+Isaiah Hartenstein,OKC,C-F,Pts+Rebs+Asts,25.5,18471247,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,isaiah hartenstein,OKC
+Isaiah Hartenstein,OKC,C-F,Rebounds,11.0,18471238,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,isaiah hartenstein,OKC
+Isaiah Hartenstein,OKC,C-F,Rebs+Asts,15.5,18475816,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,isaiah hartenstein,OKC
+Isaiah Hartenstein,OKC,C-F,Two Pointers Attempted,6.5,18475494,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,isaiah hartenstein,OKC
+Isaiah Hartenstein,OKC,C-F,Two Pointers Made,4.0,18476234,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,isaiah hartenstein,OKC
+Jaden McDaniels,MIN,F,3-PT Attempted,4.5,18487102,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,jaden mcdaniels,MIN
+Jaden McDaniels,MIN,F,3-PT Made,1.5,18474577,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,jaden mcdaniels,MIN
+Jaden McDaniels,MIN,F,Assists,4.0,18415260,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,jaden mcdaniels,MIN
+Jaden McDaniels,MIN,F,Blks+Stls,2.5,18475325,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,jaden mcdaniels,MIN
+Jaden McDaniels,MIN,F,Defensive Rebounds,4.5,18488496,2026-12-25T20:10:00.000-05:00,standard,Single Stat,pre_game,False,OKC,jaden mcdaniels,MIN
+Jaden McDaniels,MIN,F,FG Attempted,14.5,18475541,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,jaden mcdaniels,MIN
+Jaden McDaniels,MIN,F,FG Made,7.0,18476284,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,jaden mcdaniels,MIN
+Jaden McDaniels,MIN,F,Fantasy Score,36.5,18480696,2026-12-25T20:10:00.000-05:00,standard,Fantasy Score,pre_game,False,OKC,jaden mcdaniels,MIN
+Jaden McDaniels,MIN,F,Free Throws Attempted,2.5,18487099,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,jaden mcdaniels,MIN
+Jaden McDaniels,MIN,F,Offensive Rebounds,1.5,18488490,2026-12-25T20:10:00.000-05:00,standard,Single Stat,pre_game,False,OKC,jaden mcdaniels,MIN
+Jaden McDaniels,MIN,F,Points,18.5,18409688,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,jaden mcdaniels,MIN
+Jaden McDaniels,MIN,F,Pts+Asts,22.5,18409681,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,jaden mcdaniels,MIN
+Jaden McDaniels,MIN,F,Pts+Rebs,24.5,18409662,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,jaden mcdaniels,MIN
+Jaden McDaniels,MIN,F,Pts+Rebs+Asts,28.5,18439530,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,jaden mcdaniels,MIN
+Jaden McDaniels,MIN,F,Rebounds,6.0,18474746,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,jaden mcdaniels,MIN
+Jaden McDaniels,MIN,F,Rebs+Asts,10.0,18478516,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,jaden mcdaniels,MIN
+Jaden McDaniels,MIN,F,Two Pointers Attempted,9.5,18487086,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,jaden mcdaniels,MIN
+Jaden McDaniels,MIN,F,Two Pointers Made,5.5,18475534,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,jaden mcdaniels,MIN
+Jake LaRavia,LAL,F,3-PT Attempted,2.5,18484553,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,jake laravia,LAL
+Jake LaRavia,LAL,F,Blocked Shots,0.5,18487010,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,jake laravia,LAL
+Jake LaRavia,LAL,F,FG Attempted,6.0,18484588,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,jake laravia,LAL
+Jake LaRavia,LAL,F,Free Throws Attempted,1.5,18484560,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,jake laravia,LAL
+Jake LaRavia,LAL,F,Points,7.5,18485360,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,jake laravia,LAL
+Jake LaRavia,LAL,F,Pts+Asts,10.5,18484412,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,jake laravia,LAL
+Jake LaRavia,LAL,F,Pts+Rebs,13.0,18482988,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,jake laravia,LAL
+Jake LaRavia,LAL,F,Pts+Rebs+Asts,14.5,18484416,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,jake laravia,LAL
+Jake LaRavia,LAL,F,Rebs+Asts,6.5,18484408,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,jake laravia,LAL
+Jake LaRavia,LAL,F,Two Pointers Attempted,3.5,18484572,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,jake laravia,LAL
+Jalen Brunson,NYK,G,Assists,6.0,18414397,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,jalen brunson,NYK
+Jalen Brunson,NYK,G,FG Attempted,21.0,18476218,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,jalen brunson,NYK
+Jalen Brunson,NYK,G,FG Made,9.0,18475987,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,jalen brunson,NYK
+Jalen Brunson,NYK,G,Fantasy Score,39.5,18480619,2026-12-25T12:10:00.000-05:00,standard,Fantasy Score,pre_game,False,SAS,jalen brunson,NYK
+Jalen Brunson,NYK,G,Free Throws Attempted,5.5,18476123,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,jalen brunson,NYK
+Jalen Brunson,NYK,G,Free Throws Made,4.0,18486842,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,jalen brunson,NYK
+Jalen Brunson,NYK,G,Points,25.5,18408917,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,jalen brunson,NYK
+Jalen Brunson,NYK,G,Pts+Asts,31.5,18408869,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,jalen brunson,NYK
+Jalen Brunson,NYK,G,Pts+Rebs,28.5,18408791,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,jalen brunson,NYK
+Jalen Brunson,NYK,G,Pts+Rebs+Asts,34.5,18408890,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,jalen brunson,NYK
+Jalen Brunson,NYK,G,Rebounds,3.0,18408876,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,jalen brunson,NYK
+Jalen Brunson,NYK,G,Rebs+Asts,9.0,18476914,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,jalen brunson,NYK
+Jalen Brunson,NYK,G,Turnovers,2.5,18476024,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,jalen brunson,NYK
+Jalen Brunson,NYK,G,Two Pointers Attempted,15.5,18475966,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,jalen brunson,NYK
+Jalen Brunson,NYK,G,Two Pointers Made,7.0,18486852,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,jalen brunson,NYK
+Jamal Murray,DEN,G,3-PT Attempted,7.5,18487122,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,jamal murray,DEN
+Jamal Murray,DEN,G,3-PT Made,2.5,18409479,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,jamal murray,DEN
+Jamal Murray,DEN,G,Assists,6.5,18409495,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,jamal murray,DEN
+Jamal Murray,DEN,G,FG Attempted,17.0,18483560,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,jamal murray,DEN
+Jamal Murray,DEN,G,FG Made,8.0,18478609,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,jamal murray,DEN
+Jamal Murray,DEN,G,Fantasy Score,42.5,18480758,2026-12-25T22:40:00.000-05:00,standard,Fantasy Score,pre_game,False,GSW,jamal murray,DEN
+Jamal Murray,DEN,G,Free Throws Attempted,4.5,18487121,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,jamal murray,DEN
+Jamal Murray,DEN,G,Free Throws Made,4.0,18479364,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,jamal murray,DEN
+Jamal Murray,DEN,G,Points,23.0,18409494,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,jamal murray,DEN
+Jamal Murray,DEN,G,Pts+Asts,30.5,18409499,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,jamal murray,DEN
+Jamal Murray,DEN,G,Pts+Rebs,27.5,18409403,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,jamal murray,DEN
+Jamal Murray,DEN,G,Pts+Rebs+Asts,34.5,18409463,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,jamal murray,DEN
+Jamal Murray,DEN,G,Rebounds,4.0,18422257,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,jamal murray,DEN
+Jamal Murray,DEN,G,Rebs+Asts,11.0,18454744,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,jamal murray,DEN
+Jamal Murray,DEN,G,Two Pointers Attempted,10.0,18483569,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,jamal murray,DEN
+Jamal Murray,DEN,G,Two Pointers Made,5.0,18478614,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,jamal murray,DEN
+Jared McCain,OKC,G,3-PT Attempted,7.5,18475449,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,jared mccain,OKC
+Jared McCain,OKC,G,Assists,1.5,18471236,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,jared mccain,OKC
+Jared McCain,OKC,G,FG Attempted,13.5,18487096,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,jared mccain,OKC
+Jared McCain,OKC,G,FG Made,5.5,18475410,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,jared mccain,OKC
+Jared McCain,OKC,G,Fantasy Score,23.5,18480736,2026-12-25T20:10:00.000-05:00,standard,Fantasy Score,pre_game,False,MIN,jared mccain,OKC
+Jared McCain,OKC,G,Free Throws Attempted,2.5,18475430,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,jared mccain,OKC
+Jared McCain,OKC,G,Points,16.5,18471251,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,jared mccain,OKC
+Jared McCain,OKC,G,Pts+Asts,17.5,18471249,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,jared mccain,OKC
+Jared McCain,OKC,G,Pts+Rebs,19.5,18471241,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,jared mccain,OKC
+Jared McCain,OKC,G,Pts+Rebs+Asts,20.5,18471255,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,jared mccain,OKC
+Jared McCain,OKC,G,Rebs+Asts,4.5,18471237,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,jared mccain,OKC
+Jared McCain,OKC,G,Turnovers,1.5,18487070,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,jared mccain,OKC
+Jared McCain,OKC,G,Two Pointers Attempted,6.5,18487091,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,jared mccain,OKC
+Jaylen Brown,PHI,G-F,3-PT Attempted,5.0,18483747,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,jaylen brown,PHI
+Jaylen Brown,PHI,G-F,Defensive Rebounds,4.5,18488495,2026-12-25T17:10:00.000-05:00,standard,Single Stat,pre_game,False,LAL,jaylen brown,PHI
+Jaylen Brown,PHI,G-F,FG Attempted,17.5,18477351,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,jaylen brown,PHI
+Jaylen Brown,PHI,G-F,FG Made,8.0,18477308,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,jaylen brown,PHI
+Jaylen Brown,PHI,G-F,Fantasy Score,37.5,18480675,2026-12-25T17:10:00.000-05:00,standard,Fantasy Score,pre_game,False,LAL,jaylen brown,PHI
+Jaylen Brown,PHI,G-F,Free Throws Attempted,5.5,18477318,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,jaylen brown,PHI
+Jaylen Brown,PHI,G-F,Free Throws Made,3.5,18477328,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,jaylen brown,PHI
+Jaylen Brown,PHI,G-F,Points,22.5,18409935,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,jaylen brown,PHI
+Jaylen Brown,PHI,G-F,Pts+Asts,25.5,18409328,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,jaylen brown,PHI
+Jaylen Brown,PHI,G-F,Pts+Rebs,28.5,18409334,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,jaylen brown,PHI
+Jaylen Brown,PHI,G-F,Pts+Rebs+Asts,31.5,18409312,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,jaylen brown,PHI
+Jaylen Brown,PHI,G-F,Rebounds,5.5,18477462,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,jaylen brown,PHI
+Jaylen Brown,PHI,G-F,Rebs+Asts,9.0,18427354,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,jaylen brown,PHI
+Jaylen Brown,PHI,G-F,Two Pointers Attempted,12.5,18477358,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,jaylen brown,PHI
+Jaylen Brown,PHI,G-F,Two Pointers Made,6.5,18480362,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,jaylen brown,PHI
+Jayson Tatum,BOS,F-G,3-PT Attempted,8.5,18475144,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,jayson tatum,BOS
+Jayson Tatum,BOS,F-G,3-PT Made,3.0,18481512,2026-12-25T14:40:00.000-05:00,standard,Single Stat,pre_game,False,MIA,jayson tatum,BOS
+Jayson Tatum,BOS,F-G,Assists,7.0,18408431,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,jayson tatum,BOS
+Jayson Tatum,BOS,F-G,FG Attempted,21.5,18475154,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,jayson tatum,BOS
+Jayson Tatum,BOS,F-G,FG Made,9.5,18475141,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,jayson tatum,BOS
+Jayson Tatum,BOS,F-G,Fantasy Score,50.5,18480640,2026-12-25T14:40:00.000-05:00,standard,Fantasy Score,pre_game,False,MIA,jayson tatum,BOS
+Jayson Tatum,BOS,F-G,Free Throws Attempted,6.5,18475111,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,jayson tatum,BOS
+Jayson Tatum,BOS,F-G,Free Throws Made,5.0,18475058,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,jayson tatum,BOS
+Jayson Tatum,BOS,F-G,Points,28.5,18408481,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,jayson tatum,BOS
+Jayson Tatum,BOS,F-G,Pts+Asts,35.5,18408479,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,jayson tatum,BOS
+Jayson Tatum,BOS,F-G,Pts+Rebs,36.5,18408464,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,jayson tatum,BOS
+Jayson Tatum,BOS,F-G,Pts+Rebs+Asts,43.5,18408504,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,jayson tatum,BOS
+Jayson Tatum,BOS,F-G,Rebounds,8.0,18408450,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,jayson tatum,BOS
+Jayson Tatum,BOS,F-G,Rebs+Asts,15.5,18476399,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,jayson tatum,BOS
+Jayson Tatum,BOS,F-G,Two Pointers Attempted,12.5,18475135,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,jayson tatum,BOS
+Jayson Tatum,BOS,F-G,Two Pointers Made,6.5,18475151,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,jayson tatum,BOS
+Jonathan Kuminga,MIN,F,3-PT Attempted,5.0,18475427,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,jonathan kuminga,MIN
+Jonathan Kuminga,MIN,F,3-PT Made,1.5,18474613,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,jonathan kuminga,MIN
+Jonathan Kuminga,MIN,F,Defensive Rebounds,4.5,18488497,2026-12-25T20:10:00.000-05:00,standard,Single Stat,pre_game,False,OKC,jonathan kuminga,MIN
+Jonathan Kuminga,MIN,F,FG Attempted,12.5,18487103,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,jonathan kuminga,MIN
+Jonathan Kuminga,MIN,F,FG Made,6.0,18475448,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,jonathan kuminga,MIN
+Jonathan Kuminga,MIN,F,Fantasy Score,29.5,18480702,2026-12-25T20:10:00.000-05:00,standard,Fantasy Score,pre_game,False,OKC,jonathan kuminga,MIN
+Jonathan Kuminga,MIN,F,Free Throws Attempted,4.0,18475420,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,jonathan kuminga,MIN
+Jonathan Kuminga,MIN,F,Points,15.5,18474981,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,jonathan kuminga,MIN
+Jonathan Kuminga,MIN,F,Pts+Asts,18.5,18474635,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,jonathan kuminga,MIN
+Jonathan Kuminga,MIN,F,Pts+Rebs,21.5,18482905,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,jonathan kuminga,MIN
+Jonathan Kuminga,MIN,F,Pts+Rebs+Asts,23.5,18474729,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,jonathan kuminga,MIN
+Jonathan Kuminga,MIN,F,Rebounds,5.5,18474679,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,jonathan kuminga,MIN
+Jonathan Kuminga,MIN,F,Two Pointers Attempted,7.5,18487100,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,jonathan kuminga,MIN
+Jonathan Kuminga,MIN,F,Two Pointers Made,4.0,18487071,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,jonathan kuminga,MIN
+Jordan Walsh,BOS,G,FG Attempted,3.5,18486915,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,jordan walsh,BOS
+Jordan Walsh,BOS,G,Points,4.5,18483295,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,jordan walsh,BOS
+Jordan Walsh,BOS,G,Pts+Rebs,7.5,18483288,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,jordan walsh,BOS
+Josh Hart,NYK,G,Assists,4.5,18476591,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,josh hart,NYK
+Josh Hart,NYK,G,FG Attempted,8.0,18486182,2026-12-25T12:10:00.000-05:00,standard,Single Stat,pre_game,False,SAS,josh hart,NYK
+Josh Hart,NYK,G,Fantasy Score,28.5,18480620,2026-12-25T12:10:00.000-05:00,standard,Fantasy Score,pre_game,False,SAS,josh hart,NYK
+Josh Hart,NYK,G,Free Throws Attempted,0.5,18486865,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,josh hart,NYK
+Josh Hart,NYK,G,Points,8.5,18475908,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,josh hart,NYK
+Josh Hart,NYK,G,Pts+Asts,13.5,18475932,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,josh hart,NYK
+Josh Hart,NYK,G,Pts+Rebs,16.0,18475914,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,josh hart,NYK
+Josh Hart,NYK,G,Pts+Rebs+Asts,20.5,18475911,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,josh hart,NYK
+Josh Hart,NYK,G,Rebounds,7.0,18475909,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,josh hart,NYK
+Josh Hart,NYK,G,Rebs+Asts,12.0,18475922,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,josh hart,NYK
+Josh Hart,NYK,G,Two Pointers Attempted,3.5,18475965,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,josh hart,NYK
+Julian Champagnie,SAS,F,3-PT Attempted,7.0,18486224,2026-12-25T12:10:00.000-05:00,standard,Single Stat,pre_game,False,NYK,julian champagnie,SAS
+Julian Champagnie,SAS,F,3-PT Made,2.5,18475934,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,julian champagnie,SAS
+Julian Champagnie,SAS,F,Assists,1.5,18476302,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,julian champagnie,SAS
+Julian Champagnie,SAS,F,FG Attempted,8.0,18486185,2026-12-25T12:10:00.000-05:00,standard,Single Stat,pre_game,False,NYK,julian champagnie,SAS
+Julian Champagnie,SAS,F,Fantasy Score,22.0,18480630,2026-12-25T12:10:00.000-05:00,standard,Fantasy Score,pre_game,False,NYK,julian champagnie,SAS
+Julian Champagnie,SAS,F,Points,10.5,18475885,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,julian champagnie,SAS
+Julian Champagnie,SAS,F,Pts+Asts,11.5,18475872,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,julian champagnie,SAS
+Julian Champagnie,SAS,F,Pts+Rebs,15.5,18475933,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,julian champagnie,SAS
+Julian Champagnie,SAS,F,Pts+Rebs+Asts,16.5,18475892,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,julian champagnie,SAS
+Julian Champagnie,SAS,F,Rebounds,5.0,18475866,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,julian champagnie,SAS
+Julian Champagnie,SAS,F,Rebs+Asts,7.0,18475931,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,julian champagnie,SAS
+Karl-Anthony Towns,NYK,C-F,3-PT Made,1.5,18477156,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,karl anthony towns,NYK
+Karl-Anthony Towns,NYK,C-F,Assists,3.5,18408888,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,karl anthony towns,NYK
+Karl-Anthony Towns,NYK,C-F,Blks+Stls,1.5,18481027,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,karl anthony towns,NYK
+Karl-Anthony Towns,NYK,C-F,Defensive Rebounds,10.0,18480464,2026-12-25T12:10:00.000-05:00,standard,Single Stat,pre_game,False,SAS,karl anthony towns,NYK
+Karl-Anthony Towns,NYK,C-F,Dunks,0.5,18480044,2026-12-25T12:10:00.000-05:00,standard,Single Stat,pre_game,False,SAS,karl anthony towns,NYK
+Karl-Anthony Towns,NYK,C-F,FG Attempted,13.0,18475988,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,karl anthony towns,NYK
+Karl-Anthony Towns,NYK,C-F,FG Made,7.0,18476074,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,karl anthony towns,NYK
+Karl-Anthony Towns,NYK,C-F,Fantasy Score,42.5,18480621,2026-12-25T12:10:00.000-05:00,standard,Fantasy Score,pre_game,False,SAS,karl anthony towns,NYK
+Karl-Anthony Towns,NYK,C-F,Free Throws Attempted,4.0,18486193,2026-12-25T12:10:00.000-05:00,standard,Single Stat,pre_game,False,SAS,karl anthony towns,NYK
+Karl-Anthony Towns,NYK,C-F,Offensive Rebounds,2.5,18480456,2026-12-25T12:10:00.000-05:00,standard,Single Stat,pre_game,False,SAS,karl anthony towns,NYK
+Karl-Anthony Towns,NYK,C-F,Points,19.5,18408870,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,karl anthony towns,NYK
+Karl-Anthony Towns,NYK,C-F,Pts+Asts,22.5,18408860,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,karl anthony towns,NYK
+Karl-Anthony Towns,NYK,C-F,Pts+Rebs,32.5,18408905,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,karl anthony towns,NYK
+Karl-Anthony Towns,NYK,C-F,Pts+Rebs+Asts,35.5,18408800,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,karl anthony towns,NYK
+Karl-Anthony Towns,NYK,C-F,Rebounds,12.5,18476736,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,karl anthony towns,NYK
+Karl-Anthony Towns,NYK,C-F,Rebs+Asts,16.5,18408853,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,karl anthony towns,NYK
+Karl-Anthony Towns,NYK,C-F,Two Pointers Attempted,9.5,18475963,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,karl anthony towns,NYK
+Karl-Anthony Towns,NYK,C-F,Two Pointers Made,5.0,18476082,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,karl anthony towns,NYK
+Kenrich Williams,OKC,G-F,3-PT Attempted,3.5,18475413,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,kenrich williams,OKC
+Kenrich Williams,OKC,G-F,Defensive Rebounds,3.5,18488498,2026-12-25T20:10:00.000-05:00,standard,Single Stat,pre_game,False,MIN,kenrich williams,OKC
+Kenrich Williams,OKC,G-F,FG Attempted,7.5,18475554,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,kenrich williams,OKC
+Kenrich Williams,OKC,G-F,FG Made,3.5,18482787,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,kenrich williams,OKC
+Kenrich Williams,OKC,G-F,Fantasy Score,21.5,18480743,2026-12-25T20:10:00.000-05:00,standard,Fantasy Score,pre_game,False,MIN,kenrich williams,OKC
+Kenrich Williams,OKC,G-F,Free Throws Attempted,0.5,18475458,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,kenrich williams,OKC
+Kenrich Williams,OKC,G-F,Points,9.5,18474607,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,kenrich williams,OKC
+Kenrich Williams,OKC,G-F,Pts+Asts,11.5,18474673,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,kenrich williams,OKC
+Kenrich Williams,OKC,G-F,Pts+Rebs,13.5,18488484,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,kenrich williams,OKC
+Kenrich Williams,OKC,G-F,Pts+Rebs+Asts,15.5,18485204,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,kenrich williams,OKC
+Kenrich Williams,OKC,G-F,Rebounds,4.5,18474711,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,kenrich williams,OKC
+Kenrich Williams,OKC,G-F,Rebs+Asts,6.5,18474598,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,kenrich williams,OKC
+Kenrich Williams,OKC,G-F,Two Pointers Attempted,3.5,18487094,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,kenrich williams,OKC
+Kentavious Caldwell-Pope,PHI,G,3-PT Attempted,2.5,18477434,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,kentavious caldwell pope,PHI
+Kentavious Caldwell-Pope,PHI,G,FG Attempted,4.0,18478590,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,kentavious caldwell pope,PHI
+Klay Thompson,MIA,G-F,3-PT Attempted,8.5,18475146,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,klay thompson,MIA
+Klay Thompson,MIA,G-F,3-PT Made,3.5,18475026,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,klay thompson,MIA
+Klay Thompson,MIA,G-F,FG Attempted,11.0,18486286,2026-12-25T14:40:00.000-05:00,standard,Single Stat,pre_game,False,BOS,klay thompson,MIA
+Klay Thompson,MIA,G-F,FG Made,4.5,18475084,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,klay thompson,MIA
+Klay Thompson,MIA,G-F,Fantasy Score,22.0,18480655,2026-12-25T14:40:00.000-05:00,standard,Fantasy Score,pre_game,False,BOS,klay thompson,MIA
+Klay Thompson,MIA,G-F,Personal Fouls,1.5,18475191,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,klay thompson,MIA
+Klay Thompson,MIA,G-F,Points,12.5,18471143,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,klay thompson,MIA
+Klay Thompson,MIA,G-F,Pts+Asts,14.5,18471129,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,klay thompson,MIA
+Klay Thompson,MIA,G-F,Pts+Rebs,15.5,18471128,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,klay thompson,MIA
+Klay Thompson,MIA,G-F,Pts+Rebs+Asts,17.5,18471133,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,klay thompson,MIA
+Klay Thompson,MIA,G-F,Rebs+Asts,4.0,18474804,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,klay thompson,MIA
+Klay Thompson,MIA,G-F,Steals,0.5,18486907,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,klay thompson,MIA
+Kris Dunn,DEN,G,Blks+Stls,1.5,18478610,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,kris dunn,DEN
+Kris Dunn,DEN,G,FG Attempted,4.5,18483592,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,kris dunn,DEN
+Kris Dunn,DEN,G,Points,5.5,18482846,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,kris dunn,DEN
+Kris Dunn,DEN,G,Pts+Asts,9.5,18483439,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,kris dunn,DEN
+Kris Dunn,DEN,G,Pts+Rebs+Asts,11.5,18477493,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,kris dunn,DEN
+Kris Dunn,DEN,G,Rebounds,2.5,18478110,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,kris dunn,DEN
+Kris Dunn,DEN,G,Rebs+Asts,6.5,18477478,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,kris dunn,DEN
+LaMelo Ball,MIN,G,3-PT Attempted,10.0,18475418,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,lamelo ball,MIN
+LaMelo Ball,MIN,G,Assists,7.5,18409609,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,lamelo ball,MIN
+LaMelo Ball,MIN,G,Blks+Stls,1.5,18487081,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,lamelo ball,MIN
+LaMelo Ball,MIN,G,FG Attempted,19.0,18475540,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,lamelo ball,MIN
+LaMelo Ball,MIN,G,FG Made,8.0,18476212,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,lamelo ball,MIN
+LaMelo Ball,MIN,G,Fantasy Score,42.5,18480707,2026-12-25T20:10:00.000-05:00,standard,Fantasy Score,pre_game,False,OKC,lamelo ball,MIN
+LaMelo Ball,MIN,G,Free Throws Made,2.5,18475464,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,lamelo ball,MIN
+LaMelo Ball,MIN,G,Offensive Rebounds,0.5,18480352,2026-12-25T20:10:00.000-05:00,standard,Single Stat,pre_game,False,OKC,lamelo ball,MIN
+LaMelo Ball,MIN,G,Points,22.5,18409598,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,lamelo ball,MIN
+LaMelo Ball,MIN,G,Pts+Asts,30.5,18409579,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,lamelo ball,MIN
+LaMelo Ball,MIN,G,Pts+Rebs,27.5,18409606,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,lamelo ball,MIN
+LaMelo Ball,MIN,G,Pts+Rebs+Asts,35.5,18409628,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,lamelo ball,MIN
+LaMelo Ball,MIN,G,Rebounds,5.0,18409581,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,lamelo ball,MIN
+LaMelo Ball,MIN,G,Rebs+Asts,12.5,18409619,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,lamelo ball,MIN
+LaMelo Ball,MIN,G,Two Pointers Attempted,8.5,18475510,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,lamelo ball,MIN
+LaMelo Ball,MIN,G,Two Pointers Made,4.0,18475545,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,lamelo ball,MIN
+LeBron James,PHI,F,Assists,7.0,18408859,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,lebron james,PHI
+LeBron James,PHI,F,Blocked Shots,0.5,18483745,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,lebron james,PHI
+LeBron James,PHI,F,Dunks,0.5,18480056,2026-12-25T17:10:00.000-05:00,standard,Single Stat,pre_game,False,LAL,lebron james,PHI
+LeBron James,PHI,F,FG Attempted,14.5,18477383,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,lebron james,PHI
+LeBron James,PHI,F,FG Made,7.0,18477315,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,lebron james,PHI
+LeBron James,PHI,F,Fantasy Score,39.5,18480680,2026-12-25T17:10:00.000-05:00,standard,Fantasy Score,pre_game,False,LAL,lebron james,PHI
+LeBron James,PHI,F,Free Throws Made,2.5,18477359,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,lebron james,PHI
+LeBron James,PHI,F,Points,19.5,18408825,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,lebron james,PHI
+LeBron James,PHI,F,Pts+Asts,26.5,18408832,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,lebron james,PHI
+LeBron James,PHI,F,Pts+Rebs,26.5,18408848,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,lebron james,PHI
+LeBron James,PHI,F,Pts+Rebs+Asts,33.5,18408908,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,lebron james,PHI
+LeBron James,PHI,F,Rebounds,6.5,18408824,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,lebron james,PHI
+LeBron James,PHI,F,Rebs+Asts,13.5,18408779,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,lebron james,PHI
+LeBron James,PHI,F,Two Pointers Made,5.0,18477427,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,lebron james,PHI
+Matisse Thybulle,LAL,G-F,Blks+Stls,2.5,18484409,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,matisse thybulle,LAL
+Matisse Thybulle,LAL,G-F,Pts+Rebs+Asts,9.5,18484414,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,matisse thybulle,LAL
+Matisse Thybulle,LAL,G-F,Rebounds,2.5,18484389,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,matisse thybulle,LAL
+Mikal Bridges,NYK,G-F,3-PT Attempted,6.0,18486221,2026-12-25T12:10:00.000-05:00,standard,Single Stat,pre_game,False,SAS,mikal bridges,NYK
+Mikal Bridges,NYK,G-F,Blks+Stls,1.5,18486862,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,mikal bridges,NYK
+Mikal Bridges,NYK,G-F,FG Attempted,11.5,18476046,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,mikal bridges,NYK
+Mikal Bridges,NYK,G-F,FG Made,5.0,18475994,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,mikal bridges,NYK
+Mikal Bridges,NYK,G-F,Fantasy Score,28.5,18480622,2026-12-25T12:10:00.000-05:00,standard,Fantasy Score,pre_game,False,SAS,mikal bridges,NYK
+Mikal Bridges,NYK,G-F,Free Throws Attempted,0.5,18476006,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,mikal bridges,NYK
+Mikal Bridges,NYK,G-F,Points,12.5,18475939,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,mikal bridges,NYK
+Mikal Bridges,NYK,G-F,Pts+Asts,15.5,18475894,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,mikal bridges,NYK
+Mikal Bridges,NYK,G-F,Pts+Rebs,16.5,18475936,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,mikal bridges,NYK
+Mikal Bridges,NYK,G-F,Pts+Rebs+Asts,19.5,18475879,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,mikal bridges,NYK
+Mikal Bridges,NYK,G-F,Rebs+Asts,7.0,18475853,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,mikal bridges,NYK
+Mikal Bridges,NYK,G-F,Two Pointers Attempted,6.0,18476047,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,mikal bridges,NYK
+Mitchell Robinson,BOS,C-F,Defensive Rebounds,4.5,18488571,2026-12-25T14:40:00.000-05:00,standard,Single Stat,pre_game,False,MIA,mitchell robinson,BOS
+Mitchell Robinson,BOS,C-F,Offensive Rebounds,2.5,18488567,2026-12-25T14:40:00.000-05:00,standard,Single Stat,pre_game,False,MIA,mitchell robinson,BOS
+Mitchell Robinson,BOS,C-F,Points,5.5,18481783,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,mitchell robinson,BOS
+Mitchell Robinson,BOS,C-F,Pts+Rebs,12.5,18486117,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,mitchell robinson,BOS
+Mitchell Robinson,BOS,C-F,Pts+Rebs+Asts,13.5,18481788,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,mitchell robinson,BOS
+Mitchell Robinson,BOS,C-F,Rebounds,7.0,18481780,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,mitchell robinson,BOS
+Mitchell Robinson,BOS,C-F,Rebs+Asts,8.5,18485490,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,mitchell robinson,BOS
+Mitchell Robinson,BOS,C-F,Turnovers,0.5,18486933,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,mitchell robinson,BOS
+Neemias Queta,BOS,C,3-PT Attempted,0.5,18475112,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,neemias queta,BOS
+Neemias Queta,BOS,C,Defensive Rebounds,5.0,18488569,2026-12-25T14:40:00.000-05:00,standard,Single Stat,pre_game,False,MIA,neemias queta,BOS
+Neemias Queta,BOS,C,FG Attempted,7.0,18475137,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,neemias queta,BOS
+Neemias Queta,BOS,C,Fantasy Score,24.5,18485757,2026-12-25T14:40:00.000-05:00,standard,Fantasy Score,pre_game,False,MIA,neemias queta,BOS
+Neemias Queta,BOS,C,Offensive Rebounds,2.5,18488565,2026-12-25T14:40:00.000-05:00,standard,Single Stat,pre_game,False,MIA,neemias queta,BOS
+Neemias Queta,BOS,C,Points,10.5,18475019,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,neemias queta,BOS
+Neemias Queta,BOS,C,Pts+Asts,12.5,18475033,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,neemias queta,BOS
+Neemias Queta,BOS,C,Pts+Rebs,17.5,18475003,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,neemias queta,BOS
+Neemias Queta,BOS,C,Pts+Rebs+Asts,19.5,18475016,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,neemias queta,BOS
+Neemias Queta,BOS,C,Rebs+Asts,9.5,18475014,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,neemias queta,BOS
+Neemias Queta,BOS,C,Two Pointers Attempted,6.5,18475173,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,neemias queta,BOS
+Neemias Queta,BOS,C,Two Pointers Made,4.0,18486909,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,neemias queta,BOS
+Nikola Jokić,DEN,C,3-PT Attempted,3.5,18483577,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,nikola jokic,DEN
+Nikola Jokić,DEN,C,Assists,9.0,18409702,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,nikola jokic,DEN
+Nikola Jokić,DEN,C,Defensive Rebounds,9.5,18480471,2026-12-25T22:40:00.000-05:00,standard,Single Stat,pre_game,False,GSW,nikola jokic,DEN
+Nikola Jokić,DEN,C,FG Attempted,16.5,18483579,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,nikola jokic,DEN
+Nikola Jokić,DEN,C,FG Made,8.5,18478640,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,nikola jokic,DEN
+Nikola Jokić,DEN,C,Fantasy Score,54.0,18480763,2026-12-25T22:40:00.000-05:00,standard,Fantasy Score,pre_game,False,GSW,nikola jokic,DEN
+Nikola Jokić,DEN,C,Free Throws Attempted,6.0,18487124,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,nikola jokic,DEN
+Nikola Jokić,DEN,C,Free Throws Made,5.0,18478598,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,nikola jokic,DEN
+Nikola Jokić,DEN,C,Points,24.5,18409440,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,nikola jokic,DEN
+Nikola Jokić,DEN,C,Pts+Asts,33.5,18409438,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,nikola jokic,DEN
+Nikola Jokić,DEN,C,Pts+Rebs,35.5,18409453,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,nikola jokic,DEN
+Nikola Jokić,DEN,C,Pts+Rebs+Asts,44.5,18409482,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,nikola jokic,DEN
+Nikola Jokić,DEN,C,Rebounds,11.0,18479267,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,nikola jokic,DEN
+Nikola Jokić,DEN,C,Rebs+Asts,20.0,18413039,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,nikola jokic,DEN
+Nikola Jokić,DEN,C,Two Pointers Attempted,12.5,18483534,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,nikola jokic,DEN
+Nikola Jokić,DEN,C,Two Pointers Made,7.0,18478615,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,nikola jokic,DEN
+Nikola Jović,MIA,F,3-PT Attempted,3.5,18486878,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,nikola jovic,MIA
+Nikola Jović,MIA,F,3-PT Made,1.5,18485852,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,nikola jovic,MIA
+Nikola Jović,MIA,F,FG Attempted,5.0,18486880,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,nikola jovic,MIA
+Nikola Jović,MIA,F,Points,6.5,18481736,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,nikola jovic,MIA
+Nikola Jović,MIA,F,Pts+Rebs,9.5,18481743,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,nikola jovic,MIA
+Nikola Jović,MIA,F,Pts+Rebs+Asts,11.5,18481741,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,nikola jovic,MIA
+Nikola Jović,MIA,F,Rebounds,2.5,18481730,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,nikola jovic,MIA
+Nikola Jović,MIA,F,Rebs+Asts,5.5,18481738,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,nikola jovic,MIA
+Nikola Jović,MIA,F,Two Pointers Attempted,1.5,18486923,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,nikola jovic,MIA
+OG Anunoby,NYK,F-G,3-PT Attempted,6.0,18486222,2026-12-25T12:10:00.000-05:00,standard,Single Stat,pre_game,False,SAS,og anunoby,NYK
+OG Anunoby,NYK,F-G,Blocked Shots,0.5,18476127,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,og anunoby,NYK
+OG Anunoby,NYK,F-G,Defensive Rebounds,4.0,18488493,2026-12-25T12:10:00.000-05:00,standard,Single Stat,pre_game,False,SAS,og anunoby,NYK
+OG Anunoby,NYK,F-G,FG Attempted,11.5,18475998,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,og anunoby,NYK
+OG Anunoby,NYK,F-G,FG Made,5.0,18475993,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,og anunoby,NYK
+OG Anunoby,NYK,F-G,Fantasy Score,28.5,18480623,2026-12-25T12:10:00.000-05:00,standard,Fantasy Score,pre_game,False,SAS,og anunoby,NYK
+OG Anunoby,NYK,F-G,Points,15.5,18475918,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,og anunoby,NYK
+OG Anunoby,NYK,F-G,Pts+Asts,17.5,18475921,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,og anunoby,NYK
+OG Anunoby,NYK,F-G,Pts+Rebs,20.5,18475893,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,og anunoby,NYK
+OG Anunoby,NYK,F-G,Pts+Rebs+Asts,22.5,18475942,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,og anunoby,NYK
+OG Anunoby,NYK,F-G,Rebounds,5.0,18475865,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,og anunoby,NYK
+OG Anunoby,NYK,F-G,Rebs+Asts,7.0,18475851,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,og anunoby,NYK
+OG Anunoby,NYK,F-G,Two Pointers Attempted,5.5,18476166,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,SAS,og anunoby,NYK
+Paul George,BOS,F,3-PT Attempted,8.0,18486296,2026-12-25T14:40:00.000-05:00,standard,Single Stat,pre_game,False,MIA,paul george,BOS
+Paul George,BOS,F,3-PT Made,3.0,18481513,2026-12-25T14:40:00.000-05:00,standard,Single Stat,pre_game,False,MIA,paul george,BOS
+Paul George,BOS,F,Assists,3.5,18487443,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,paul george,BOS
+Paul George,BOS,F,FG Attempted,16.5,18475171,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,paul george,BOS
+Paul George,BOS,F,FG Made,7.0,18481748,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,paul george,BOS
+Paul George,BOS,F,Fantasy Score,34.5,18480642,2026-12-25T14:40:00.000-05:00,standard,Fantasy Score,pre_game,False,MIA,paul george,BOS
+Paul George,BOS,F,Free Throws Attempted,2.5,18486914,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,paul george,BOS
+Paul George,BOS,F,Offensive Rebounds,0.5,18480344,2026-12-25T14:40:00.000-05:00,standard,Single Stat,pre_game,False,MIA,paul george,BOS
+Paul George,BOS,F,Points,19.5,18485818,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,paul george,BOS
+Paul George,BOS,F,Pts+Asts,23.5,18408477,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,paul george,BOS
+Paul George,BOS,F,Pts+Rebs,24.5,18408494,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,paul george,BOS
+Paul George,BOS,F,Pts+Rebs+Asts,28.5,18408491,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,paul george,BOS
+Paul George,BOS,F,Rebounds,5.0,18408468,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,paul george,BOS
+Paul George,BOS,F,Rebs+Asts,8.5,18408447,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,paul george,BOS
+Paul George,BOS,F,Steals,1.5,18474160,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,paul george,BOS
+Paul George,BOS,F,Two Pointers Attempted,8.0,18475174,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,paul george,BOS
+Paul George,BOS,F,Two Pointers Made,4.0,18481747,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,paul george,BOS
+Payton Pritchard,BOS,G,3-PT Attempted,7.0,18475188,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,payton pritchard,BOS
+Payton Pritchard,BOS,G,Assists,4.5,18470380,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,payton pritchard,BOS
+Payton Pritchard,BOS,G,FG Attempted,12.0,18475100,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,payton pritchard,BOS
+Payton Pritchard,BOS,G,FG Made,5.5,18475062,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,payton pritchard,BOS
+Payton Pritchard,BOS,G,Fantasy Score,27.5,18480645,2026-12-25T14:40:00.000-05:00,standard,Fantasy Score,pre_game,False,MIA,payton pritchard,BOS
+Payton Pritchard,BOS,G,Free Throws Attempted,1.5,18475108,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,payton pritchard,BOS
+Payton Pritchard,BOS,G,Offensive Rebounds,0.5,18480345,2026-12-25T14:40:00.000-05:00,standard,Single Stat,pre_game,False,MIA,payton pritchard,BOS
+Payton Pritchard,BOS,G,Points,14.5,18470422,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,payton pritchard,BOS
+Payton Pritchard,BOS,G,Pts+Asts,19.5,18470421,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,payton pritchard,BOS
+Payton Pritchard,BOS,G,Pts+Rebs,18.5,18470407,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,payton pritchard,BOS
+Payton Pritchard,BOS,G,Pts+Rebs+Asts,22.5,18470414,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,payton pritchard,BOS
+Payton Pritchard,BOS,G,Rebs+Asts,7.5,18477436,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,payton pritchard,BOS
+Payton Pritchard,BOS,G,Two Pointers Attempted,5.5,18486902,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,MIA,payton pritchard,BOS
+Pelle Larsson,MIA,G,3-PT Attempted,3.5,18486882,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,pelle larsson,MIA
+Pelle Larsson,MIA,G,FG Attempted,7.0,18475209,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,pelle larsson,MIA
+Pelle Larsson,MIA,G,FG Made,3.5,18486894,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,pelle larsson,MIA
+Pelle Larsson,MIA,G,Points,10.5,18475035,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,pelle larsson,MIA
+Pelle Larsson,MIA,G,Pts+Asts,12.5,18475022,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,pelle larsson,MIA
+Pelle Larsson,MIA,G,Pts+Rebs,13.5,18475029,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,pelle larsson,MIA
+Pelle Larsson,MIA,G,Pts+Rebs+Asts,15.5,18475031,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,pelle larsson,MIA
+Pelle Larsson,MIA,G,Two Pointers Attempted,3.5,18475120,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,pelle larsson,MIA
+Quentin Grimes,LAL,G,Assists,4.0,18484475,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,quentin grimes,LAL
+Quentin Grimes,LAL,G,FG Attempted,13.0,18484562,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,quentin grimes,LAL
+Quentin Grimes,LAL,G,FG Made,6.0,18485362,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,quentin grimes,LAL
+Quentin Grimes,LAL,G,Fantasy Score,30.5,18485692,2026-12-25T17:10:00.000-05:00,standard,Fantasy Score,pre_game,False,PHI,quentin grimes,LAL
+Quentin Grimes,LAL,G,Free Throws Made,2.5,18484577,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,quentin grimes,LAL
+Quentin Grimes,LAL,G,Points,18.5,18484394,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,quentin grimes,LAL
+Quentin Grimes,LAL,G,Pts+Asts,21.5,18484387,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,quentin grimes,LAL
+Quentin Grimes,LAL,G,Pts+Rebs,21.5,18484373,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,quentin grimes,LAL
+Quentin Grimes,LAL,G,Pts+Rebs+Asts,26.5,18484355,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,quentin grimes,LAL
+Quentin Grimes,LAL,G,Steals,0.5,18486975,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,quentin grimes,LAL
+Quentin Grimes,LAL,G,Turnovers,2.5,18487001,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,quentin grimes,LAL
+Quentin Grimes,LAL,G,Two Pointers Made,4.0,18485043,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,quentin grimes,LAL
+Rudy Gobert,MIN,C,Defensive Rebounds,7.5,18480468,2026-12-25T20:10:00.000-05:00,standard,Single Stat,pre_game,False,OKC,rudy gobert,MIN
+Rudy Gobert,MIN,C,Dunks,2.0,18480061,2026-12-25T20:10:00.000-05:00,standard,Single Stat,pre_game,False,OKC,rudy gobert,MIN
+Rudy Gobert,MIN,C,Fantasy Score,31.5,18480711,2026-12-25T20:10:00.000-05:00,standard,Fantasy Score,pre_game,False,OKC,rudy gobert,MIN
+Rudy Gobert,MIN,C,Free Throws Attempted,4.0,18475408,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,rudy gobert,MIN
+Rudy Gobert,MIN,C,Offensive Rebounds,3.5,18480460,2026-12-25T20:10:00.000-05:00,standard,Single Stat,pre_game,False,OKC,rudy gobert,MIN
+Rudy Gobert,MIN,C,Points,10.5,18475328,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,rudy gobert,MIN
+Rudy Gobert,MIN,C,Pts+Asts,12.5,18474990,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,rudy gobert,MIN
+Rudy Gobert,MIN,C,Pts+Rebs,22.5,18474580,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,rudy gobert,MIN
+Rudy Gobert,MIN,C,Pts+Rebs+Asts,24.5,18474530,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,rudy gobert,MIN
+Rudy Gobert,MIN,C,Rebounds,11.5,18475668,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,rudy gobert,MIN
+Rudy Gobert,MIN,C,Rebs+Asts,13.5,18475336,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,rudy gobert,MIN
+Rudy Gobert,MIN,C,Turnovers,1.5,18487063,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,rudy gobert,MIN
+Rudy Gobert,MIN,C,Two Pointers Attempted,7.5,18475530,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,rudy gobert,MIN
+Rudy Gobert,MIN,C,Two Pointers Made,4.0,18475565,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,OKC,rudy gobert,MIN
+Rui Hachimura,DEN,F,3-PT Attempted,5.5,18483586,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,rui hachimura,DEN
+Rui Hachimura,DEN,F,3-PT Made,2.0,18481515,2026-12-25T22:40:00.000-05:00,standard,Single Stat,pre_game,False,GSW,rui hachimura,DEN
+Rui Hachimura,DEN,F,Dunks,0.5,18480067,2026-12-25T22:40:00.000-05:00,standard,Single Stat,pre_game,False,GSW,rui hachimura,DEN
+Rui Hachimura,DEN,F,FG Attempted,12.0,18483557,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,rui hachimura,DEN
+Rui Hachimura,DEN,F,FG Made,5.0,18479074,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,rui hachimura,DEN
+Rui Hachimura,DEN,F,Points,14.0,18476823,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,rui hachimura,DEN
+Rui Hachimura,DEN,F,Pts+Asts,16.5,18477476,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,rui hachimura,DEN
+Rui Hachimura,DEN,F,Pts+Rebs,19.5,18476802,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,rui hachimura,DEN
+Rui Hachimura,DEN,F,Pts+Rebs+Asts,21.5,18477475,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,rui hachimura,DEN
+Rui Hachimura,DEN,F,Rebounds,5.0,18477491,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,rui hachimura,DEN
+Rui Hachimura,DEN,F,Rebs+Asts,6.5,18481118,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,rui hachimura,DEN
+Rui Hachimura,DEN,F,Two Pointers Attempted,6.0,18487219,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,GSW,rui hachimura,DEN
+Ryan Conwell,MIA,G,3-PT Attempted,4.5,18486881,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,ryan conwell,MIA
+Ryan Conwell,MIA,G,3-PT Made,1.5,18481575,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,ryan conwell,MIA
+Ryan Conwell,MIA,G,FG Attempted,6.0,18486889,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,ryan conwell,MIA
+Ryan Conwell,MIA,G,Points,6.5,18481583,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,ryan conwell,MIA
+Ryan Conwell,MIA,G,Pts+Rebs+Asts,9.5,18481577,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,ryan conwell,MIA
+Ryan Conwell,MIA,G,Steals,0.5,18486910,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,ryan conwell,MIA
+Ryan Conwell,MIA,G,Two Pointers Made,0.5,18486921,2026-12-25T14:30:00.000-05:00,standard,Single Stat,pre_game,False,BOS,ryan conwell,MIA
+Sandro Mamukelashvili,LAL,F-C,FG Attempted,5.5,18487021,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,sandro mamukelashvili,LAL
+Sandro Mamukelashvili,LAL,F-C,Free Throws Attempted,1.5,18486982,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,sandro mamukelashvili,LAL
+Sandro Mamukelashvili,LAL,F-C,Points,7.5,18484608,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,sandro mamukelashvili,LAL
+Sandro Mamukelashvili,LAL,F-C,Pts+Rebs,10.5,18484601,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,sandro mamukelashvili,LAL
+Sandro Mamukelashvili,LAL,F-C,Pts+Rebs+Asts,12.5,18484610,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,sandro mamukelashvili,LAL
+Shai Gilgeous-Alexander,OKC,G,3-PT Attempted,5.5,18475482,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,shai gilgeous alexander,OKC
+Shai Gilgeous-Alexander,OKC,G,Assists,5.0,18409703,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,shai gilgeous alexander,OKC
+Shai Gilgeous-Alexander,OKC,G,FG Attempted,24.5,18475551,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,shai gilgeous alexander,OKC
+Shai Gilgeous-Alexander,OKC,G,FG Made,11.5,18475549,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,shai gilgeous alexander,OKC
+Shai Gilgeous-Alexander,OKC,G,Fantasy Score,49.5,18481264,2026-12-25T20:10:00.000-05:00,standard,Fantasy Score,pre_game,False,MIN,shai gilgeous alexander,OKC
+Shai Gilgeous-Alexander,OKC,G,Free Throws Attempted,8.5,18475423,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,shai gilgeous alexander,OKC
+Shai Gilgeous-Alexander,OKC,G,Free Throws Made,7.0,18475475,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,shai gilgeous alexander,OKC
+Shai Gilgeous-Alexander,OKC,G,Points,32.5,18409569,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,shai gilgeous alexander,OKC
+Shai Gilgeous-Alexander,OKC,G,Pts+Asts,37.5,18409554,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,shai gilgeous alexander,OKC
+Shai Gilgeous-Alexander,OKC,G,Pts+Rebs,36.5,18409559,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,shai gilgeous alexander,OKC
+Shai Gilgeous-Alexander,OKC,G,Pts+Rebs+Asts,41.5,18409547,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,shai gilgeous alexander,OKC
+Shai Gilgeous-Alexander,OKC,G,Rebounds,4.0,18409552,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,shai gilgeous alexander,OKC
+Shai Gilgeous-Alexander,OKC,G,Rebs+Asts,9.5,18409536,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,shai gilgeous alexander,OKC
+Shai Gilgeous-Alexander,OKC,G,Two Pointers Attempted,19.5,18475512,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,shai gilgeous alexander,OKC
+Shai Gilgeous-Alexander,OKC,G,Two Pointers Made,9.5,18475536,2026-12-25T20:00:00.000-05:00,standard,Single Stat,pre_game,False,MIN,shai gilgeous alexander,OKC
+Stephen Curry,GSW,G,3-PT Attempted,12.0,18483554,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,stephen curry,GSW
+Stephen Curry,GSW,G,FG Attempted,18.0,18483570,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,stephen curry,GSW
+Stephen Curry,GSW,G,FG Made,8.5,18487222,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,stephen curry,GSW
+Stephen Curry,GSW,G,Fantasy Score,39.5,18480791,2026-12-25T22:40:00.000-05:00,standard,Fantasy Score,pre_game,False,DEN,stephen curry,GSW
+Stephen Curry,GSW,G,Free Throws Attempted,6.0,18483588,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,stephen curry,GSW
+Stephen Curry,GSW,G,Free Throws Made,5.5,18478688,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,stephen curry,GSW
+Stephen Curry,GSW,G,Points,26.5,18409134,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,stephen curry,GSW
+Stephen Curry,GSW,G,Pts+Asts,31.5,18409036,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,stephen curry,GSW
+Stephen Curry,GSW,G,Pts+Rebs,30.5,18409039,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,stephen curry,GSW
+Stephen Curry,GSW,G,Pts+Rebs+Asts,35.5,18409135,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,stephen curry,GSW
+Stephen Curry,GSW,G,Rebounds,4.0,18458197,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,stephen curry,GSW
+Stephen Curry,GSW,G,Rebs+Asts,8.0,18417842,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,stephen curry,GSW
+Stephen Curry,GSW,G,Two Pointers Attempted,7.0,18487125,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,stephen curry,GSW
+Stephen Curry,GSW,G,Two Pointers Made,4.0,18479361,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,stephen curry,GSW
+Stephon Castle,SAS,G,3-PT Attempted,5.0,18486225,2026-12-25T12:10:00.000-05:00,standard,Single Stat,pre_game,False,NYK,stephon castle,SAS
+Stephon Castle,SAS,G,Assists,7.5,18476464,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,stephon castle,SAS
+Stephon Castle,SAS,G,Defensive Rebounds,4.0,18488494,2026-12-25T12:10:00.000-05:00,standard,Single Stat,pre_game,False,NYK,stephon castle,SAS
+Stephon Castle,SAS,G,Dunks,0.5,18480048,2026-12-25T12:10:00.000-05:00,standard,Single Stat,pre_game,False,NYK,stephon castle,SAS
+Stephon Castle,SAS,G,FG Attempted,13.0,18486186,2026-12-25T12:10:00.000-05:00,standard,Single Stat,pre_game,False,NYK,stephon castle,SAS
+Stephon Castle,SAS,G,FG Made,5.0,18476044,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,stephon castle,SAS
+Stephon Castle,SAS,G,Fantasy Score,34.5,18480632,2026-12-25T12:10:00.000-05:00,standard,Fantasy Score,pre_game,False,NYK,stephon castle,SAS
+Stephon Castle,SAS,G,Free Throws Attempted,4.0,18476017,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,stephon castle,SAS
+Stephon Castle,SAS,G,Points,15.5,18475957,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,stephon castle,SAS
+Stephon Castle,SAS,G,Pts+Asts,23.5,18475869,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,stephon castle,SAS
+Stephon Castle,SAS,G,Pts+Rebs,20.5,18475881,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,stephon castle,SAS
+Stephon Castle,SAS,G,Pts+Rebs+Asts,28.5,18475929,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,stephon castle,SAS
+Stephon Castle,SAS,G,Rebounds,5.0,18475930,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,stephon castle,SAS
+Stephon Castle,SAS,G,Rebs+Asts,12.5,18475913,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,stephon castle,SAS
+Stephon Castle,SAS,G,Turnovers,2.5,18476011,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,stephon castle,SAS
+Stephon Castle,SAS,G,Two Pointers Attempted,7.5,18476032,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,stephon castle,SAS
+Stephon Castle,SAS,G,Two Pointers Made,3.5,18476018,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,stephon castle,SAS
+Tobias Harris,SAS,F,3-PT Attempted,2.5,18486855,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,tobias harris,SAS
+Tobias Harris,SAS,F,FG Attempted,7.5,18476077,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,tobias harris,SAS
+Tobias Harris,SAS,F,FG Made,3.5,18486847,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,tobias harris,SAS
+Tobias Harris,SAS,F,Free Throws Made,1.5,18486851,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,tobias harris,SAS
+Tobias Harris,SAS,F,Points,9.5,18475901,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,tobias harris,SAS
+Tobias Harris,SAS,F,Pts+Asts,11.5,18475868,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,tobias harris,SAS
+Tobias Harris,SAS,F,Pts+Rebs,14.5,18482037,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,tobias harris,SAS
+Tobias Harris,SAS,F,Pts+Rebs+Asts,15.5,18475946,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,tobias harris,SAS
+Tobias Harris,SAS,F,Rebounds,4.5,18478827,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,tobias harris,SAS
+Tobias Harris,SAS,F,Rebs+Asts,6.5,18475948,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,tobias harris,SAS
+Tobias Harris,SAS,F,Two Pointers Attempted,5.0,18475972,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,tobias harris,SAS
+Tobias Harris,SAS,F,Two Pointers Made,2.5,18486841,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,tobias harris,SAS
+Tyrese Maxey,PHI,G,3-PT Attempted,6.0,18477394,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,tyrese maxey,PHI
+Tyrese Maxey,PHI,G,Blocked Shots,0.5,18487017,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,tyrese maxey,PHI
+Tyrese Maxey,PHI,G,FG Attempted,17.0,18477327,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,tyrese maxey,PHI
+Tyrese Maxey,PHI,G,FG Made,8.0,18483737,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,tyrese maxey,PHI
+Tyrese Maxey,PHI,G,Fantasy Score,41.5,18480685,2026-12-25T17:10:00.000-05:00,standard,Fantasy Score,pre_game,False,LAL,tyrese maxey,PHI
+Tyrese Maxey,PHI,G,Free Throws Attempted,6.5,18477340,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,tyrese maxey,PHI
+Tyrese Maxey,PHI,G,Free Throws Made,5.5,18486993,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,tyrese maxey,PHI
+Tyrese Maxey,PHI,G,Points,25.5,18409099,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,tyrese maxey,PHI
+Tyrese Maxey,PHI,G,Pts+Asts,30.5,18409049,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,tyrese maxey,PHI
+Tyrese Maxey,PHI,G,Pts+Rebs,28.5,18455497,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,tyrese maxey,PHI
+Tyrese Maxey,PHI,G,Pts+Rebs+Asts,34.0,18409118,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,tyrese maxey,PHI
+Tyrese Maxey,PHI,G,Rebs+Asts,8.0,18409098,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,tyrese maxey,PHI
+Tyrese Maxey,PHI,G,Two Pointers Attempted,10.5,18477381,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,tyrese maxey,PHI
+Tyrese Maxey,PHI,G,Two Pointers Made,5.5,18483753,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,tyrese maxey,PHI
+VJ Edgecombe,PHI,G,3-PT Attempted,4.5,18477375,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,vj edgecombe,PHI
+VJ Edgecombe,PHI,G,3-PT Made,1.5,18477236,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,vj edgecombe,PHI
+VJ Edgecombe,PHI,G,Assists,4.0,18483018,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,vj edgecombe,PHI
+VJ Edgecombe,PHI,G,Blks+Stls,2.5,18486873,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,vj edgecombe,PHI
+VJ Edgecombe,PHI,G,Defensive Rebounds,4.0,18488585,2026-12-25T17:10:00.000-05:00,standard,Single Stat,pre_game,False,LAL,vj edgecombe,PHI
+VJ Edgecombe,PHI,G,FG Attempted,11.0,18477333,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,vj edgecombe,PHI
+VJ Edgecombe,PHI,G,FG Made,5.0,18477526,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,vj edgecombe,PHI
+VJ Edgecombe,PHI,G,Fantasy Score,30.5,18485726,2026-12-25T17:10:00.000-05:00,standard,Fantasy Score,pre_game,False,LAL,vj edgecombe,PHI
+VJ Edgecombe,PHI,G,Free Throws Made,1.5,18477330,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,vj edgecombe,PHI
+VJ Edgecombe,PHI,G,Offensive Rebounds,1.5,18488584,2026-12-25T17:10:00.000-05:00,standard,Single Stat,pre_game,False,LAL,vj edgecombe,PHI
+VJ Edgecombe,PHI,G,Points,12.5,18477252,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,vj edgecombe,PHI
+VJ Edgecombe,PHI,G,Pts+Asts,17.5,18477263,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,vj edgecombe,PHI
+VJ Edgecombe,PHI,G,Pts+Rebs,18.5,18477244,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,vj edgecombe,PHI
+VJ Edgecombe,PHI,G,Pts+Rebs+Asts,22.5,18477264,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,vj edgecombe,PHI
+VJ Edgecombe,PHI,G,Rebounds,5.5,18477240,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,vj edgecombe,PHI
+VJ Edgecombe,PHI,G,Rebs+Asts,9.5,18477233,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,vj edgecombe,PHI
+VJ Edgecombe,PHI,G,Two Pointers Attempted,6.5,18483750,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,LAL,vj edgecombe,PHI
+Victor Wembanyama,SAS,F-C,3-PT Attempted,6.0,18486226,2026-12-25T12:10:00.000-05:00,standard,Single Stat,pre_game,False,NYK,victor wembanyama,SAS
+Victor Wembanyama,SAS,F-C,3-PT Made,2.0,18481511,2026-12-25T12:10:00.000-05:00,standard,Single Stat,pre_game,False,NYK,victor wembanyama,SAS
+Victor Wembanyama,SAS,F-C,Assists,2.5,18408633,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,victor wembanyama,SAS
+Victor Wembanyama,SAS,F-C,Blks+Stls,4.5,18488603,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,victor wembanyama,SAS
+Victor Wembanyama,SAS,F-C,Blocked Shots,3.0,18481516,2026-12-25T12:10:00.000-05:00,standard,Single Stat,pre_game,False,NYK,victor wembanyama,SAS
+Victor Wembanyama,SAS,F-C,Defensive Rebounds,9.5,18480465,2026-12-25T12:10:00.000-05:00,standard,Single Stat,pre_game,False,NYK,victor wembanyama,SAS
+Victor Wembanyama,SAS,F-C,Dunks,3.0,18480049,2026-12-25T12:10:00.000-05:00,standard,Single Stat,pre_game,False,NYK,victor wembanyama,SAS
+Victor Wembanyama,SAS,F-C,FG Attempted,20.5,18475992,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,victor wembanyama,SAS
+Victor Wembanyama,SAS,F-C,FG Made,10.5,18476001,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,victor wembanyama,SAS
+Victor Wembanyama,SAS,F-C,Fantasy Score,60.5,18480634,2026-12-25T12:10:00.000-05:00,standard,Fantasy Score,pre_game,False,NYK,victor wembanyama,SAS
+Victor Wembanyama,SAS,F-C,Free Throws Attempted,8.5,18476028,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,victor wembanyama,SAS
+Victor Wembanyama,SAS,F-C,Free Throws Made,6.0,18476040,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,victor wembanyama,SAS
+Victor Wembanyama,SAS,F-C,Personal Fouls,2.5,18476029,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,victor wembanyama,SAS
+Victor Wembanyama,SAS,F-C,Points,29.5,18408635,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,victor wembanyama,SAS
+Victor Wembanyama,SAS,F-C,Pts+Asts,32.5,18408585,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,victor wembanyama,SAS
+Victor Wembanyama,SAS,F-C,Pts+Rebs,42.5,18408669,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,victor wembanyama,SAS
+Victor Wembanyama,SAS,F-C,Pts+Rebs+Asts,45.5,18408672,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,victor wembanyama,SAS
+Victor Wembanyama,SAS,F-C,Rebounds,12.0,18408690,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,victor wembanyama,SAS
+Victor Wembanyama,SAS,F-C,Rebs+Asts,14.5,18474903,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,victor wembanyama,SAS
+Victor Wembanyama,SAS,F-C,Turnovers,2.5,18476021,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,victor wembanyama,SAS
+Victor Wembanyama,SAS,F-C,Two Pointers Attempted,15.0,18475968,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,victor wembanyama,SAS
+Victor Wembanyama,SAS,F-C,Two Pointers Made,8.0,18487523,2026-12-25T12:00:00.000-05:00,standard,Single Stat,pre_game,False,NYK,victor wembanyama,SAS
+Walker Kessler,LAL,C,Defensive Rebounds,8.0,18488568,2026-12-25T17:10:00.000-05:00,standard,Single Stat,pre_game,False,PHI,walker kessler,LAL
+Walker Kessler,LAL,C,Dunks,2.0,18480054,2026-12-25T17:10:00.000-05:00,standard,Single Stat,pre_game,False,PHI,walker kessler,LAL
+Walker Kessler,LAL,C,FG Attempted,8.0,18477322,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,walker kessler,LAL
+Walker Kessler,LAL,C,Fantasy Score,38.5,18485688,2026-12-25T17:10:00.000-05:00,standard,Fantasy Score,pre_game,False,PHI,walker kessler,LAL
+Walker Kessler,LAL,C,Free Throws Attempted,2.5,18477302,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,walker kessler,LAL
+Walker Kessler,LAL,C,Offensive Rebounds,3.5,18488564,2026-12-25T17:10:00.000-05:00,standard,Single Stat,pre_game,False,PHI,walker kessler,LAL
+Walker Kessler,LAL,C,Points,12.5,18477291,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,walker kessler,LAL
+Walker Kessler,LAL,C,Pts+Asts,15.0,18477285,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,walker kessler,LAL
+Walker Kessler,LAL,C,Pts+Rebs,24.5,18477298,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,walker kessler,LAL
+Walker Kessler,LAL,C,Pts+Rebs+Asts,26.5,18477281,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,walker kessler,LAL
+Walker Kessler,LAL,C,Rebounds,11.5,18477279,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,walker kessler,LAL
+Walker Kessler,LAL,C,Rebs+Asts,14.0,18477278,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,walker kessler,LAL
+Walker Kessler,LAL,C,Steals,0.5,18477408,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,walker kessler,LAL
+Walker Kessler,LAL,C,Turnovers,1.5,18477430,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,walker kessler,LAL
+Walker Kessler,LAL,C,Two Pointers Attempted,7.5,18477378,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,walker kessler,LAL
+Walker Kessler,LAL,C,Two Pointers Made,5.0,18487617,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,walker kessler,LAL
+Yaxel Lendeborg,GSW,F,3-PT Attempted,5.0,18483547,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,yaxel lendeborg,GSW
+Yaxel Lendeborg,GSW,F,3-PT Made,1.5,18413040,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,yaxel lendeborg,GSW
+Yaxel Lendeborg,GSW,F,Assists,4.0,18409180,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,yaxel lendeborg,GSW
+Yaxel Lendeborg,GSW,F,Blks+Stls,1.5,18483543,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,yaxel lendeborg,GSW
+Yaxel Lendeborg,GSW,F,Blocked Shots,0.5,18478637,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,yaxel lendeborg,GSW
+Yaxel Lendeborg,GSW,F,Defensive Rebounds,5.0,18488570,2026-12-25T22:40:00.000-05:00,standard,Single Stat,pre_game,False,DEN,yaxel lendeborg,GSW
+Yaxel Lendeborg,GSW,F,Dunks,0.5,18480068,2026-12-25T22:40:00.000-05:00,standard,Single Stat,pre_game,False,DEN,yaxel lendeborg,GSW
+Yaxel Lendeborg,GSW,F,FG Attempted,14.5,18483563,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,yaxel lendeborg,GSW
+Yaxel Lendeborg,GSW,F,FG Made,7.0,18482207,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,yaxel lendeborg,GSW
+Yaxel Lendeborg,GSW,F,Fantasy Score,37.5,18480797,2026-12-25T22:40:00.000-05:00,standard,Fantasy Score,pre_game,False,DEN,yaxel lendeborg,GSW
+Yaxel Lendeborg,GSW,F,Free Throws Attempted,4.0,18483589,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,yaxel lendeborg,GSW
+Yaxel Lendeborg,GSW,F,Free Throws Made,2.5,18478696,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,yaxel lendeborg,GSW
+Yaxel Lendeborg,GSW,F,Points,19.0,18409219,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,yaxel lendeborg,GSW
+Yaxel Lendeborg,GSW,F,Pts+Asts,23.5,18409185,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,yaxel lendeborg,GSW
+Yaxel Lendeborg,GSW,F,Pts+Rebs,26.5,18409216,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,yaxel lendeborg,GSW
+Yaxel Lendeborg,GSW,F,Pts+Rebs+Asts,30.5,18409211,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,yaxel lendeborg,GSW
+Yaxel Lendeborg,GSW,F,Rebounds,7.0,18409228,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,yaxel lendeborg,GSW
+Yaxel Lendeborg,GSW,F,Rebs+Asts,11.5,18477231,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,yaxel lendeborg,GSW
+Yaxel Lendeborg,GSW,F,Two Pointers Attempted,10.0,18483535,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,yaxel lendeborg,GSW
+Yaxel Lendeborg,GSW,F,Two Pointers Made,5.5,18483532,2026-12-25T22:30:00.000-05:00,standard,Single Stat,pre_game,False,DEN,yaxel lendeborg,GSW
+Ziaire Williams,LAL,F,3-PT Attempted,4.0,18486980,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,ziaire williams,LAL
+Ziaire Williams,LAL,F,FG Attempted,6.0,18487022,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,ziaire williams,LAL
+Ziaire Williams,LAL,F,Free Throws Attempted,1.5,18486985,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,ziaire williams,LAL
+Ziaire Williams,LAL,F,Points,7.5,18484655,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,ziaire williams,LAL
+Ziaire Williams,LAL,F,Pts+Asts,9.5,18487274,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,ziaire williams,LAL
+Ziaire Williams,LAL,F,Pts+Rebs,11.5,18484542,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,ziaire williams,LAL
+Ziaire Williams,LAL,F,Pts+Rebs+Asts,11.5,18484600,2026-12-25T17:00:00.000-05:00,standard,Single Stat,pre_game,False,PHI,ziaire williams,LAL

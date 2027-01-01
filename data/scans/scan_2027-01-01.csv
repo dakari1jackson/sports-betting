@@ -1,0 +1,154 @@
+asof,category,side,reason,player,team,opponent,player_metric,player_rank,opp_metric_allowed,opp_soft_rank,opp_tough_rank,strength,status,core_top5,injury,line,board_category,odds_type
+2027-01-01,3-PT Attempted,OVER,top_player_vs_soft_defense,Lauri Markkanen,UTAH,BOS,9.3,5,41.6,1,30,31.0,candidate,True,,,,
+2027-01-01,3-PT Attempted,UNDER,bottom_player_vs_tough_defense,Paul Reed,DET,ORL,0.9,228,36.2,22,9,27.0,candidate,False,,,,
+2027-01-01,3-PT Attempted,UNDER,bottom_player_vs_tough_defense,Ausar Thompson,DET,ORL,0.3,235,36.2,22,9,27.0,candidate,False,,,,
+2027-01-01,3-PT Attempted,UNDER,bottom_player_vs_tough_defense,Jakob Poeltl,TOR,LAC,0.0,247,36.3,21,10,26.0,candidate,False,Day-To-Day,,,
+2027-01-01,3-PT Made,OVER,top_player_vs_soft_defense,Lauri Markkanen,UTAH,BOS,3.7,4,13.7,9,22,24.0,candidate,False,,3.5,3-PT Made,standard
+2027-01-01,3-PT Made,UNDER,bottom_player_vs_tough_defense,Daniel Gafford,DAL,HOU,0.3,229,12.6,24,7,29.0,candidate,False,Day-To-Day,,,
+2027-01-01,3-PT Made,UNDER,bottom_player_vs_tough_defense,Paul Reed,DET,ORL,0.3,230,13.1,21,10,26.0,candidate,False,,,,
+2027-01-01,3-PT Made,UNDER,bottom_player_vs_tough_defense,Morez Johnson Jr.,DAL,HOU,0.2,232,12.6,24,7,29.0,candidate,False,,,,
+2027-01-01,3-PT Made,UNDER,bottom_player_vs_tough_defense,Ausar Thompson,DET,ORL,0.0,242,13.1,21,10,26.0,candidate,False,,,,
+2027-01-01,Assists,OVER,top_player_vs_soft_defense,Stephon Castle,SAS,WSH,7.1,14,28.7,1,30,22.0,candidate,False,,7.5,Assists,standard
+2027-01-01,Assists,OVER,top_player_vs_soft_defense,Immanuel Quickley,TOR,LAC,7.1,15,27.5,7,24,15.0,candidate,False,Day-To-Day,,,
+2027-01-01,Assists,OVER,top_player_vs_soft_defense,LeBron James,PHI,MIL,6.7,19,28.5,3,28,15.0,candidate,False,,,,
+2027-01-01,Assists,UNDER,bottom_player_vs_tough_defense,Tre Johnson,WSH,SAS,1.1,231,24.7,25,6,30.0,candidate,False,,,,
+2027-01-01,Assists,UNDER,bottom_player_vs_tough_defense,Derrick Jones Jr.,LAC,TOR,1.1,232,24.9,23,8,28.0,candidate,False,Day-To-Day,,,
+2027-01-01,Assists,UNDER,bottom_player_vs_tough_defense,Zaccharie Risacher,DAL,HOU,1.1,233,24.8,24,7,29.0,candidate,False,,1.5,Assists,standard
+2027-01-01,Assists,UNDER,bottom_player_vs_tough_defense,Bilal Coulibaly,WSH,SAS,0.9,241,24.7,25,6,30.0,candidate,False,,,,
+2027-01-01,Blks+Stls,OVER,top_player_vs_soft_defense,Paul George,BOS,UTAH,2.3,21,14.0,8,23,8.0,candidate,False,,,,
+2027-01-01,Blks+Stls,OVER,top_player_vs_soft_defense,VJ Edgecombe,PHI,MIL,2.2,25,14.2,7,24,5.0,candidate,False,Day-To-Day,,,
+2027-01-01,Blks+Stls,UNDER,bottom_player_vs_tough_defense,Nate Ament,MIL,PHI,0.6,241,11.2,29,2,34.0,candidate,False,,,,
+2027-01-01,Blks+Stls,UNDER,bottom_player_vs_tough_defense,Svi Mykhailiuk,UTAH,BOS,0.6,244,11.6,27,4,32.0,candidate,False,,,,
+2027-01-01,Blks+Stls,UNDER,bottom_player_vs_tough_defense,Pete Nance,MIL,PHI,0.6,245,11.2,29,2,34.0,candidate,False,,,,
+2027-01-01,Blks+Stls,UNDER,bottom_player_vs_tough_defense,Tre Johnson,WSH,SAS,0.5,250,10.5,30,1,35.0,candidate,True,,,,
+2027-01-01,Blks+Stls,UNDER,bottom_player_vs_tough_defense,A.J. Green,MIL,PHI,0.3,251,11.2,29,2,34.0,candidate,True,,,,
+2027-01-01,Blocked Shots,OVER,top_player_vs_soft_defense,Ausar Thompson,DET,ORL,1.2,16,5.0,10,21,11.0,candidate,False,,,,
+2027-01-01,Blocked Shots,UNDER,bottom_player_vs_tough_defense,Trae Young,WSH,SAS,0.1,227,3.7,30,1,35.0,candidate,False,,,,
+2027-01-01,Blocked Shots,UNDER,bottom_player_vs_tough_defense,Naji Marshall,DAL,HOU,0.1,237,4.2,26,5,31.0,candidate,False,,,,
+2027-01-01,Blocked Shots,UNDER,bottom_player_vs_tough_defense,Tre Johnson,WSH,SAS,0.0,249,3.7,30,1,35.0,candidate,True,,,,
+2027-01-01,Defensive Rebounds,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,WSH,9.9,2,33.6,3,28,32.0,candidate,True,,,,
+2027-01-01,Defensive Rebounds,OVER,top_player_vs_soft_defense,Joel Embiid,PHI,MIL,7.0,13,33.5,5,26,19.0,candidate,False,,,,
+2027-01-01,Defensive Rebounds,OVER,top_player_vs_soft_defense,LeBron James,PHI,MIL,6.2,20,33.5,5,26,12.0,candidate,False,,,,
+2027-01-01,Defensive Rebounds,OVER,top_player_vs_soft_defense,Wendell Carter Jr.,ORL,DET,6.1,23,32.8,9,22,5.0,candidate,False,,,,
+2027-01-01,Defensive Rebounds,UNDER,bottom_player_vs_tough_defense,Svi Mykhailiuk,UTAH,BOS,1.7,231,30.2,23,8,28.0,candidate,False,,,,
+2027-01-01,Defensive Rebounds,UNDER,bottom_player_vs_tough_defense,Naji Marshall,DAL,HOU,1.6,236,28.3,30,1,35.0,candidate,False,,,,
+2027-01-01,Defensive Rebounds,UNDER,bottom_player_vs_tough_defense,Reed Sheppard,HOU,DAL,1.4,245,28.9,29,2,34.0,candidate,False,,,,
+2027-01-01,FG Attempted,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,WSH,21.7,5,91.0,2,29,30.0,candidate,True,,19.0,FG Attempted,standard
+2027-01-01,FG Attempted,OVER,top_player_vs_soft_defense,Anthony Davis,WSH,SAS,17.6,15,88.4,10,21,12.0,candidate,False,Day-To-Day,,,
+2027-01-01,FG Attempted,OVER,top_player_vs_soft_defense,Tyrese Maxey,PHI,MIL,17.4,19,90.2,3,28,15.0,candidate,False,,,,
+2027-01-01,FG Attempted,OVER,top_player_vs_soft_defense,RJ Barrett,TOR,LAC,16.8,23,88.4,9,22,5.0,candidate,False,,,,
+2027-01-01,FG Attempted,UNDER,bottom_player_vs_tough_defense,Kris Dunn,LAC,TOR,5.4,230,80.2,30,1,35.0,candidate,False,,,,
+2027-01-01,FG Made,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,WSH,11.3,2,42.0,6,25,29.0,candidate,False,,10.5,FG Made,standard
+2027-01-01,FG Made,OVER,top_player_vs_soft_defense,Tyrese Maxey,PHI,MIL,8.2,20,42.8,3,28,14.0,candidate,False,,8.0,FG Made,standard
+2027-01-01,FG Made,OVER,top_player_vs_soft_defense,RJ Barrett,TOR,LAC,7.9,24,42.8,2,29,11.0,candidate,False,,9.0,FG Made,standard
+2027-01-01,FG Made,UNDER,bottom_player_vs_tough_defense,Bilal Coulibaly,WSH,SAS,2.4,228,38.3,26,5,31.0,candidate,False,,,,
+2027-01-01,FG Made,UNDER,bottom_player_vs_tough_defense,Kris Dunn,LAC,TOR,2.4,232,38.5,24,7,29.0,candidate,False,,,,
+2027-01-01,FG Made,UNDER,bottom_player_vs_tough_defense,Kobe Sanders,LAC,TOR,2.3,235,38.5,24,7,29.0,candidate,False,,,,
+2027-01-01,Fantasy Score,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,WSH,64.07,1,238.15,5,26,31.0,candidate,True,,,,
+2027-01-01,Fantasy Score,OVER,top_player_vs_soft_defense,Jayson Tatum,BOS,UTAH,47.88,8,236.62,7,24,22.0,candidate,False,Day-To-Day,,,
+2027-01-01,Fantasy Score,OVER,top_player_vs_soft_defense,Tyrese Maxey,PHI,MIL,40.43,18,247.53,1,30,18.0,candidate,False,,,,
+2027-01-01,Fantasy Score,OVER,top_player_vs_soft_defense,Joel Embiid,PHI,MIL,40.2,20,247.53,1,30,16.0,candidate,False,,,,
+2027-01-01,Fantasy Score,UNDER,bottom_player_vs_tough_defense,Santi Aldama,DAL,HOU,15.87,228,218.12,28,3,33.0,candidate,False,,,,
+2027-01-01,Fantasy Score,UNDER,bottom_player_vs_tough_defense,Svi Mykhailiuk,UTAH,BOS,13.59,243,210.26,30,1,35.0,candidate,False,,,,
+2027-01-01,Fantasy Score,UNDER,bottom_player_vs_tough_defense,Kobe Sanders,LAC,TOR,13.49,244,220.37,24,7,29.0,candidate,False,,,,
+2027-01-01,Fantasy Score,UNDER,bottom_player_vs_tough_defense,Tre Johnson,WSH,SAS,12.81,248,211.39,29,2,34.0,candidate,True,,,,
+2027-01-01,Free Throws Attempted,OVER,top_player_vs_soft_defense,Jayson Tatum,BOS,UTAH,8.2,6,28.5,1,30,30.0,candidate,False,Day-To-Day,,,
+2027-01-01,Free Throws Attempted,OVER,top_player_vs_soft_defense,Joel Embiid,PHI,MIL,8.1,9,25.3,9,22,19.0,candidate,False,,6.5,Free Throws Attempted,standard
+2027-01-01,Free Throws Attempted,OVER,top_player_vs_soft_defense,Tyrese Maxey,PHI,MIL,7.1,13,25.3,9,22,15.0,candidate,False,,5.0,Free Throws Attempted,standard
+2027-01-01,Free Throws Attempted,UNDER,bottom_player_vs_tough_defense,Tre Johnson,WSH,SAS,0.8,229,20.7,30,1,35.0,candidate,False,,,,
+2027-01-01,Free Throws Attempted,UNDER,bottom_player_vs_tough_defense,Reed Sheppard,HOU,DAL,0.8,231,21.9,26,5,31.0,candidate,False,,,,
+2027-01-01,Free Throws Attempted,UNDER,bottom_player_vs_tough_defense,Caleb Martin,DAL,HOU,0.6,243,21.8,27,4,32.0,candidate,False,Day-To-Day,,,
+2027-01-01,Free Throws Made,OVER,top_player_vs_soft_defense,Joel Embiid,PHI,MIL,7.2,3,19.3,9,22,25.0,candidate,False,,5.5,Free Throws Made,standard
+2027-01-01,Free Throws Made,OVER,top_player_vs_soft_defense,Jayson Tatum,BOS,UTAH,6.7,8,22.8,1,30,28.0,candidate,False,Day-To-Day,,,
+2027-01-01,Free Throws Made,OVER,top_player_vs_soft_defense,Tyrese Maxey,PHI,MIL,6.2,10,19.3,9,22,18.0,candidate,False,,,,
+2027-01-01,Free Throws Made,UNDER,bottom_player_vs_tough_defense,Ousmane Dieng,MIL,PHI,0.6,227,17.0,26,5,31.0,candidate,False,,,,
+2027-01-01,Free Throws Made,UNDER,bottom_player_vs_tough_defense,Caleb Martin,DAL,HOU,0.6,229,17.1,25,6,30.0,candidate,False,Day-To-Day,,,
+2027-01-01,Free Throws Made,UNDER,bottom_player_vs_tough_defense,Pete Nance,MIL,PHI,0.6,233,17.0,26,5,31.0,candidate,False,,,,
+2027-01-01,Free Throws Made,UNDER,bottom_player_vs_tough_defense,A.J. Green,MIL,PHI,0.4,247,17.0,26,5,31.0,candidate,True,,,,
+2027-01-01,Minutes Played,OVER,top_player_vs_soft_defense,Jayson Tatum,BOS,UTAH,35.0,10,241.5,10,21,17.0,candidate,False,Day-To-Day,,,
+2027-01-01,Minutes Played,OVER,top_player_vs_soft_defense,Keyonte George,UTAH,BOS,34.2,20,241.5,5,26,12.0,candidate,False,,,,
+2027-01-01,Minutes Played,UNDER,bottom_player_vs_tough_defense,Dominick Barlow,PHI,MIL,19.9,230,240.0,30,1,35.0,candidate,False,,,,
+2027-01-01,Minutes Played,UNDER,bottom_player_vs_tough_defense,Reed Sheppard,HOU,DAL,19.8,232,240.0,24,7,29.0,candidate,False,,,,
+2027-01-01,Minutes Played,UNDER,bottom_player_vs_tough_defense,Nate Ament,MIL,PHI,19.5,235,240.0,27,4,32.0,candidate,False,,,,
+2027-01-01,Minutes Played,UNDER,bottom_player_vs_tough_defense,Ousmane Dieng,MIL,PHI,18.4,246,240.0,27,4,32.0,candidate,False,,,,
+2027-01-01,Minutes Played,UNDER,bottom_player_vs_tough_defense,Santi Aldama,DAL,HOU,18.1,248,240.0,25,6,30.0,candidate,False,,,,
+2027-01-01,Minutes Played,UNDER,bottom_player_vs_tough_defense,A.J. Green,MIL,PHI,18.1,249,240.0,27,4,32.0,candidate,True,,,,
+2027-01-01,Offensive Rebounds,OVER,top_player_vs_soft_defense,Alperen Şengün,HOU,DAL,3.1,13,12.6,8,23,16.0,candidate,False,,2.5,Offensive Rebounds,standard
+2027-01-01,Offensive Rebounds,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,WSH,2.6,23,13.0,3,28,11.0,candidate,False,,,,
+2027-01-01,Offensive Rebounds,UNDER,bottom_player_vs_tough_defense,Darius Garland,LAC,TOR,0.4,229,10.4,28,3,33.0,candidate,False,,,,
+2027-01-01,Offensive Rebounds,UNDER,bottom_player_vs_tough_defense,Kevin Huerter,DET,ORL,0.4,234,10.1,29,2,34.0,candidate,False,,,,
+2027-01-01,Offensive Rebounds,UNDER,bottom_player_vs_tough_defense,Isaiah Joe,DET,ORL,0.3,240,10.1,29,2,34.0,candidate,False,,,,
+2027-01-01,Offensive Rebounds,UNDER,bottom_player_vs_tough_defense,Duncan Robinson,DET,ORL,0.2,246,10.1,29,2,34.0,candidate,False,,,,
+2027-01-01,Personal Fouls,UNDER,bottom_player_vs_tough_defense,Anfernee Simons,PHI,MIL,1.6,230,18.7,30,1,35.0,candidate,False,,,,
+2027-01-01,Personal Fouls,UNDER,bottom_player_vs_tough_defense,Devin Vassell,SAS,WSH,1.6,231,20.3,23,8,28.0,candidate,False,,,,
+2027-01-01,Personal Fouls,UNDER,bottom_player_vs_tough_defense,Jamison Battle,TOR,LAC,1.6,232,19.9,25,6,30.0,candidate,False,,,,
+2027-01-01,Personal Fouls,UNDER,bottom_player_vs_tough_defense,Dean Wade,PHI,MIL,1.5,236,18.7,30,1,35.0,candidate,False,,,,
+2027-01-01,Personal Fouls,UNDER,bottom_player_vs_tough_defense,Tyler Herro,MIL,PHI,1.2,245,19.7,26,5,31.0,candidate,False,,,,
+2027-01-01,Points,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,WSH,31.7,2,115.2,9,22,26.0,candidate,False,,29.5,Points,standard
+2027-01-01,Points,OVER,top_player_vs_soft_defense,Jayson Tatum,BOS,UTAH,27.4,8,117.3,6,25,23.0,candidate,False,Day-To-Day,27.5,Points,standard
+2027-01-01,Points,OVER,top_player_vs_soft_defense,Tyrese Maxey,PHI,MIL,24.8,14,119.8,1,30,22.0,candidate,False,,23.5,Points,standard
+2027-01-01,Points,UNDER,bottom_player_vs_tough_defense,Bilal Coulibaly,WSH,SAS,6.4,233,104.6,29,2,34.0,candidate,False,,7.5,Points,standard
+2027-01-01,Pts+Asts,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,WSH,34.6,4,143.9,8,23,25.0,candidate,False,,33.0,Pts+Asts,standard
+2027-01-01,Pts+Asts,OVER,top_player_vs_soft_defense,Jayson Tatum,BOS,UTAH,34.4,5,143.1,9,22,23.0,candidate,False,Day-To-Day,34.5,Pts+Asts,standard
+2027-01-01,Pts+Asts,OVER,top_player_vs_soft_defense,Tyrese Maxey,PHI,MIL,30.1,19,148.3,1,30,17.0,candidate,False,,28.5,Pts+Asts,standard
+2027-01-01,Pts+Asts,UNDER,bottom_player_vs_tough_defense,Bilal Coulibaly,WSH,SAS,7.3,238,129.3,29,2,34.0,candidate,False,,10.5,Pts+Asts,standard
+2027-01-01,Pts+Rebs,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,WSH,44.3,1,161.7,7,24,29.0,candidate,False,,41.5,Pts+Rebs,standard
+2027-01-01,Pts+Rebs,OVER,top_player_vs_soft_defense,Jayson Tatum,BOS,UTAH,34.3,9,160.9,8,23,20.0,candidate,False,Day-To-Day,35.0,Pts+Rebs,standard
+2027-01-01,Pts+Rebs,OVER,top_player_vs_soft_defense,Joel Embiid,PHI,MIL,28.8,21,166.2,1,30,15.0,candidate,False,,30.5,Pts+Rebs,standard
+2027-01-01,Pts+Rebs,OVER,top_player_vs_soft_defense,Tyrese Maxey,PHI,MIL,28.2,24,166.2,1,30,12.0,candidate,False,,26.5,Pts+Rebs,standard
+2027-01-01,Pts+Rebs,UNDER,bottom_player_vs_tough_defense,Tre Johnson,WSH,SAS,10.2,229,148.3,27,4,32.0,candidate,False,,14.5,Pts+Rebs,standard
+2027-01-01,Pts+Rebs,UNDER,bottom_player_vs_tough_defense,Marcus Smart,HOU,DAL,9.9,231,152.9,21,10,26.0,candidate,False,,9.5,Pts+Rebs,standard
+2027-01-01,Pts+Rebs,UNDER,bottom_player_vs_tough_defense,Kris Dunn,LAC,TOR,9.9,232,152.5,22,9,27.0,candidate,False,,,,
+2027-01-01,Pts+Rebs,UNDER,bottom_player_vs_tough_defense,Bilal Coulibaly,WSH,SAS,9.8,235,148.3,27,4,32.0,candidate,False,,11.5,Pts+Rebs,standard
+2027-01-01,Pts+Rebs,UNDER,bottom_player_vs_tough_defense,Svi Mykhailiuk,UTAH,BOS,9.6,237,146.5,30,1,35.0,candidate,False,,11.5,Pts+Rebs,standard
+2027-01-01,Pts+Rebs,UNDER,bottom_player_vs_tough_defense,Kobe Sanders,LAC,TOR,9.0,239,152.5,22,9,27.0,candidate,False,,11.5,Pts+Rebs,standard
+2027-01-01,Pts+Rebs+Asts,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,WSH,47.2,2,190.4,4,27,31.0,candidate,True,,44.5,Pts+Rebs+Asts,standard
+2027-01-01,Pts+Rebs+Asts,OVER,top_player_vs_soft_defense,Jayson Tatum,BOS,UTAH,41.3,6,186.7,10,21,21.0,candidate,False,Day-To-Day,42.0,Pts+Rebs+Asts,standard
+2027-01-01,Pts+Rebs+Asts,OVER,top_player_vs_soft_defense,Tyrese Maxey,PHI,MIL,33.5,23,194.7,1,30,13.0,candidate,False,,31.5,Pts+Rebs+Asts,standard
+2027-01-01,Pts+Rebs+Asts,OVER,top_player_vs_soft_defense,Joel Embiid,PHI,MIL,33.0,25,194.7,1,30,11.0,candidate,False,,33.5,Pts+Rebs+Asts,standard
+2027-01-01,Pts+Rebs+Asts,UNDER,bottom_player_vs_tough_defense,Svi Mykhailiuk,UTAH,BOS,11.3,233,171.1,30,1,35.0,candidate,False,,13.5,Pts+Rebs+Asts,standard
+2027-01-01,Pts+Rebs+Asts,UNDER,bottom_player_vs_tough_defense,Tre Johnson,WSH,SAS,11.3,234,173.0,28,3,33.0,candidate,False,,16.5,Pts+Rebs+Asts,standard
+2027-01-01,Pts+Rebs+Asts,UNDER,bottom_player_vs_tough_defense,Bilal Coulibaly,WSH,SAS,10.7,240,173.0,28,3,33.0,candidate,False,,14.5,Pts+Rebs+Asts,standard
+2027-01-01,Pts+Rebs+Asts,UNDER,bottom_player_vs_tough_defense,Kobe Sanders,LAC,TOR,10.7,241,177.4,21,10,26.0,candidate,False,,13.5,Pts+Rebs+Asts,standard
+2027-01-01,Rebounds,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,WSH,12.6,2,46.5,1,30,34.0,candidate,True,,11.5,Rebounds,standard
+2027-01-01,Rebounds,OVER,top_player_vs_soft_defense,Joel Embiid,PHI,MIL,9.0,14,46.4,2,29,21.0,candidate,False,,8.5,Rebounds,standard
+2027-01-01,Rebounds,OVER,top_player_vs_soft_defense,Wendell Carter Jr.,ORL,DET,8.4,19,45.5,5,26,13.0,candidate,False,,,,
+2027-01-01,Rebounds,OVER,top_player_vs_soft_defense,Kel'el Ware,MIL,PHI,8.4,20,46.1,3,28,14.0,candidate,False,,,,
+2027-01-01,Rebounds,UNDER,bottom_player_vs_tough_defense,Naji Marshall,DAL,HOU,2.4,229,39.6,29,2,34.0,candidate,False,,3.5,Rebounds,standard
+2027-01-01,Rebounds,UNDER,bottom_player_vs_tough_defense,Kobe Sanders,LAC,TOR,2.2,234,41.6,24,7,29.0,candidate,False,,,,
+2027-01-01,Rebounds,UNDER,bottom_player_vs_tough_defense,Svi Mykhailiuk,UTAH,BOS,2.2,235,42.3,22,9,27.0,candidate,False,,,,
+2027-01-01,Rebounds,UNDER,bottom_player_vs_tough_defense,Duncan Robinson,DET,ORL,2.1,236,40.2,28,3,33.0,candidate,False,,,,
+2027-01-01,Rebounds,UNDER,bottom_player_vs_tough_defense,Darius Garland,LAC,TOR,2.0,238,41.6,24,7,29.0,candidate,False,,,,
+2027-01-01,Rebounds,UNDER,bottom_player_vs_tough_defense,Reed Sheppard,HOU,DAL,1.7,249,41.5,25,6,30.0,candidate,False,,,,
+2027-01-01,Rebs+Asts,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,WSH,15.5,7,75.2,1,30,29.0,candidate,False,,14.5,Rebs+Asts,standard
+2027-01-01,Rebs+Asts,OVER,top_player_vs_soft_defense,LeBron James,PHI,MIL,13.5,19,74.9,2,29,16.0,candidate,False,,12.5,Rebs+Asts,standard
+2027-01-01,Rebs+Asts,OVER,top_player_vs_soft_defense,Joel Embiid,PHI,MIL,13.2,23,74.9,2,29,12.0,candidate,False,,,,
+2027-01-01,Rebs+Asts,UNDER,bottom_player_vs_tough_defense,Reed Sheppard,HOU,DAL,4.1,231,68.1,21,10,26.0,candidate,False,,,,
+2027-01-01,Rebs+Asts,UNDER,bottom_player_vs_tough_defense,Kobe Sanders,LAC,TOR,3.9,235,66.5,27,4,32.0,candidate,False,,,,
+2027-01-01,Rebs+Asts,UNDER,bottom_player_vs_tough_defense,Svi Mykhailiuk,UTAH,BOS,3.9,236,66.9,24,7,29.0,candidate,False,,,,
+2027-01-01,Steals,OVER,top_player_vs_soft_defense,Paul George,BOS,UTAH,2.0,4,9.4,2,29,31.0,candidate,True,,1.5,Steals,standard
+2027-01-01,Steals,OVER,top_player_vs_soft_defense,VJ Edgecombe,PHI,MIL,1.7,6,9.0,6,25,25.0,candidate,False,Day-To-Day,1.5,Steals,standard
+2027-01-01,Steals,OVER,top_player_vs_soft_defense,Isaiah Joe,DET,ORL,1.5,21,8.7,8,23,8.0,candidate,False,,,,
+2027-01-01,Steals,UNDER,bottom_player_vs_tough_defense,Svi Mykhailiuk,UTAH,BOS,0.5,229,7.5,24,7,29.0,candidate,False,,0.5,Steals,standard
+2027-01-01,Steals,UNDER,bottom_player_vs_tough_defense,Nate Ament,MIL,PHI,0.4,241,6.4,30,1,35.0,candidate,False,,,,
+2027-01-01,Steals,UNDER,bottom_player_vs_tough_defense,Pete Nance,MIL,PHI,0.3,246,6.4,30,1,35.0,candidate,False,,,,
+2027-01-01,Steals,UNDER,bottom_player_vs_tough_defense,A.J. Green,MIL,PHI,0.2,251,6.4,30,1,35.0,candidate,True,,,,
+2027-01-01,Turnovers,OVER,top_player_vs_soft_defense,Keyonte George,UTAH,BOS,3.8,2,16.4,5,26,30.0,candidate,True,,3.5,Turnovers,standard
+2027-01-01,Turnovers,OVER,top_player_vs_soft_defense,Darius Garland,LAC,TOR,3.6,6,17.4,1,30,30.0,candidate,False,,,,
+2027-01-01,Turnovers,OVER,top_player_vs_soft_defense,Jalen Suggs,ORL,DET,3.1,18,17.3,2,29,17.0,candidate,False,,,,
+2027-01-01,Turnovers,OVER,top_player_vs_soft_defense,Alperen Şengün,HOU,DAL,3.0,21,16.2,6,25,10.0,candidate,False,,,,
+2027-01-01,Turnovers,UNDER,bottom_player_vs_tough_defense,Bilal Coulibaly,WSH,SAS,0.7,231,14.2,23,8,28.0,candidate,False,,,,
+2027-01-01,Turnovers,UNDER,bottom_player_vs_tough_defense,Anfernee Simons,PHI,MIL,0.5,242,13.3,29,2,34.0,candidate,False,,0.5,Turnovers,standard
+2027-01-01,Turnovers,UNDER,bottom_player_vs_tough_defense,Kentavious Caldwell-Pope,PHI,MIL,0.5,244,13.3,29,2,34.0,candidate,False,Day-To-Day,,,
+2027-01-01,Turnovers,UNDER,bottom_player_vs_tough_defense,Sam Hauser,BOS,UTAH,0.3,249,13.7,25,6,30.0,candidate,False,,,,
+2027-01-01,Turnovers,UNDER,bottom_player_vs_tough_defense,Dean Wade,PHI,MIL,0.3,251,13.3,29,2,34.0,candidate,True,,,,
+2027-01-01,Two Pointers Made,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,WSH,9.2,3,28.4,4,27,30.0,candidate,True,,8.0,Two Pointers Made,standard
+2027-01-01,Two Pointers Made,OVER,top_player_vs_soft_defense,RJ Barrett,TOR,LAC,6.5,16,29.4,2,29,19.0,candidate,False,,7.0,Two Pointers Made,standard
+2027-01-01,Two Pointers Made,OVER,top_player_vs_soft_defense,Dylan Harper,SAS,WSH,6.3,19,28.4,4,27,14.0,candidate,False,,,,
+2027-01-01,Two Pointers Made,OVER,top_player_vs_soft_defense,Jaylen Brown,PHI,MIL,6.0,21,28.0,6,25,10.0,candidate,False,,,,
+2027-01-01,Two Pointers Made,OVER,top_player_vs_soft_defense,Tyrese Maxey,PHI,MIL,6.0,23,28.0,6,25,8.0,candidate,False,,5.0,Two Pointers Made,standard
+2027-01-01,Two Pointers Made,UNDER,bottom_player_vs_tough_defense,Reed Sheppard,HOU,DAL,1.1,230,26.7,21,10,26.0,candidate,False,,,,
+2027-01-01,Two Pointers Made,UNDER,bottom_player_vs_tough_defense,Marcus Smart,HOU,DAL,1.1,231,26.7,21,10,26.0,candidate,False,,,,
+2027-01-01,Two Pointers Made,UNDER,bottom_player_vs_tough_defense,Max Strus,LAC,TOR,0.9,239,26.1,24,7,29.0,candidate,False,,,,
+2027-01-01,Two Pointers Made,UNDER,bottom_player_vs_tough_defense,Kobe Sanders,LAC,TOR,0.9,241,26.1,24,7,29.0,candidate,False,,1.5,Two Pointers Made,standard
+2027-01-01,Two Pointers Made,UNDER,bottom_player_vs_tough_defense,Svi Mykhailiuk,UTAH,BOS,0.7,247,22.4,30,1,35.0,candidate,True,,,,

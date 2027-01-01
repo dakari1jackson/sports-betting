@@ -1,0 +1,922 @@
+player,team,position,category,line,projection_id,start_time,odds_type,projection_type,status,is_promo,opponent_hint
+Deni Avdija,POR,F,Pts+Rebs+Asts,38.5,18494616,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Anthony Davis,WAS,F-C,Pts+Rebs+Asts,37.5,18494781,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Anthony Davis,WAS,F-C,Pts+Rebs,34.5,18494813,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Deni Avdija,POR,F,Pts+Rebs,31.5,18494552,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Deni Avdija,POR,F,Pts+Asts,30.5,18494532,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Ja Morant,POR,G,Pts+Rebs+Asts,29.5,18494522,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+AJ Dybantsa,WAS,F,Pts+Rebs+Asts,28.5,18494844,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Trae Young,WAS,G,Pts+Rebs+Asts,27.5,18494822,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Ja Morant,POR,G,Pts+Asts,26.5,18494529,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Anthony Davis,WAS,F-C,Pts+Asts,25.5,18494791,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Trae Young,WAS,G,Pts+Asts,25.5,18494824,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,POR
+AJ Dybantsa,WAS,F,Pts+Rebs,24.5,18494800,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Donovan Clingan,POR,C,Pts+Rebs+Asts,23.5,18494588,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Deni Avdija,POR,F,Points,23.5,18494654,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Anthony Davis,WAS,F-C,Points,23.5,18494718,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Kyshawn George,WAS,F,Pts+Rebs+Asts,23.5,18494831,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Ja Morant,POR,G,Pts+Rebs,23.0,18494631,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Donovan Clingan,POR,C,Pts+Rebs,21.5,18494540,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Jrue Holiday,POR,G,Pts+Rebs+Asts,21.5,18494663,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+AJ Dybantsa,WAS,F,Pts+Asts,20.5,18494802,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Ja Morant,POR,G,Points,19.5,18494646,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Toumani Camara,POR,F,Pts+Rebs+Asts,19.5,18494677,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Kyshawn George,WAS,F,Pts+Rebs,19.5,18494777,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Trae Young,WAS,G,Pts+Rebs,19.5,18494782,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Scoot Henderson,POR,G,Pts+Rebs+Asts,18.5,18494590,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Toumani Camara,POR,F,Pts+Rebs,18.5,18494629,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+AJ Dybantsa,WAS,F,Points,18.5,18494775,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Alex Sarr,WAS,C,Pts+Rebs+Asts,18.5,18494796,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Kyshawn George,WAS,F,Pts+Asts,18.5,18494825,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Jrue Holiday,POR,G,Pts+Asts,17.5,18494444,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Trae Young,WAS,G,Points,17.5,18494820,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Jrue Holiday,POR,G,Pts+Rebs,16.5,18494509,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Alex Sarr,WAS,C,Pts+Rebs,16.5,18499264,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Toumani Camara,POR,F,Pts+Asts,15.5,18494497,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Scoot Henderson,POR,G,Pts+Rebs,15.5,18494608,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Anthony Davis,WAS,F-C,Two Pointers Attempted,15.5,18494945,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Scoot Henderson,POR,G,Pts+Asts,14.5,18494485,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Deni Avdija,POR,F,Rebs+Asts,14.5,18494657,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Kyshawn George,WAS,F,Points,14.5,18494839,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Ja Morant,POR,G,FG Attempted,14.5,18494869,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Toumani Camara,POR,F,Points,13.5,18494662,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Robert Williams III,POR,C-F,Pts+Rebs+Asts,13.5,18494835,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Anthony Davis,WAS,F-C,Rebs+Asts,13.5,18494843,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Donovan Clingan,POR,C,Rebs+Asts,13.0,18494709,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Jrue Holiday,POR,G,Points,12.5,18494508,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Donovan Clingan,POR,C,Pts+Asts,12.5,18494541,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Scoot Henderson,POR,G,Points,12.5,18494732,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Robert Williams III,POR,C-F,Pts+Rebs,12.5,18494845,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Donovan Clingan,POR,C,Rebounds,11.0,18494716,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Anthony Davis,WAS,F-C,Rebounds,11.0,18494744,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Alex Sarr,WAS,C,Pts+Asts,11.0,18494821,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Donovan Clingan,POR,C,Points,10.5,18494723,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Sidy Cissoko,POR,G,Pts+Rebs+Asts,10.5,18494829,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Alex Sarr,WAS,C,Points,10.5,18505310,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,POR
+AJ Dybantsa,WAS,F,Rebs+Asts,10.0,18494752,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Trae Young,WAS,G,Rebs+Asts,10.0,18494809,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Ja Morant,POR,G,Rebs+Asts,9.0,18494478,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Sidy Cissoko,POR,G,Pts+Rebs,9.0,18498159,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Kyshawn George,WAS,F,Rebs+Asts,8.5,18494823,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Anthony Davis,WAS,F-C,Two Pointers Made,8.5,18495032,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Robert Williams III,POR,C-F,Rebs+Asts,7.5,18494741,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Donovan Clingan,POR,C,FG Attempted,7.5,18494868,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Trae Young,WAS,G,Assists,7.5,18495215,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Deni Avdija,POR,F,Rebounds,7.5,18500323,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Alex Sarr,WAS,C,Rebs+Asts,7.0,18494760,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Toumani Camara,POR,F,Rebs+Asts,6.5,18494479,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Deni Avdija,POR,F,Assists,6.5,18494596,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+AJ Dybantsa,WAS,F,Rebounds,6.5,18494738,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Robert Williams III,POR,C-F,Rebounds,6.5,18494743,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+AJ Dybantsa,WAS,F,FG Made,6.5,18498906,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Ja Morant,POR,G,Assists,6.0,18494676,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Jayson Kent,POR,F,Points,5.5,18494711,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Robert Williams III,POR,C-F,Points,5.5,18494787,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Sidy Cissoko,POR,G,Points,5.5,18494811,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Scoot Henderson,POR,G,Rebs+Asts,5.5,18495349,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Toumani Camara,POR,F,Rebounds,4.5,18494625,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Kyshawn George,WAS,F,Rebounds,4.5,18494830,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Ja Morant,POR,G,3-PT Attempted,4.5,18494897,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Scoot Henderson,POR,G,Two Pointers Attempted,4.5,18494971,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Donovan Clingan,POR,C,Two Pointers Made,3.5,18494929,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Ja Morant,POR,G,Free Throws Attempted,3.5,18494932,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Toumani Camara,POR,F,Two Pointers Attempted,3.5,18494970,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Deni Avdija,POR,F,Turnovers,3.5,18495017,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Kyshawn George,WAS,F,Assists,3.5,18495216,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,POR
+AJ Dybantsa,WAS,F,Free Throws Made,3.5,18498908,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Jayson Kent,POR,F,Rebounds,2.5,18494695,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Donovan Clingan,POR,C,Blks+Stls,2.5,18494700,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Trae Young,WAS,G,Rebounds,2.5,18494804,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Kyshawn George,WAS,F,Free Throws Attempted,2.5,18494847,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Donovan Clingan,POR,C,Personal Fouls,2.5,18494873,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Alex Sarr,WAS,C,Personal Fouls,2.5,18494881,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Trae Young,WAS,G,Turnovers,2.5,18494890,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Sidy Cissoko,POR,G,Personal Fouls,2.5,18494906,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Anthony Davis,WAS,F-C,Personal Fouls,2.5,18494924,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Ja Morant,POR,G,Turnovers,2.5,18494958,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Anthony Davis,WAS,F-C,Assists,2.5,18498837,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Scoot Henderson,POR,G,Assists,2.5,18504422,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Donovan Clingan,POR,C,Blocked Shots,1.5,18494707,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Anthony Davis,WAS,F-C,Blocked Shots,1.5,18494742,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Scoot Henderson,POR,G,3-PT Made,1.5,18494798,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Toumani Camara,POR,F,Free Throws Attempted,1.5,18494896,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Sidy Cissoko,POR,G,Two Pointers Attempted,1.5,18494953,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Scoot Henderson,POR,G,Turnovers,1.5,18495019,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Alex Sarr,WAS,C,Assists,1.5,18497803,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Toumani Camara,POR,F,Blks+Stls,1.5,18501695,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Robert Williams III,POR,C-F,Blks+Stls,1.5,18503534,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Deni Avdija,POR,F,Blks+Stls,1.5,18503536,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Alex Sarr,WAS,C,Blocked Shots,1.5,18504483,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Donovan Clingan,POR,C,3-PT Made,0.5,18494702,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Sidy Cissoko,POR,G,Free Throws Attempted,0.5,18494853,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Sidy Cissoko,POR,G,Turnovers,0.5,18494920,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Jayson Kent,POR,F,Two Pointers Made,0.5,18495020,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Robert Williams III,POR,C-F,Turnovers,0.5,18495027,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Toumani Camara,POR,F,Blocked Shots,0.5,18503517,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Jayson Kent,POR,F,Steals,0.5,18503523,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Robert Williams III,POR,C-F,Steals,0.5,18503529,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+AJ Dybantsa,WAS,F,Blocked Shots,0.5,18503537,2026-12-26T13:00:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Anthony Davis,WAS,F-C,Fantasy Score,46.0,18505146,2026-12-26T13:10:00.000-05:00,standard,Fantasy Score,pre_game,False,POR
+Deni Avdija,POR,F,Fantasy Score,44.0,18505147,2026-12-26T13:10:00.000-05:00,standard,Fantasy Score,pre_game,False,WAS
+AJ Dybantsa,WAS,F,Fantasy Score,34.5,18505144,2026-12-26T13:10:00.000-05:00,standard,Fantasy Score,pre_game,False,POR
+Ja Morant,POR,G,Fantasy Score,34.5,18505149,2026-12-26T13:10:00.000-05:00,standard,Fantasy Score,pre_game,False,WAS
+Trae Young,WAS,G,Fantasy Score,33.5,18505159,2026-12-26T13:10:00.000-05:00,standard,Fantasy Score,pre_game,False,POR
+Donovan Clingan,POR,C,Fantasy Score,32.5,18505148,2026-12-26T13:10:00.000-05:00,standard,Fantasy Score,pre_game,False,WAS
+Kyshawn George,WAS,F,Fantasy Score,30.0,18505152,2026-12-26T13:10:00.000-05:00,standard,Fantasy Score,pre_game,False,POR
+Jrue Holiday,POR,G,Fantasy Score,25.5,18505150,2026-12-26T13:10:00.000-05:00,standard,Fantasy Score,pre_game,False,WAS
+Alex Sarr,WAS,C,Fantasy Score,24.5,18505145,2026-12-26T13:10:00.000-05:00,standard,Fantasy Score,pre_game,False,POR
+Toumani Camara,POR,F,Fantasy Score,24.5,18505155,2026-12-26T13:10:00.000-05:00,standard,Fantasy Score,pre_game,False,WAS
+Scoot Henderson,POR,G,Fantasy Score,22.0,18505153,2026-12-26T13:10:00.000-05:00,standard,Fantasy Score,pre_game,False,WAS
+AJ Dybantsa,WAS,F,FG Attempted,16.0,18500469,2026-12-26T13:10:00.000-05:00,standard,Single Stat,pre_game,False,POR
+AJ Dybantsa,WAS,F,Two Pointers Attempted,12.0,18500476,2026-12-26T13:10:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Toumani Camara,POR,F,FG Attempted,11.0,18500468,2026-12-26T13:10:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Ja Morant,POR,G,Two Pointers Attempted,10.0,18500475,2026-12-26T13:10:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Deni Avdija,POR,F,FG Made,8.0,18500462,2026-12-26T13:10:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Anthony Davis,WAS,F-C,Defensive Rebounds,8.0,18505331,2026-12-26T13:10:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Ja Morant,POR,G,FG Made,7.0,18500463,2026-12-26T13:10:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Toumani Camara,POR,F,3-PT Attempted,7.0,18500512,2026-12-26T13:10:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Trae Young,WAS,G,3-PT Attempted,7.0,18500514,2026-12-26T13:10:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Donovan Clingan,POR,C,Defensive Rebounds,7.0,18505328,2026-12-26T13:10:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Deni Avdija,POR,F,Defensive Rebounds,6.5,18505332,2026-12-26T13:10:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Kyshawn George,WAS,F,FG Made,6.0,18500465,2026-12-26T13:10:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Deni Avdija,POR,F,Two Pointers Made,6.0,18500473,2026-12-26T13:10:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Jrue Holiday,POR,G,3-PT Attempted,6.0,18500510,2026-12-26T13:10:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Kyshawn George,WAS,F,3-PT Attempted,6.0,18500513,2026-12-26T13:10:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Jrue Holiday,POR,G,FG Made,5.0,18500464,2026-12-26T13:10:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+AJ Dybantsa,WAS,F,Two Pointers Made,5.0,18500474,2026-12-26T13:10:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Scoot Henderson,POR,G,3-PT Attempted,5.0,18500511,2026-12-26T13:10:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+AJ Dybantsa,WAS,F,Defensive Rebounds,5.0,18505330,2026-12-26T13:10:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Anthony Davis,WAS,F-C,Free Throws Made,4.0,18500502,2026-12-26T13:10:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Donovan Clingan,POR,C,Offensive Rebounds,4.0,18505317,2026-12-26T13:10:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Robert Williams III,POR,C-F,Defensive Rebounds,4.0,18505329,2026-12-26T13:10:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Toumani Camara,POR,F,Defensive Rebounds,3.5,18505333,2026-12-26T13:10:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Ja Morant,POR,G,Free Throws Made,3.0,18500501,2026-12-26T13:10:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Anthony Davis,WAS,F-C,Offensive Rebounds,3.0,18505320,2026-12-26T13:10:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Robert Williams III,POR,C-F,Offensive Rebounds,2.5,18505318,2026-12-26T13:10:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+AJ Dybantsa,WAS,F,Dunks,1.5,18505301,2026-12-26T13:10:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Anthony Davis,WAS,F-C,Dunks,1.5,18505302,2026-12-26T13:10:00.000-05:00,standard,Single Stat,pre_game,False,POR
+AJ Dybantsa,WAS,F,Offensive Rebounds,1.5,18505319,2026-12-26T13:10:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Kyshawn George,WAS,F,Dunks,0.5,18505303,2026-12-26T13:10:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Jayson Kent,POR,F,Offensive Rebounds,0.5,18505322,2026-12-26T13:10:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Scoot Henderson,POR,G,Offensive Rebounds,0.5,18505323,2026-12-26T13:10:00.000-05:00,standard,Single Stat,pre_game,False,WAS
+Kyshawn George,WAS,F,Offensive Rebounds,0.5,18505325,2026-12-26T13:10:00.000-05:00,standard,Single Stat,pre_game,False,POR
+Brandon Miller,CHA,F,Pts+Rebs+Asts,31.5,18494267,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Naz Reid,CHA,C-F,Pts+Rebs+Asts,31.5,18494304,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Nickeil Alexander-Walker,ATL,G,Pts+Rebs+Asts,28.5,18494262,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Naz Reid,CHA,C-F,Pts+Rebs,27.5,18494178,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Brandon Miller,CHA,F,Pts+Rebs,27.5,18494286,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Nickeil Alexander-Walker,ATL,G,Pts+Asts,25.5,18494199,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Onyeka Okongwu,ATL,F-C,Pts+Rebs+Asts,25.5,18494324,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Brandon Miller,CHA,F,Pts+Asts,25.5,18494356,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Nickeil Alexander-Walker,ATL,G,Pts+Rebs,25.5,18494380,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Dyson Daniels,ATL,G,Pts+Rebs+Asts,24.5,18494296,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Onyeka Okongwu,ATL,F-C,Pts+Rebs,22.5,18494217,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Nickeil Alexander-Walker,ATL,G,Points,22.5,18494272,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Brandon Miller,CHA,F,Points,22.5,18494310,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Kingston Flemings,ATL,G,Pts+Rebs+Asts,22.5,18494371,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Naz Reid,CHA,C-F,Pts+Asts,21.5,18494386,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Grayson Allen,CHA,G,Pts+Rebs+Asts,20.5,18494319,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Kingston Flemings,ATL,G,Pts+Asts,18.5,18494198,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Corey Kispert,ATL,F,Pts+Rebs+Asts,18.5,18494242,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Dennis Schröder,CHA,G,Pts+Rebs+Asts,18.5,18494308,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Ryan Kalkbrenner,CHA,C,Pts+Rebs+Asts,18.5,18494316,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Naz Reid,CHA,C-F,Points,18.5,18494358,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Grayson Allen,CHA,G,Pts+Rebs,17.5,18494177,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Onyeka Okongwu,ATL,F-C,Pts+Asts,17.5,18494307,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Grayson Allen,CHA,G,Pts+Asts,17.5,18494332,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Luguentz Dort,ATL,G,Pts+Rebs+Asts,17.5,18494340,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Dyson Daniels,ATL,G,Pts+Rebs,17.5,18494353,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Naz Reid,CHA,C-F,FG Attempted,16.5,18493961,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Christian Anderson Jr.,CHA,G,Pts+Rebs+Asts,16.5,18494231,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Ryan Kalkbrenner,CHA,C,Pts+Rebs,16.5,18494266,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Corey Kispert,ATL,F,Pts+Rebs,16.5,18494347,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Dennis Schröder,CHA,G,Pts+Asts,15.5,18494318,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Kingston Flemings,ATL,G,Pts+Rebs,15.5,18494351,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Dyson Daniels,ATL,G,Pts+Asts,15.5,18494352,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Corey Kispert,ATL,F,Pts+Asts,15.5,18494373,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Onyeka Okongwu,ATL,F-C,Points,15.5,18494377,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Luguentz Dort,ATL,G,Pts+Rebs,15.5,18497584,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Grayson Allen,CHA,G,Points,14.5,18494202,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Dyson Daniels,ATL,G,Rebs+Asts,14.5,18494329,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Christian Anderson Jr.,CHA,G,Pts+Asts,13.5,18494207,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Corey Kispert,ATL,F,Points,13.5,18494264,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Dennis Schröder,CHA,G,Pts+Rebs,13.5,18494328,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Luguentz Dort,ATL,G,Pts+Asts,13.5,18494363,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Grant Williams,CHA,F,Pts+Rebs+Asts,12.5,18494225,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Naz Reid,CHA,C-F,Rebs+Asts,12.5,18494311,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Jock Landale,ATL,C,Pts+Rebs+Asts,12.5,18494312,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Christian Anderson Jr.,CHA,G,Pts+Rebs,12.5,18494365,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Jock Landale,ATL,C,Pts+Rebs,11.5,18494182,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Zuby Ejiofor,ATL,F,Pts+Rebs+Asts,11.5,18494218,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Luguentz Dort,ATL,G,Points,11.5,18494244,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Kingston Flemings,ATL,G,Points,11.5,18494246,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Grant Williams,CHA,F,Pts+Rebs,11.5,18494339,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Brandon Miller,CHA,F,Two Pointers Attempted,10.5,18493864,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Grayson Allen,CHA,G,FG Attempted,10.5,18493912,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Zuby Ejiofor,ATL,F,Pts+Rebs,10.5,18494288,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Ryan Kalkbrenner,CHA,C,Pts+Asts,10.5,18494331,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Dennis Schröder,CHA,G,Points,10.5,18494337,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Tidjane Salaün,CHA,F,Pts+Rebs+Asts,9.5,18494196,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Dyson Daniels,ATL,G,Points,9.5,18494226,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Christian Anderson Jr.,CHA,G,Points,9.5,18494277,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Ryan Kalkbrenner,CHA,C,Rebs+Asts,9.5,18494281,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Grant Williams,CHA,F,Pts+Asts,9.5,18497253,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Naz Reid,CHA,C-F,Rebounds,9.0,18496602,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Nickeil Alexander-Walker,ATL,G,Two Pointers Attempted,8.5,18493849,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Dyson Daniels,ATL,G,FG Attempted,8.5,18493947,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Dennis Schröder,CHA,G,FG Attempted,8.5,18493984,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Brandon Miller,CHA,F,Rebs+Asts,8.5,18494297,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Ryan Kalkbrenner,CHA,C,Points,8.5,18503410,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Dyson Daniels,ATL,G,Rebounds,8.0,18494369,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Grant Williams,CHA,F,Points,7.5,18494222,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Ryan Kalkbrenner,CHA,C,Rebounds,7.5,18494236,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Dennis Schröder,CHA,G,Rebs+Asts,7.5,18494238,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Corey Kispert,ATL,F,3-PT Attempted,6.5,18493759,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Dyson Daniels,ATL,G,Two Pointers Attempted,6.5,18493936,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Grant Williams,CHA,F,FG Attempted,6.5,18493940,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Naz Reid,CHA,C-F,3-PT Attempted,6.5,18493952,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Nickeil Alexander-Walker,ATL,G,Rebs+Asts,6.5,18494256,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Jock Landale,ATL,C,Points,6.5,18494287,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Grayson Allen,CHA,G,Rebs+Asts,6.5,18494317,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Christian Anderson Jr.,CHA,G,Rebs+Asts,6.5,18494323,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Zuby Ejiofor,ATL,F,Points,6.5,18494372,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Dyson Daniels,ATL,G,Assists,6.5,18496231,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Luguentz Dort,ATL,G,Rebs+Asts,6.0,18494387,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Kingston Flemings,ATL,G,Assists,6.0,18496335,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Onyeka Okongwu,ATL,F-C,FG Made,5.5,18493854,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Jock Landale,ATL,C,FG Attempted,5.5,18493897,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Luguentz Dort,ATL,G,3-PT Attempted,5.5,18493919,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Corey Kispert,ATL,F,Rebs+Asts,5.5,18494219,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Zuby Ejiofor,ATL,F,Rebs+Asts,5.5,18494271,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Jock Landale,ATL,C,Rebs+Asts,5.5,18494273,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Tidjane Salaün,CHA,F,Points,5.5,18494385,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Brandon Miller,CHA,F,Rebounds,5.0,18494184,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Nickeil Alexander-Walker,ATL,G,Free Throws Attempted,4.5,18493800,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Jock Landale,ATL,C,Rebounds,4.5,18494343,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Kingston Flemings,ATL,G,FG Made,4.5,18499866,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Christian Anderson Jr.,CHA,G,Two Pointers Attempted,3.5,18493824,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Corey Kispert,ATL,F,Two Pointers Attempted,3.5,18493853,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Dyson Daniels,ATL,G,Two Pointers Made,3.5,18493861,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Christian Anderson Jr.,CHA,G,FG Made,3.5,18493932,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Dennis Schröder,CHA,G,FG Made,3.5,18493958,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Grant Williams,CHA,F,Rebounds,3.5,18494176,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Tidjane Salaün,CHA,F,Rebounds,3.5,18494229,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Zuby Ejiofor,ATL,F,Rebounds,3.5,18494240,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Brandon Miller,CHA,F,Assists,3.5,18496595,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Kingston Flemings,ATL,G,Rebounds,3.5,18496615,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Naz Reid,CHA,C-F,Personal Fouls,2.5,18493798,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Dennis Schröder,CHA,G,Turnovers,2.5,18493817,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Luguentz Dort,ATL,G,Personal Fouls,2.5,18493975,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Christian Anderson Jr.,CHA,G,Rebounds,2.5,18494195,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Ryan Kalkbrenner,CHA,C,Blks+Stls,2.5,18494212,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Grayson Allen,CHA,G,3-PT Made,2.5,18494260,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Sion James,CHA,G,Rebounds,2.5,18494333,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Onyeka Okongwu,ATL,F-C,Assists,2.5,18496289,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Dennis Schröder,CHA,G,Two Pointers Made,2.5,18498909,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Dyson Daniels,ATL,G,Steals,2.5,18503470,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Tidjane Salaün,CHA,F,Personal Fouls,1.5,18493793,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Ryan Kalkbrenner,CHA,C,Blocked Shots,1.5,18493814,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Zuby Ejiofor,ATL,F,Personal Fouls,1.5,18493829,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Onyeka Okongwu,ATL,F-C,Free Throws Made,1.5,18493869,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Luguentz Dort,ATL,G,Blks+Stls,1.5,18493874,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Christian Anderson Jr.,CHA,G,Two Pointers Made,1.5,18493892,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Corey Kispert,ATL,F,Free Throws Made,1.5,18493929,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Sion James,CHA,G,Personal Fouls,1.5,18493979,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Christian Anderson Jr.,CHA,G,3-PT Made,1.5,18494284,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Grant Williams,CHA,F,3-PT Made,1.5,18494345,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Ryan Kalkbrenner,CHA,C,Free Throws Attempted,1.5,18497345,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Kingston Flemings,ATL,G,Blks+Stls,1.5,18503640,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Jock Landale,ATL,C,Free Throws Attempted,0.5,18493774,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Christian Anderson Jr.,CHA,G,Free Throws Attempted,0.5,18493788,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Grant Williams,CHA,F,Free Throws Attempted,0.5,18493808,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Zuby Ejiofor,ATL,F,Turnovers,0.5,18493843,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Zuby Ejiofor,ATL,F,3-PT Made,0.5,18494234,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Sion James,CHA,G,3-PT Made,0.5,18494250,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Jock Landale,ATL,C,3-PT Made,0.5,18494342,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Jock Landale,ATL,C,Turnovers,0.5,18495336,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Corey Kispert,ATL,F,Steals,0.5,18503649,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Tidjane Salaün,CHA,F,Turnovers,0.5,18503660,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Tidjane Salaün,CHA,F,Steals,0.5,18503667,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Grant Williams,CHA,F,Steals,0.5,18503675,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Sion James,CHA,G,Turnovers,0.5,18503677,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Brandon Miller,CHA,F,Blocked Shots,0.5,18503682,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Nickeil Alexander-Walker,ATL,G,Blocked Shots,0.5,18503685,2026-12-26T15:30:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Dyson Daniels,ATL,G,Fantasy Score,38.0,18505386,2026-12-26T15:40:00.000-05:00,standard,Fantasy Score,pre_game,False,CHA
+Naz Reid,CHA,C-F,Fantasy Score,36.5,18505390,2026-12-26T15:40:00.000-05:00,standard,Fantasy Score,pre_game,False,ATL
+Brandon Miller,CHA,F,Fantasy Score,35.5,18505384,2026-12-26T15:40:00.000-05:00,standard,Fantasy Score,pre_game,False,ATL
+Nickeil Alexander-Walker,ATL,G,Fantasy Score,34.0,18505391,2026-12-26T15:40:00.000-05:00,standard,Fantasy Score,pre_game,False,CHA
+Onyeka Okongwu,ATL,F-C,Fantasy Score,31.0,18505392,2026-12-26T15:40:00.000-05:00,standard,Fantasy Score,pre_game,False,CHA
+Kingston Flemings,ATL,G,Fantasy Score,27.5,18505388,2026-12-26T15:40:00.000-05:00,standard,Fantasy Score,pre_game,False,CHA
+Grayson Allen,CHA,G,Fantasy Score,27.0,18505387,2026-12-26T15:40:00.000-05:00,standard,Fantasy Score,pre_game,False,ATL
+Ryan Kalkbrenner,CHA,C,Fantasy Score,26.0,18505394,2026-12-26T15:40:00.000-05:00,standard,Fantasy Score,pre_game,False,ATL
+Luguentz Dort,ATL,G,Fantasy Score,22.5,18505389,2026-12-26T15:40:00.000-05:00,standard,Fantasy Score,pre_game,False,CHA
+Corey Kispert,ATL,F,Fantasy Score,21.5,18505385,2026-12-26T15:40:00.000-05:00,standard,Fantasy Score,pre_game,False,CHA
+Nickeil Alexander-Walker,ATL,G,FG Attempted,17.0,18500787,2026-12-26T15:40:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Kingston Flemings,ATL,G,FG Attempted,11.0,18500785,2026-12-26T15:40:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Corey Kispert,ATL,F,FG Attempted,10.0,18500784,2026-12-26T15:40:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Luguentz Dort,ATL,G,FG Attempted,10.0,18500786,2026-12-26T15:40:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Naz Reid,CHA,C-F,Two Pointers Attempted,10.0,18500791,2026-12-26T15:40:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Brandon Miller,CHA,F,FG Made,8.0,18500770,2026-12-26T15:40:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Nickeil Alexander-Walker,ATL,G,3-PT Attempted,8.0,18500850,2026-12-26T15:40:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Brandon Miller,CHA,F,3-PT Attempted,8.0,18500852,2026-12-26T15:40:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Nickeil Alexander-Walker,ATL,G,FG Made,7.0,18500769,2026-12-26T15:40:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Grayson Allen,CHA,G,3-PT Attempted,7.0,18500853,2026-12-26T15:40:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Onyeka Okongwu,ATL,F-C,3-PT Attempted,6.0,18500851,2026-12-26T15:40:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Brandon Miller,CHA,F,Two Pointers Made,5.0,18500788,2026-12-26T15:40:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Naz Reid,CHA,C-F,Two Pointers Made,5.0,18500789,2026-12-26T15:40:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Nickeil Alexander-Walker,ATL,G,Free Throws Made,4.0,18500792,2026-12-26T15:40:00.000-05:00,standard,Single Stat,pre_game,False,CHA
+Brandon Miller,CHA,F,Free Throws Attempted,4.0,18500793,2026-12-26T15:40:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Naz Reid,CHA,C-F,Free Throws Attempted,3.0,18500794,2026-12-26T15:40:00.000-05:00,standard,Single Stat,pre_game,False,ATL
+Keyonte George,UTA,G,Pts+Rebs+Asts,31.5,18497022,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,IND
+Pascal Siakam,IND,F,Pts+Rebs+Asts,31.5,18497079,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+Pascal Siakam,IND,F,Pts+Rebs,28.5,18496990,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+Lauri Markkanen,UTA,F-C,Pts+Rebs+Asts,27.5,18497056,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,IND
+Keyonte George,UTA,G,Pts+Asts,27.5,18497084,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,IND
+Ivica Zubac,IND,C,Pts+Rebs+Asts,26.5,18497005,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+Pascal Siakam,IND,F,Pts+Asts,26.5,18497069,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+Lauri Markkanen,UTA,F-C,Pts+Rebs,25.5,18496947,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,IND
+Andrew Nembhard,IND,G-F,Pts+Rebs+Asts,25.5,18497089,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+Keyonte George,UTA,G,Pts+Rebs,23.5,18496971,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,IND
+Ivica Zubac,IND,C,Pts+Rebs,23.5,18497082,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+Andrew Nembhard,IND,G-F,Pts+Asts,22.5,18496992,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+Pascal Siakam,IND,F,Points,22.5,18496994,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+Aaron Nesmith,IND,G-F,Pts+Rebs+Asts,21.5,18497009,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+Ace Bailey,UTA,F,Pts+Rebs+Asts,21.5,18497019,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,IND
+Lauri Markkanen,UTA,F-C,Pts+Asts,21.5,18497032,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,IND
+Lauri Markkanen,UTA,F-C,Points,19.5,18496977,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,IND
+Keyonte George,UTA,G,Points,19.5,18496984,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,IND
+Aaron Nesmith,IND,G-F,Pts+Rebs,19.5,18496989,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+Jaren Jackson Jr.,UTA,F-C,Pts+Rebs+Asts,19.5,18497012,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,IND
+Brice Sensabaugh,UTA,F,Pts+Rebs+Asts,19.5,18497034,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,IND
+Ace Bailey,UTA,F,Pts+Rebs,19.5,18497062,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,IND
+Jaren Jackson Jr.,UTA,F-C,Pts+Rebs,18.5,18496943,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,IND
+Aaron Nesmith,IND,G-F,Pts+Asts,17.5,18496973,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+Andrew Nembhard,IND,G-F,Pts+Rebs,17.5,18497004,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+Obi Toppin,IND,F,Pts+Rebs+Asts,17.5,18497036,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+Kelly Oubre Jr.,IND,F-G,Pts+Rebs+Asts,17.5,18497040,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+Brice Sensabaugh,UTA,F,Pts+Rebs,17.5,18497066,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,IND
+Kelly Oubre Jr.,IND,F-G,Pts+Rebs,16.5,18496945,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+Ace Bailey,UTA,F,Pts+Asts,16.5,18504459,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,IND
+Obi Toppin,IND,F,Pts+Rebs,15.5,18496949,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+Jaren Jackson Jr.,UTA,F-C,Pts+Asts,15.5,18496981,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,IND
+Brice Sensabaugh,UTA,F,Pts+Asts,15.5,18497018,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,IND
+Aaron Nesmith,IND,G-F,Points,15.5,18497052,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+Ivica Zubac,IND,C,Pts+Asts,15.5,18497086,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+T.J. McConnell,IND,G,Pts+Rebs+Asts,15.5,18500244,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+Ace Bailey,UTA,F,Points,14.5,18496967,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,IND
+Andrew Nembhard,IND,G-F,Points,14.5,18496969,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+Kelly Oubre Jr.,IND,F-G,Pts+Asts,13.5,18497027,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+Ivica Zubac,IND,C,Points,13.5,18497051,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+Brice Sensabaugh,UTA,F,Points,13.5,18497055,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,IND
+Jaren Jackson Jr.,UTA,F-C,Points,13.5,18497076,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,IND
+Obi Toppin,IND,F,Pts+Asts,13.5,18497081,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+T.J. McConnell,IND,G,Pts+Asts,13.5,18500246,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+Kelly Oubre Jr.,IND,F-G,Points,12.5,18496985,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+Ivica Zubac,IND,C,Rebs+Asts,12.5,18497068,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+Obi Toppin,IND,F,Points,11.5,18497024,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+Keyonte George,UTA,G,Rebs+Asts,11.5,18497064,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,IND
+Ivica Zubac,IND,C,Rebounds,10.5,18496940,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+Andrew Nembhard,IND,G-F,Rebs+Asts,10.5,18497085,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+T.J. McConnell,IND,G,Pts+Rebs,10.5,18500242,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+Pascal Siakam,IND,F,Rebs+Asts,9.0,18496997,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+T.J. McConnell,IND,G,Points,8.5,18500250,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+Lauri Markkanen,UTA,F-C,Rebs+Asts,8.0,18497074,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,IND
+Andrew Nembhard,IND,G-F,Assists,8.0,18501437,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+T.J. McConnell,IND,G,Rebs+Asts,7.5,18500249,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+Keyonte George,UTA,G,Assists,7.5,18501823,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,IND
+Ace Bailey,UTA,F,Rebs+Asts,6.5,18496952,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,IND
+Lauri Markkanen,UTA,F-C,Rebounds,6.5,18496975,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,IND
+Aaron Nesmith,IND,G-F,Rebs+Asts,6.5,18501319,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+Brice Sensabaugh,UTA,F,Rebs+Asts,6.0,18497073,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,IND
+Obi Toppin,IND,F,Rebs+Asts,5.5,18496957,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+Pascal Siakam,IND,F,Rebounds,5.5,18496982,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+Jaren Jackson Jr.,UTA,F-C,Rebs+Asts,5.5,18497030,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,IND
+Lauri Markkanen,UTA,F-C,3-PT Made,3.0,18497067,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,IND
+Jalen Slawson,IND,F,Rebounds,2.5,18496941,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+Andrew Nembhard,IND,G-F,Rebounds,2.5,18497063,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+Aaron Nesmith,IND,G-F,3-PT Made,2.0,18497254,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+Brice Sensabaugh,UTA,F,Turnovers,1.5,18496702,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,IND
+Jaren Jackson Jr.,UTA,F-C,Turnovers,1.5,18496708,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,IND
+Lauri Markkanen,UTA,F-C,Turnovers,1.5,18496725,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,IND
+Ace Bailey,UTA,F,Turnovers,1.5,18496728,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,IND
+Obi Toppin,IND,F,3-PT Made,1.5,18497083,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+Lauri Markkanen,UTA,F-C,Assists,1.5,18503073,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,IND
+Jalen Slawson,IND,F,Steals,0.5,18498039,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+Ivica Zubac,IND,C,Steals,0.5,18503870,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+Obi Toppin,IND,F,Steals,0.5,18503879,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+Jalen Slawson,IND,F,Blocked Shots,0.5,18503896,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+Ivica Zubac,IND,C,Blocked Shots,0.5,18504731,2026-12-26T17:00:00.000-05:00,standard,Single Stat,pre_game,False,UTA
+Pascal Siakam,IND,F,Fantasy Score,38.0,18505664,2026-12-26T17:10:00.000-05:00,standard,Fantasy Score,pre_game,False,UTA
+Keyonte George,UTA,G,Fantasy Score,36.0,18505651,2026-12-26T17:10:00.000-05:00,standard,Fantasy Score,pre_game,False,IND
+Lauri Markkanen,UTA,F-C,Fantasy Score,33.0,18505657,2026-12-26T17:10:00.000-05:00,standard,Fantasy Score,pre_game,False,IND
+Andrew Nembhard,IND,G-F,Fantasy Score,30.5,18505637,2026-12-26T17:10:00.000-05:00,standard,Fantasy Score,pre_game,False,UTA
+Ace Bailey,UTA,F,Fantasy Score,26.5,18505631,2026-12-26T17:10:00.000-05:00,standard,Fantasy Score,pre_game,False,IND
+Jaren Jackson Jr.,UTA,F-C,Fantasy Score,26.5,18505649,2026-12-26T17:10:00.000-05:00,standard,Fantasy Score,pre_game,False,IND
+Aaron Nesmith,IND,G-F,Fantasy Score,25.5,18505627,2026-12-26T17:10:00.000-05:00,standard,Fantasy Score,pre_game,False,UTA
+Brice Sensabaugh,UTA,F,Fantasy Score,23.0,18505644,2026-12-26T17:10:00.000-05:00,standard,Fantasy Score,pre_game,False,IND
+Julius Randle,BKN,F-C,Pts+Rebs+Asts,33.5,18495947,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,NOP
+Zion Williamson,NOP,F,Pts+Rebs+Asts,30.5,18495864,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Julius Randle,BKN,F-C,Pts+Rebs,29.5,18495975,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,NOP
+Michael Porter Jr.,NOP,F,Pts+Rebs+Asts,28.5,18495967,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Zion Williamson,NOP,F,Pts+Rebs,27.5,18495965,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Julius Randle,BKN,F-C,Pts+Asts,26.5,18495941,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,NOP
+Michael Porter Jr.,NOP,F,Pts+Rebs,25.5,18495806,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Zion Williamson,NOP,F,Pts+Asts,25.5,18495843,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Mikel Brown Jr.,BKN,G,Pts+Rebs+Asts,25.5,18495847,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,NOP
+Jalen Green,NOP,G,Pts+Rebs+Asts,25.5,18495862,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Trey Murphy III,BKN,F,Pts+Rebs+Asts,25.5,18495866,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,NOP
+Jeremiah Fears,NOP,G,Pts+Rebs+Asts,25.5,18495948,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Trey Murphy III,BKN,F,Pts+Rebs,22.5,18495807,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,NOP
+Day'Ron Sharpe,BKN,C,Pts+Rebs+Asts,22.5,18495822,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,NOP
+Zion Williamson,NOP,F,Points,22.5,18495858,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Mikel Brown Jr.,BKN,G,Pts+Asts,22.5,18495912,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,NOP
+Mikel Brown Jr.,BKN,G,Pts+Rebs,21.5,18495916,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,NOP
+Julius Randle,BKN,F-C,Points,21.5,18495923,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,NOP
+Jalen Green,NOP,G,Pts+Rebs,20.5,18495841,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Jeremiah Fears,NOP,G,Pts+Asts,20.5,18495946,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Jalen Green,NOP,G,Pts+Asts,20.5,18495972,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Trey Murphy III,BKN,F,Pts+Asts,19.5,18495929,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,NOP
+Derik Queen,NOP,C,Pts+Rebs+Asts,19.5,18495939,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Jeremiah Fears,NOP,G,Pts+Rebs,19.5,18495962,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Michael Porter Jr.,NOP,F,Pts+Asts,18.5,18495844,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Mikel Brown Jr.,BKN,G,Points,18.5,18495891,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,NOP
+Day'Ron Sharpe,BKN,C,Pts+Rebs,18.5,18495919,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,NOP
+Michael Porter Jr.,NOP,F,Points,18.5,18495928,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Trey Murphy III,BKN,F,Points,17.5,18495824,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,NOP
+Derik Queen,NOP,C,Pts+Rebs,17.5,18495849,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Saddiq Bey,NOP,F,Pts+Rebs+Asts,16.5,18495846,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Egor Dëmin,BKN,G,Pts+Rebs+Asts,16.5,18495855,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,NOP
+Jalen Green,NOP,G,Points,16.5,18495978,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Jeremiah Fears,NOP,G,Points,14.5,18495823,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Danny Wolf,BKN,F,Pts+Rebs+Asts,14.5,18495897,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,NOP
+Saddiq Bey,NOP,F,Pts+Rebs,14.5,18495944,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Egor Dëmin,BKN,G,Pts+Rebs,13.5,18495809,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,NOP
+Day'Ron Sharpe,BKN,C,Pts+Asts,13.5,18495874,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,NOP
+Egor Dëmin,BKN,G,Pts+Asts,13.5,18495966,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,NOP
+Danny Wolf,BKN,F,Pts+Rebs,13.5,18500372,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,NOP
+Saddiq Bey,NOP,F,Pts+Asts,12.5,18495865,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Yves Missi,NOP,C,Pts+Rebs+Asts,12.5,18495904,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Day'Ron Sharpe,BKN,C,Rebs+Asts,12.5,18495945,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,NOP
+Derik Queen,NOP,C,Pts+Asts,12.5,18495973,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Yves Missi,NOP,C,Pts+Rebs,11.5,18495926,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Julius Randle,BKN,F-C,Rebs+Asts,11.5,18495964,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,NOP
+Derik Queen,NOP,C,Points,10.5,18495819,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Saddiq Bey,NOP,F,Points,10.5,18495879,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Egor Dëmin,BKN,G,Points,10.5,18495956,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,NOP
+Jeremiah Fears,NOP,G,Rebs+Asts,10.0,18497272,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Danny Wolf,BKN,F,Pts+Asts,9.5,18495953,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,NOP
+Day'Ron Sharpe,BKN,C,Points,9.5,18495957,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,NOP
+Day'Ron Sharpe,BKN,C,Rebounds,9.0,18499839,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,NOP
+Zion Williamson,NOP,F,Rebs+Asts,8.5,18495826,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Michael Porter Jr.,NOP,F,Rebs+Asts,8.5,18495952,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Derik Queen,NOP,C,Rebs+Asts,8.5,18505368,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Danny Wolf,BKN,F,Rebs+Asts,7.5,18495885,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,NOP
+Mikel Brown Jr.,BKN,G,Rebs+Asts,7.5,18495898,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,NOP
+Trey Murphy III,BKN,F,Rebs+Asts,7.5,18495911,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,NOP
+Yves Missi,NOP,C,Rebs+Asts,7.5,18495925,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Julius Randle,BKN,F-C,Rebounds,7.0,18495968,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,NOP
+Yves Missi,NOP,C,Rebounds,6.5,18495892,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Michael Porter Jr.,NOP,F,Rebounds,6.5,18495914,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Derik Queen,NOP,C,Rebounds,6.5,18504024,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Yves Missi,NOP,C,Points,5.5,18495924,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Danny Wolf,BKN,F,Rebounds,5.5,18499824,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,NOP
+Zion Williamson,NOP,F,Rebounds,5.5,18504194,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Jeremiah Fears,NOP,G,Assists,5.5,18504932,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Jeremiah Fears,NOP,G,Rebounds,4.5,18495921,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Mikel Brown Jr.,BKN,G,Assists,4.5,18499486,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,NOP
+Jalen Green,NOP,G,Rebounds,4.0,18495877,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Jalen Green,NOP,G,Assists,4.0,18499505,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Saddiq Bey,NOP,F,Rebounds,3.5,18499625,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Day'Ron Sharpe,BKN,C,Assists,3.5,18499872,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,NOP
+Day'Ron Sharpe,BKN,C,Blks+Stls,2.5,18495707,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,NOP
+Egor Dëmin,BKN,G,Assists,2.5,18499443,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,NOP
+Trey Murphy III,BKN,F,Assists,2.5,18499510,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,NOP
+Mikel Brown Jr.,BKN,G,Turnovers,2.5,18504114,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,NOP
+Derik Queen,NOP,C,Turnovers,1.5,18495740,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Saddiq Bey,NOP,F,3-PT Made,1.5,18495827,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Julius Randle,BKN,F-C,3-PT Made,1.5,18497583,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,NOP
+Saddiq Bey,NOP,F,Assists,1.5,18499936,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Jalen Green,NOP,G,Blks+Stls,1.5,18504066,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Yves Missi,NOP,C,Blks+Stls,1.5,18504074,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Yves Missi,NOP,C,Turnovers,0.5,18495657,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,BKN
+Trey Murphy III,BKN,F,Blocked Shots,0.5,18499862,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,NOP
+Danny Wolf,BKN,F,Blocked Shots,0.5,18504105,2026-12-26T18:00:00.000-05:00,standard,Single Stat,pre_game,False,NOP
+Julius Randle,BKN,F-C,Fantasy Score,37.0,18505418,2026-12-26T18:10:00.000-05:00,standard,Fantasy Score,pre_game,False,NOP
+Zion Williamson,NOP,F,Fantasy Score,37.0,18505458,2026-12-26T18:10:00.000-05:00,standard,Fantasy Score,pre_game,False,BKN
+Michael Porter Jr.,NOP,F,Fantasy Score,33.5,18505424,2026-12-26T18:10:00.000-05:00,standard,Fantasy Score,pre_game,False,BKN
+Jeremiah Fears,NOP,G,Fantasy Score,31.5,18505411,2026-12-26T18:10:00.000-05:00,standard,Fantasy Score,pre_game,False,BKN
+Day'Ron Sharpe,BKN,C,Fantasy Score,31.0,18505397,2026-12-26T18:10:00.000-05:00,standard,Fantasy Score,pre_game,False,NOP
+Trey Murphy III,BKN,F,Fantasy Score,31.0,18505444,2026-12-26T18:10:00.000-05:00,standard,Fantasy Score,pre_game,False,NOP
+Jalen Green,NOP,G,Fantasy Score,30.5,18505406,2026-12-26T18:10:00.000-05:00,standard,Fantasy Score,pre_game,False,BKN
+Mikel Brown Jr.,BKN,G,Fantasy Score,29.5,18505432,2026-12-26T18:10:00.000-05:00,standard,Fantasy Score,pre_game,False,NOP
+Derik Queen,NOP,C,Fantasy Score,26.5,18505400,2026-12-26T18:10:00.000-05:00,standard,Fantasy Score,pre_game,False,BKN
+Egor Dëmin,BKN,G,Fantasy Score,20.0,18505404,2026-12-26T18:10:00.000-05:00,standard,Fantasy Score,pre_game,False,NOP
+Saddiq Bey,NOP,F,Fantasy Score,19.5,18505442,2026-12-26T18:10:00.000-05:00,standard,Fantasy Score,pre_game,False,BKN
+Yves Missi,NOP,C,Fantasy Score,19.0,18505454,2026-12-26T18:10:00.000-05:00,standard,Fantasy Score,pre_game,False,BKN
+RJ Barrett,TOR,F-G,Pts+Rebs+Asts,28.5,18492803,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Immanuel Quickley,TOR,G,Pts+Rebs+Asts,28.5,18492906,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Jalen Suggs,ORL,G,Pts+Rebs+Asts,27.5,18492845,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,TOR
+Desmond Bane,ORL,G,Pts+Rebs+Asts,26.5,18492817,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,TOR
+Immanuel Quickley,TOR,G,Pts+Asts,25.5,18492777,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+RJ Barrett,TOR,F-G,Pts+Rebs,24.5,18492771,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Desmond Bane,ORL,G,Pts+Rebs,23.5,18492781,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,TOR
+Immanuel Quickley,TOR,G,Pts+Rebs,22.5,18492746,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Desmond Bane,ORL,G,Pts+Asts,22.5,18492751,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,TOR
+Jalen Suggs,ORL,G,Pts+Rebs,22.5,18492754,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,TOR
+Jalen Suggs,ORL,G,Pts+Asts,22.5,18492881,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,TOR
+RJ Barrett,TOR,F-G,Pts+Asts,22.5,18492934,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Wendell Carter Jr.,ORL,C-F,Pts+Rebs+Asts,22.5,18492943,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,TOR
+Anthony Black,ORL,G,Pts+Rebs+Asts,21.5,18492749,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,TOR
+Collin Murray-Boyles,TOR,F,Pts+Rebs+Asts,21.5,18500304,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Nikola Vučević,ORL,C,Pts+Rebs+Asts,20.5,18492833,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,TOR
+Jakob Poeltl,TOR,C,Pts+Rebs+Asts,20.5,18492891,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Wendell Carter Jr.,ORL,C-F,Pts+Rebs,19.5,18492744,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,TOR
+Desmond Bane,ORL,G,Points,19.5,18492843,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,TOR
+RJ Barrett,TOR,F-G,Points,19.5,18492888,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Collin Murray-Boyles,TOR,F,Pts+Rebs,19.5,18500313,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Jakob Poeltl,TOR,C,Pts+Rebs,18.5,18492794,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Immanuel Quickley,TOR,G,Points,18.5,18492877,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Tristan da Silva,ORL,F,Pts+Rebs+Asts,18.5,18492880,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,TOR
+Anthony Black,ORL,G,Pts+Rebs,17.5,18492743,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,TOR
+Jamal Shead,TOR,G,Pts+Rebs+Asts,17.5,18492748,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Nikola Vučević,ORL,C,Pts+Rebs,17.5,18492851,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,TOR
+Tristan da Silva,ORL,F,Pts+Rebs,17.5,18492915,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,TOR
+Anthony Black,ORL,G,Pts+Asts,16.5,18492761,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,TOR
+Jalen Suggs,ORL,G,Points,16.5,18492870,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,TOR
+Kevin Porter Jr.,ORL,G-F,Pts+Rebs+Asts,16.5,18492897,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,TOR
+Ja'Kobe Walter,TOR,G,Pts+Rebs+Asts,15.5,18492826,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Allen Graves,TOR,F,Pts+Rebs+Asts,15.5,18492931,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Collin Murray-Boyles,TOR,F,Pts+Asts,15.5,18500312,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Tristan da Silva,ORL,F,Pts+Asts,14.5,18492765,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,TOR
+Jamal Shead,TOR,G,Pts+Asts,14.5,18492812,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Ja'Kobe Walter,TOR,G,Pts+Rebs,13.5,18492791,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Allen Graves,TOR,F,Pts+Rebs,13.5,18492793,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Wendell Carter Jr.,ORL,C-F,Pts+Asts,13.5,18492847,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,TOR
+Kevin Porter Jr.,ORL,G-F,Pts+Rebs,13.5,18492876,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,TOR
+Kevin Porter Jr.,ORL,G-F,Pts+Asts,12.5,18492755,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,TOR
+Nikola Vučević,ORL,C,Pts+Asts,12.5,18492810,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,TOR
+Ja'Kobe Walter,TOR,G,Pts+Asts,12.5,18492837,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Jamison Battle,TOR,F,Pts+Rebs+Asts,12.5,18492863,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Anthony Black,ORL,G,Points,12.5,18492914,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,TOR
+Collin Murray-Boyles,TOR,F,Points,12.5,18500305,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Tristan da Silva,ORL,F,Points,12.5,18501836,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,TOR
+Jamison Battle,TOR,F,Pts+Rebs,11.5,18492747,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Jamal Shead,TOR,G,Pts+Rebs,11.5,18492774,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Wendell Carter Jr.,ORL,C-F,Points,11.5,18492824,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,TOR
+Jakob Poeltl,TOR,C,Points,11.5,18492910,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Nikola Vučević,ORL,C,Points,10.5,18492821,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,TOR
+Ja'Kobe Walter,TOR,G,Points,10.5,18492895,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Kevin Porter Jr.,ORL,G-F,Points,10.5,18492916,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,TOR
+Jalen Suggs,ORL,G,Rebs+Asts,10.5,18492937,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,TOR
+Wendell Carter Jr.,ORL,C-F,Rebs+Asts,10.5,18492940,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,TOR
+Nikola Vučević,ORL,C,Rebs+Asts,9.5,18492766,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,TOR
+Allen Graves,TOR,F,Pts+Asts,9.5,18492856,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Immanuel Quickley,TOR,G,Rebs+Asts,9.5,18492899,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Jamison Battle,TOR,F,Pts+Asts,9.5,18493071,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+RJ Barrett,TOR,F-G,Rebs+Asts,9.0,18500276,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Allen Graves,TOR,F,Points,8.5,18492757,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Anthony Black,ORL,G,Rebs+Asts,8.5,18492758,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,TOR
+Jakob Poeltl,TOR,C,Rebs+Asts,8.5,18492815,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Jamison Battle,TOR,F,Points,8.5,18492822,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Jamal Shead,TOR,G,Points,8.5,18492923,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Collin Murray-Boyles,TOR,F,Rebs+Asts,8.5,18500301,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Jamal Shead,TOR,G,Rebs+Asts,8.0,18492800,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Allen Graves,TOR,F,Rebs+Asts,7.5,18492797,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Nikola Vučević,ORL,C,Rebounds,7.5,18492818,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,TOR
+Desmond Bane,ORL,G,Rebs+Asts,6.5,18492932,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,TOR
+Collin Murray-Boyles,TOR,F,Rebounds,6.5,18500296,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Ja'Kobe Walter,TOR,G,Rebs+Asts,5.5,18492862,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Tristan da Silva,ORL,F,Rebs+Asts,5.5,18492944,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,TOR
+RJ Barrett,TOR,F-G,Rebounds,5.5,18493993,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Jamal Shead,TOR,G,Assists,5.5,18500921,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Jamison Battle,TOR,F,Rebounds,3.5,18492776,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Ja'Kobe Walter,TOR,G,Rebounds,3.5,18492832,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Desmond Bane,ORL,G,Rebounds,3.5,18492841,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,TOR
+Immanuel Quickley,TOR,G,Rebounds,3.5,18493998,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+RJ Barrett,TOR,F-G,Assists,3.5,18500920,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Tristan da Silva,ORL,F,3-PT Made,2.5,18492787,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,TOR
+Collin Murray-Boyles,TOR,F,Blks+Stls,2.5,18500311,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Kevin Porter Jr.,ORL,G-F,Assists,2.5,18500933,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,TOR
+Jamison Battle,TOR,F,3-PT Made,1.5,18492813,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+RJ Barrett,TOR,F-G,3-PT Made,1.5,18492935,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Desmond Bane,ORL,G,Blks+Stls,1.5,18494008,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,TOR
+Wendell Carter Jr.,ORL,C-F,Blks+Stls,1.5,18494095,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,TOR
+Collin Murray-Boyles,TOR,F,Turnovers,1.5,18504237,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Jamal Shead,TOR,G,Blks+Stls,1.5,18504242,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Kevin Porter Jr.,ORL,G-F,3-PT Made,0.5,18492799,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,TOR
+Jamison Battle,TOR,F,Turnovers,0.5,18494024,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,ORL
+Desmond Bane,ORL,G,Blocked Shots,0.5,18494105,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,TOR
+Wendell Carter Jr.,ORL,C-F,3-PT Made,0.5,18500275,2026-12-26T19:00:00.000-05:00,standard,Single Stat,pre_game,False,TOR
+Immanuel Quickley,TOR,G,Fantasy Score,33.5,18505589,2026-12-26T19:10:00.000-05:00,standard,Fantasy Score,pre_game,False,ORL
+RJ Barrett,TOR,F-G,Fantasy Score,33.0,18505618,2026-12-26T19:10:00.000-05:00,standard,Fantasy Score,pre_game,False,ORL
+Jalen Suggs,ORL,G,Fantasy Score,32.5,18505598,2026-12-26T19:10:00.000-05:00,standard,Fantasy Score,pre_game,False,TOR
+Desmond Bane,ORL,G,Fantasy Score,31.0,18505587,2026-12-26T19:10:00.000-05:00,standard,Fantasy Score,pre_game,False,TOR
+Jakob Poeltl,TOR,C,Fantasy Score,26.0,18505593,2026-12-26T19:10:00.000-05:00,standard,Fantasy Score,pre_game,False,ORL
+Tristan da Silva,ORL,F,Fantasy Score,23.0,18505622,2026-12-26T19:10:00.000-05:00,standard,Fantasy Score,pre_game,False,TOR
+Jamal Shead,TOR,G,Fantasy Score,22.0,18505607,2026-12-26T19:10:00.000-05:00,standard,Fantasy Score,pre_game,False,ORL
+Kevin Porter Jr.,ORL,G-F,Fantasy Score,20.5,18505612,2026-12-26T19:10:00.000-05:00,standard,Fantasy Score,pre_game,False,TOR
+Josh Giddey,CHI,G,Pts+Rebs+Asts,27.5,18488797,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DET
+Ausar Thompson,DET,G-F,Pts+Rebs+Asts,26.5,18488777,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,CHI
+Norman Powell,CHI,G,Pts+Rebs+Asts,26.5,18488807,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DET
+Norman Powell,CHI,G,Pts+Rebs,24.5,18488817,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DET
+Daniss Jenkins,DET,G,Pts+Rebs+Asts,23.5,18488812,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,CHI
+Norman Powell,CHI,G,Pts+Asts,23.5,18488840,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DET
+John Collins,DET,F-C,Pts+Rebs+Asts,21.5,18488819,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,CHI
+Matas Buzelis,CHI,F,Pts+Rebs+Asts,21.5,18488844,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DET
+Norman Powell,CHI,G,Points,21.5,18488857,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DET
+Josh Giddey,CHI,G,Pts+Asts,20.5,18488772,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DET
+John Collins,DET,F-C,Pts+Rebs,20.5,18488775,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,CHI
+Ausar Thompson,DET,G-F,Pts+Rebs,20.5,18488820,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,CHI
+Isaiah Joe,DET,G,Pts+Rebs+Asts,20.5,18492261,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,CHI
+Daniss Jenkins,DET,G,Pts+Asts,20.5,18501123,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,CHI
+Josh Giddey,CHI,G,Pts+Rebs,19.5,18488746,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DET
+Matas Buzelis,CHI,F,Pts+Rebs,19.5,18488793,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DET
+Daniss Jenkins,DET,G,Pts+Rebs,18.5,18488799,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,CHI
+Duncan Robinson,DET,F,Pts+Rebs+Asts,18.5,18488800,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,CHI
+Ausar Thompson,DET,G-F,Pts+Asts,18.5,18488854,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,CHI
+Nic Claxton,CHI,C,Pts+Rebs+Asts,18.5,18500380,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DET
+Isaiah Joe,DET,G,Pts+Asts,17.5,18492236,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,CHI
+Isaiah Joe,DET,G,Pts+Rebs,17.5,18492243,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,CHI
+Paul Reed,DET,F,Pts+Rebs+Asts,17.5,18501107,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,CHI
+Duncan Robinson,DET,F,Pts+Rebs,16.5,18488760,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,CHI
+Duncan Robinson,DET,F,Pts+Asts,16.5,18488768,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,CHI
+Matas Buzelis,CHI,F,Pts+Asts,16.5,18488816,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DET
+John Collins,DET,F-C,Pts+Asts,15.5,18488769,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,CHI
+Daniss Jenkins,DET,G,Points,15.5,18488810,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,CHI
+Josh Giddey,CHI,G,Rebs+Asts,15.5,18488843,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DET
+Nic Claxton,CHI,C,Pts+Rebs,15.5,18500198,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DET
+Kevin Huerter,DET,G-F,Pts+Rebs+Asts,15.5,18500603,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,CHI
+Paul Reed,DET,F,Pts+Rebs,15.5,18501092,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,CHI
+Matas Buzelis,CHI,F,Points,14.5,18488794,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DET
+Isaiah Joe,DET,G,Points,14.5,18492247,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,CHI
+Ausar Thompson,DET,G-F,Rebs+Asts,13.5,18488744,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,CHI
+John Collins,DET,F-C,Points,13.5,18488804,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,CHI
+Duncan Robinson,DET,F,Points,13.5,18488847,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,CHI
+Ausar Thompson,DET,G-F,Points,12.5,18488842,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,CHI
+Kevin Huerter,DET,G-F,Pts+Rebs,12.5,18500595,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,CHI
+Kevin Huerter,DET,G-F,Pts+Asts,12.5,18500627,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,CHI
+Josh Giddey,CHI,G,Points,11.5,18488827,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DET
+Nic Claxton,CHI,C,Pts+Asts,11.5,18500383,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DET
+Paul Reed,DET,F,Pts+Asts,11.5,18501105,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,CHI
+Isaac Okoro,CHI,F-G,Pts+Rebs+Asts,11.0,18488784,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DET
+Isaac Okoro,CHI,F-G,Pts+Rebs,10.5,18488805,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DET
+Nic Claxton,CHI,C,Rebs+Asts,9.5,18500385,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DET
+Isaac Okoro,CHI,F-G,Pts+Asts,9.5,18500509,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DET
+Kevin Huerter,DET,G-F,Points,9.5,18500612,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,CHI
+Paul Reed,DET,F,Points,9.5,18501104,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,CHI
+Nic Claxton,CHI,C,Points,8.5,18500133,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DET
+Josh Giddey,CHI,G,Assists,8.0,18500215,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DET
+John Collins,DET,F-C,Rebs+Asts,7.5,18488826,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,CHI
+Isaac Okoro,CHI,F-G,Points,7.5,18488835,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DET
+Paul Reed,DET,F,Rebs+Asts,7.5,18501094,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,CHI
+Kevin Huerter,DET,G-F,Rebs+Asts,7.0,18501103,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,CHI
+Nic Claxton,CHI,C,Rebounds,6.5,18500384,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DET
+John Collins,DET,F-C,Rebounds,6.0,18490844,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,CHI
+Isaiah Joe,DET,G,Rebs+Asts,6.0,18492240,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,CHI
+Norman Powell,CHI,G,Rebs+Asts,5.5,18493068,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DET
+Ausar Thompson,DET,G-F,Assists,5.5,18500759,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,CHI
+Matas Buzelis,CHI,F,Rebounds,5.0,18488761,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DET
+Kevin Huerter,DET,G-F,Rebounds,3.5,18501102,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,CHI
+Ausar Thompson,DET,G-F,Blks+Stls,2.5,18488751,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,CHI
+Norman Powell,CHI,G,Rebounds,2.5,18488752,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DET
+Isaac Okoro,CHI,F-G,Rebounds,2.5,18488836,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DET
+Isaiah Joe,DET,G,3-PT Made,2.5,18492239,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,CHI
+Duncan Robinson,DET,F,Rebounds,2.5,18501472,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,CHI
+Ausar Thompson,DET,G-F,Steals,1.5,18497653,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,CHI
+Isaiah Joe,DET,G,Blks+Stls,1.5,18501264,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,CHI
+Kevin Huerter,DET,G-F,Blks+Stls,1.5,18504635,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,CHI
+Nic Claxton,CHI,C,Blks+Stls,1.5,18504656,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DET
+Kevin Huerter,DET,G-F,3-PT Made,1.5,18505037,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,CHI
+Isaac Okoro,CHI,F-G,Turnovers,0.5,18504652,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DET
+Josh Giddey,CHI,G,Blocked Shots,0.5,18504658,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DET
+Nic Claxton,CHI,C,Steals,0.5,18504660,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DET
+Kevin Huerter,DET,G-F,Blocked Shots,0.5,18505036,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,CHI
+Cooper Flagg,DAL,F,Pts+Rebs+Asts,45.5,18493538,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Cooper Flagg,DAL,F,Pts+Asts,38.5,18493528,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Devin Booker,PHX,G,Pts+Rebs+Asts,38.5,18493572,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Cooper Flagg,DAL,F,Pts+Rebs,36.5,18493491,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Devin Booker,PHX,G,Pts+Asts,34.5,18493580,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Devin Booker,PHX,G,Pts+Rebs,32.5,18493495,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Cooper Flagg,DAL,F,Points,29.5,18493532,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Devin Booker,PHX,G,Points,29.5,18493564,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Miles Bridges,PHX,F,Pts+Rebs+Asts,24.5,18493540,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Daniel Gafford,DAL,F-C,Pts+Rebs+Asts,23.5,18493583,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Miles Bridges,PHX,F,Pts+Rebs,22.5,18493523,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Dejounte Murray,PHX,G,Pts+Rebs+Asts,22.5,18493565,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Daniel Gafford,DAL,F-C,Pts+Rebs,21.5,18493489,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Morez Johnson Jr.,DAL,F,Pts+Rebs+Asts,21.5,18493559,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Morez Johnson Jr.,DAL,F,Pts+Rebs,19.5,18493508,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Dejounte Murray,PHX,G,Pts+Rebs,18.5,18493471,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Zaccharie Risacher,DAL,F,Pts+Rebs+Asts,18.5,18493505,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Miles Bridges,PHX,F,Pts+Asts,18.5,18493512,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Dejounte Murray,PHX,G,Pts+Asts,18.5,18493556,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Santi Aldama,DAL,F-C,Pts+Rebs+Asts,17.5,18503726,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Miles Bridges,PHX,F,Points,16.5,18493543,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Zaccharie Risacher,DAL,F,Pts+Rebs,16.5,18493563,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Caleb Martin,DAL,F,Pts+Rebs+Asts,16.5,18493575,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Khaman Maluach,PHX,C,Pts+Rebs+Asts,15.5,18493462,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Khaman Maluach,PHX,C,Pts+Rebs,15.5,18493463,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Cooper Flagg,DAL,F,Rebs+Asts,15.5,18493527,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Daniel Gafford,DAL,F-C,Pts+Asts,15.5,18493582,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Morez Johnson Jr.,DAL,F,Pts+Asts,14.5,18493520,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Dejounte Murray,PHX,G,Points,14.5,18493547,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Santi Aldama,DAL,F-C,Pts+Rebs,14.5,18503742,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Zaccharie Risacher,DAL,F,Pts+Asts,13.5,18493558,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Caleb Martin,DAL,F,Pts+Rebs,12.5,18493510,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Zaccharie Risacher,DAL,F,Points,12.5,18493537,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Daniel Gafford,DAL,F-C,Points,12.5,18493593,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Oso Ighodaro,PHX,F,Pts+Rebs+Asts,12.5,18498199,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Morez Johnson Jr.,DAL,F,Points,11.5,18493522,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Caleb Martin,DAL,F,Pts+Asts,11.5,18493581,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Jordan Goodwin,PHX,G,Pts+Rebs,11.5,18503784,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Daniel Gafford,DAL,F-C,Rebs+Asts,10.5,18493482,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Cooper Flagg,DAL,F,FG Made,10.5,18493714,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Oso Ighodaro,PHX,F,Pts+Rebs,10.5,18498190,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Ryan Dunn,PHX,F,Pts+Rebs+Asts,9.5,18493474,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Morez Johnson Jr.,DAL,F,Rebs+Asts,9.5,18493509,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Devin Booker,PHX,G,FG Made,9.5,18493746,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Santi Aldama,DAL,F-C,Points,9.5,18503730,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Devin Booker,PHX,G,Rebs+Asts,8.5,18493477,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Caleb Martin,DAL,F,Points,8.5,18493531,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Khaman Maluach,PHX,C,Points,8.5,18493549,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Miles Bridges,PHX,F,Rebs+Asts,8.5,18493578,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Cooper Flagg,DAL,F,Two Pointers Made,8.5,18493646,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Cooper Flagg,DAL,F,Assists,8.5,18498163,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Daniel Gafford,DAL,F-C,Rebounds,8.0,18493553,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Khaman Maluach,PHX,C,Rebs+Asts,7.5,18493585,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Daniel Gafford,DAL,F-C,Two Pointers Attempted,7.5,18493623,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Devin Booker,PHX,G,Two Pointers Made,7.5,18493648,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Miles Bridges,PHX,F,Two Pointers Attempted,7.5,18497199,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Oso Ighodaro,PHX,F,Rebs+Asts,7.5,18498258,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Jordan Goodwin,PHX,G,Points,7.5,18503593,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Khaman Maluach,PHX,C,Rebounds,7.0,18493562,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Cooper Flagg,DAL,F,Rebounds,7.0,18498147,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Devin Booker,PHX,G,3-PT Attempted,6.5,18493651,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Cooper Flagg,DAL,F,Free Throws Made,6.5,18497194,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Zaccharie Risacher,DAL,F,Rebs+Asts,5.5,18493488,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Ryan Dunn,PHX,F,Rebs+Asts,5.5,18493577,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Khaman Maluach,PHX,C,Two Pointers Attempted,5.5,18493608,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Zaccharie Risacher,DAL,F,Two Pointers Attempted,5.5,18493614,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Cooper Flagg,DAL,F,3-PT Attempted,5.5,18497196,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Oso Ighodaro,PHX,F,Points,5.5,18498196,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Zaccharie Risacher,DAL,F,Rebounds,4.5,18493451,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Zaccharie Risacher,DAL,F,FG Made,4.5,18493688,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Caleb Martin,DAL,F,3-PT Attempted,4.5,18493700,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Oso Ighodaro,PHX,F,Rebounds,4.5,18498193,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Ryan Dunn,PHX,F,Rebounds,4.0,18493455,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Daniel Gafford,DAL,F-C,Free Throws Attempted,3.5,18493681,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Cooper Flagg,DAL,F,Blks+Stls,2.5,18493511,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Caleb Martin,DAL,F,Personal Fouls,2.5,18493597,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Daniel Gafford,DAL,F-C,Personal Fouls,2.5,18493604,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Dejounte Murray,PHX,G,Turnovers,2.5,18493621,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Miles Bridges,PHX,F,Free Throws Attempted,2.5,18493672,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Daniel Gafford,DAL,F-C,Assists,2.5,18497934,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Caleb Martin,DAL,F,3-PT Made,1.5,18493467,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Daniel Gafford,DAL,F-C,Turnovers,1.5,18493611,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Caleb Martin,DAL,F,Free Throws Attempted,1.5,18493724,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Miles Bridges,PHX,F,Blks+Stls,1.5,18493725,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Morez Johnson Jr.,DAL,F,Free Throws Made,1.5,18497275,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Jordan Goodwin,PHX,G,3-PT Made,1.5,18503610,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Cooper Flagg,DAL,F,Steals,1.5,18504464,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Oso Ighodaro,PHX,F,Blks+Stls,1.5,18504778,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Caleb Martin,DAL,F,Blks+Stls,1.5,18504779,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Ryan Dunn,PHX,F,3-PT Made,0.5,18493443,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Khaman Maluach,PHX,C,Steals,0.5,18504756,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Miles Bridges,PHX,F,Blocked Shots,0.5,18504781,2026-12-26T20:00:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Ausar Thompson,DET,G-F,Fantasy Score,36.5,18505461,2026-12-26T20:10:00.000-05:00,standard,Fantasy Score,pre_game,False,CHI
+Josh Giddey,CHI,G,Fantasy Score,33.5,18505475,2026-12-26T20:10:00.000-05:00,standard,Fantasy Score,pre_game,False,DET
+Norman Powell,CHI,G,Fantasy Score,30.0,18505491,2026-12-26T20:10:00.000-05:00,standard,Fantasy Score,pre_game,False,DET
+Daniss Jenkins,DET,G,Fantasy Score,27.5,18505463,2026-12-26T20:10:00.000-05:00,standard,Fantasy Score,pre_game,False,CHI
+Matas Buzelis,CHI,F,Fantasy Score,26.5,18505483,2026-12-26T20:10:00.000-05:00,standard,Fantasy Score,pre_game,False,DET
+Isaiah Joe,DET,G,Fantasy Score,24.5,18505471,2026-12-26T20:10:00.000-05:00,standard,Fantasy Score,pre_game,False,CHI
+Duncan Robinson,DET,F,Fantasy Score,23.0,18505467,2026-12-26T20:10:00.000-05:00,standard,Fantasy Score,pre_game,False,CHI
+Cooper Flagg,DAL,F,Fantasy Score,54.0,18505502,2026-12-26T20:10:00.000-05:00,standard,Fantasy Score,pre_game,False,PHX
+Devin Booker,PHX,G,Fantasy Score,42.0,18505523,2026-12-26T20:10:00.000-05:00,standard,Fantasy Score,pre_game,False,DAL
+Daniel Gafford,DAL,F-C,Fantasy Score,31.0,18505512,2026-12-26T20:10:00.000-05:00,standard,Fantasy Score,pre_game,False,PHX
+Miles Bridges,PHX,F,Fantasy Score,29.0,18505534,2026-12-26T20:10:00.000-05:00,standard,Fantasy Score,pre_game,False,DAL
+Dejounte Murray,PHX,G,Fantasy Score,27.5,18505517,2026-12-26T20:10:00.000-05:00,standard,Fantasy Score,pre_game,False,DAL
+Morez Johnson Jr.,DAL,F,Fantasy Score,27.5,18505537,2026-12-26T20:10:00.000-05:00,standard,Fantasy Score,pre_game,False,PHX
+Zaccharie Risacher,DAL,F,Fantasy Score,24.5,18505542,2026-12-26T20:10:00.000-05:00,standard,Fantasy Score,pre_game,False,PHX
+Devin Booker,PHX,G,FG Attempted,22.0,18501041,2026-12-26T20:10:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Caleb Martin,DAL,F,Fantasy Score,21.0,18505497,2026-12-26T20:10:00.000-05:00,standard,Fantasy Score,pre_game,False,PHX
+Zaccharie Risacher,DAL,F,FG Attempted,10.0,18501040,2026-12-26T20:10:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Daniel Gafford,DAL,F-C,FG Attempted,9.0,18501039,2026-12-26T20:10:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Devin Booker,PHX,G,Free Throws Attempted,9.0,18501047,2026-12-26T20:10:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Morez Johnson Jr.,DAL,F,Two Pointers Attempted,8.0,18501044,2026-12-26T20:10:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Dejounte Murray,PHX,G,Two Pointers Attempted,8.0,18501045,2026-12-26T20:10:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Cooper Flagg,DAL,F,Free Throws Attempted,8.0,18501046,2026-12-26T20:10:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Miles Bridges,PHX,F,FG Made,6.0,18501033,2026-12-26T20:10:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Dejounte Murray,PHX,G,FG Made,5.0,18501032,2026-12-26T20:10:00.000-05:00,standard,Single Stat,pre_game,False,DAL
+Daniel Gafford,DAL,F-C,Two Pointers Made,5.0,18501042,2026-12-26T20:10:00.000-05:00,standard,Single Stat,pre_game,False,PHX
+Cedric Coward,MEM,G,Pts+Rebs+Asts,30.5,18490925,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Brandon Ingram,LAC,F,Pts+Rebs+Asts,28.5,18490947,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Cedric Coward,MEM,G,Pts+Rebs,26.5,18490994,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Cam Spencer,MEM,G,Pts+Rebs+Asts,26.5,18491011,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Brandon Ingram,LAC,F,Pts+Rebs,24.5,18490927,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Brandon Ingram,LAC,F,Pts+Asts,23.5,18490954,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Cam Spencer,MEM,G,Pts+Asts,22.5,18490968,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Cedric Coward,MEM,G,Pts+Asts,22.5,18491001,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Keaton Wagler,LAC,G,Pts+Rebs+Asts,22.5,18501224,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Cameron Boozer,MEM,F,Pts+Rebs+Asts,22.5,18503139,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Aaron Gordon,LAC,F,Pts+Rebs+Asts,21.5,18491007,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Cam Spencer,MEM,G,Pts+Rebs,19.5,18490922,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Cedric Coward,MEM,G,Points,19.5,18490955,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Brandon Ingram,LAC,F,Points,19.5,18490960,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Keaton Wagler,LAC,G,Pts+Rebs,19.5,18501238,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Aaron Gordon,LAC,F,Pts+Rebs,18.5,18491018,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Cameron Boozer,MEM,F,Pts+Rebs,18.5,18503141,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Zach Edey,MEM,C,Pts+Rebs,17.5,18490977,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Zach Edey,MEM,C,Pts+Rebs+Asts,17.5,18491008,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Keaton Wagler,LAC,G,Pts+Asts,17.5,18501233,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Aaron Gordon,LAC,F,Pts+Asts,16.5,18491005,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Cam Spencer,MEM,G,Points,15.5,18490950,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Baba Miller,LAC,F,Pts+Rebs+Asts,15.5,18502998,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Cameron Boozer,MEM,F,Pts+Asts,15.5,18503116,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Brandon Ingram,LAC,F,FG Attempted,14.5,18493348,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Keaton Wagler,LAC,G,Points,14.5,18501223,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Aaron Gordon,LAC,F,Points,13.5,18490966,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Brook Lopez,LAC,C,Pts+Rebs,13.5,18490986,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Yanic Konan Niederhäuser,LAC,C,Pts+Rebs+Asts,13.5,18501195,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Kobe Sanders,LAC,G,Pts+Rebs+Asts,13.5,18501237,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Baba Miller,LAC,F,Pts+Rebs,13.5,18503028,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Jerami Grant,MEM,F,Pts+Rebs,13.5,18503129,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Jaylen Wells,MEM,F,Pts+Rebs+Asts,12.5,18490944,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Yanic Konan Niederhäuser,LAC,C,Pts+Rebs,12.5,18501205,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Cameron Boozer,MEM,F,Points,12.5,18503092,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Jaylen Wells,MEM,F,Pts+Rebs,11.5,18490919,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Kris Murray,MEM,F,Pts+Rebs+Asts,11.5,18490920,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Brook Lopez,LAC,C,Pts+Asts,11.5,18490940,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Jerami Grant,MEM,F,Points,11.5,18503094,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Cam Spencer,MEM,G,Rebs+Asts,10.5,18490904,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Cedric Coward,MEM,G,Rebs+Asts,10.5,18490917,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Zach Edey,MEM,C,Pts+Asts,10.5,18490923,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Kobe Sanders,LAC,G,Pts+Rebs,10.5,18501219,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Kobe Sanders,LAC,G,Pts+Asts,10.5,18501220,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Baba Miller,LAC,F,Pts+Asts,10.5,18505364,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Jaylen Wells,MEM,F,Pts+Asts,9.5,18490982,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Zach Edey,MEM,C,Points,9.5,18490996,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Brook Lopez,LAC,C,Points,9.5,18490997,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Aaron Gordon,LAC,F,FG Attempted,9.5,18497544,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Kris Murray,MEM,F,Pts+Rebs,9.5,18501623,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Cameron Boozer,MEM,F,Rebs+Asts,9.5,18503395,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Baba Miller,LAC,F,Points,9.0,18502925,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Aaron Gordon,LAC,F,Rebs+Asts,8.5,18490973,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Jaylen Wells,MEM,F,Points,8.5,18490983,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Kobe Sanders,LAC,G,Points,8.0,18501241,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Cedric Coward,MEM,G,Rebounds,7.5,18490943,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Zach Edey,MEM,C,Rebounds,7.5,18490965,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Cedric Coward,MEM,G,3-PT Attempted,7.5,18493300,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Brook Lopez,LAC,C,FG Attempted,7.5,18497563,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Zach Edey,MEM,C,Rebs+Asts,7.5,18501185,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Yanic Konan Niederhäuser,LAC,C,Points,7.5,18501206,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Kris Murray,MEM,F,Pts+Asts,7.5,18501646,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Brandon Ingram,LAC,F,FG Made,6.5,18497528,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Cam Spencer,MEM,G,Assists,6.5,18501659,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Baba Miller,LAC,F,Rebs+Asts,6.5,18503007,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Kris Murray,MEM,F,Rebs+Asts,6.0,18495332,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Cameron Boozer,MEM,F,Rebounds,6.0,18503127,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Cam Spencer,MEM,G,FG Made,5.5,18493399,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Yanic Konan Niederhäuser,LAC,C,Rebs+Asts,5.5,18501200,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Kris Murray,MEM,F,Points,5.5,18501722,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Brandon Ingram,LAC,F,Rebounds,5.0,18490980,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Aaron Gordon,LAC,F,FG Made,4.5,18497530,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Yanic Konan Niederhäuser,LAC,C,Rebounds,4.5,18501198,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Kobe Sanders,LAC,G,Rebs+Asts,4.5,18503062,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Baba Miller,LAC,F,Rebounds,4.5,18504127,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Cam Spencer,MEM,G,Rebounds,3.5,18491020,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Cedric Coward,MEM,G,Free Throws Attempted,3.5,18493272,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Aaron Gordon,LAC,F,3-PT Attempted,3.5,18497567,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Brandon Ingram,LAC,F,Assists,3.5,18502967,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Jaylen Wells,MEM,F,Two Pointers Attempted,2.5,18493244,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Cam Spencer,MEM,G,Free Throws Attempted,2.5,18493262,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Cedric Coward,MEM,G,Free Throws Made,2.5,18493391,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Brandon Ingram,LAC,F,Turnovers,2.5,18497532,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Kobe Sanders,LAC,G,Rebounds,2.5,18503004,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Kris Murray,MEM,F,Two Pointers Attempted,1.5,18493255,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Brook Lopez,LAC,C,Free Throws Attempted,1.5,18493261,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Jaylen Wells,MEM,F,Free Throws Attempted,1.5,18493264,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Zach Edey,MEM,C,Free Throws Made,1.5,18493375,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Keaton Wagler,LAC,G,3-PT Made,1.5,18501236,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Jerami Grant,MEM,F,3-PT Made,1.5,18503104,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Brandon Ingram,LAC,F,Blks+Stls,1.5,18504882,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Brook Lopez,LAC,C,Blks+Stls,1.5,18504892,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Yanic Konan Niederhäuser,LAC,C,Blks+Stls,1.5,18504917,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Cam Spencer,MEM,G,Blks+Stls,1.5,18504918,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Kris Murray,MEM,F,3-PT Made,0.5,18490929,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Jaylen Wells,MEM,F,Turnovers,0.5,18493378,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Brandon Ingram,LAC,F,Blocked Shots,0.5,18505378,2026-12-26T22:30:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Cedric Coward,MEM,G,Fantasy Score,36.0,18505560,2026-12-26T22:40:00.000-05:00,standard,Fantasy Score,pre_game,False,LAC
+Cam Spencer,MEM,G,Fantasy Score,33.0,18505555,2026-12-26T22:40:00.000-05:00,standard,Fantasy Score,pre_game,False,LAC
+Brandon Ingram,LAC,F,Fantasy Score,31.5,18505549,2026-12-26T22:40:00.000-05:00,standard,Fantasy Score,pre_game,False,MEM
+Aaron Gordon,LAC,F,Fantasy Score,27.0,18505543,2026-12-26T22:40:00.000-05:00,standard,Fantasy Score,pre_game,False,MEM
+Keaton Wagler,LAC,G,Fantasy Score,26.5,18505570,2026-12-26T22:40:00.000-05:00,standard,Fantasy Score,pre_game,False,MEM
+Brook Lopez,LAC,C,Fantasy Score,21.5,18505554,2026-12-26T22:40:00.000-05:00,standard,Fantasy Score,pre_game,False,MEM
+Kobe Sanders,LAC,G,Fantasy Score,17.5,18505575,2026-12-26T22:40:00.000-05:00,standard,Fantasy Score,pre_game,False,MEM
+Jaylen Wells,MEM,F,Fantasy Score,16.0,18505566,2026-12-26T22:40:00.000-05:00,standard,Fantasy Score,pre_game,False,LAC
+Kris Murray,MEM,F,Fantasy Score,16.0,18505582,2026-12-26T22:40:00.000-05:00,standard,Fantasy Score,pre_game,False,LAC
+Cam Spencer,MEM,G,FG Attempted,12.0,18501080,2026-12-26T22:40:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Brandon Ingram,LAC,F,Two Pointers Attempted,11.0,18501083,2026-12-26T22:40:00.000-05:00,standard,Single Stat,pre_game,False,MEM
+Cedric Coward,MEM,G,Two Pointers Attempted,8.0,18501084,2026-12-26T22:40:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Cedric Coward,MEM,G,FG Made,7.0,18501076,2026-12-26T22:40:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Cam Spencer,MEM,G,3-PT Attempted,6.0,18501086,2026-12-26T22:40:00.000-05:00,standard,Single Stat,pre_game,False,LAC
+Brandon Ingram,LAC,F,Two Pointers Made,5.0,18501082,2026-12-26T22:40:00.000-05:00,standard,Single Stat,pre_game,False,MEM

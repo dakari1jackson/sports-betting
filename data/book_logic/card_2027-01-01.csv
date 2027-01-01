@@ -1,0 +1,4 @@
+asof,player,team,category,side,line,baseline_line,new_out,reason
+2027-01-01,Paul George,BOS,Pts+Rebs+Asts,OVER,32.0,32.0,Devin Carter,teammate_newly_out_line_unchanged
+2027-01-01,Brook Lopez,LAC,Pts+Rebs+Asts,OVER,16.5,16.5,Baba Miller,teammate_newly_out_line_unchanged
+2027-01-01,Kobe Sanders,LAC,Pts+Rebs+Asts,OVER,13.5,13.5,Baba Miller,teammate_newly_out_line_unchanged

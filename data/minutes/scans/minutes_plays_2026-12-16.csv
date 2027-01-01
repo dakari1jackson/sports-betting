@@ -1,0 +1,10 @@
+asof,player,team,opponent,category,side,line,proj_minutes,base_minutes,minutes_bump,rate_per_min,proj_stat,edge,l10_hits,injury,reason,notes,hits,abs_edge
+2026-12-16,Payton Pritchard,BOS,WAS,Pts+Rebs+Asts,UNDER,26.5,27.0,27.0,0.0,0.6706,18.1,-8.4,8/10,Day-To-Day,minutes_x_rate_vs_line,"Pritchard (personal) is listed as probable for Wednesday's game against Washington, per Zack Cox of the Boston Herald.",8,8.4
+2026-12-16,Stephen Curry,GSW,IND,Pts+Rebs,OVER,28.5,30.0,30.0,0.0,1.2092,36.28,7.78,7/10,,minutes_x_rate_vs_line,,7,7.78
+2026-12-16,Zach LaVine,SAC,OKC,Pts+Rebs+Asts,OVER,20.5,35.0,32.0,3.0,0.7776,27.22,6.72,9/10,,minutes_x_rate_vs_line,,9,6.72
+2026-12-16,Zion Williamson,NOP,NYK,Pts+Rebs+Asts,OVER,29.5,35.0,35.0,0.0,1.0135,35.47,5.97,7/10,,minutes_x_rate_vs_line,,7,5.97
+2026-12-16,Moussa Diabaté,CHA,LAC,Pts+Rebs+Asts,OVER,21.5,32.5,31.0,1.5,0.8287,26.93,5.43,9/10,,minutes_x_rate_vs_line,,9,5.43
+2026-12-16,Landry Shamet,NYK,NOP,Pts+Rebs+Asts,OVER,13.5,34.0,34.0,0.0,0.5473,18.61,5.11,7/10,,minutes_x_rate_vs_line,,7,5.11
+2026-12-16,Precious Achiuwa,SAC,OKC,Points,OVER,7.5,26.8,25.0,1.8,0.4605,12.34,4.84,7/10,,minutes_x_rate_vs_line,,7,4.84
+2026-12-16,Derrick Jones Jr.,LAC,CHA,Pts+Rebs+Asts,OVER,13.5,30.0,30.0,0.0,0.6077,18.23,4.73,8/10,,minutes_x_rate_vs_line,,8,4.73
+2026-12-16,AJ Dybantsa,WAS,BOS,Pts+Rebs+Asts,OVER,25.5,35.0,35.0,0.0,0.8569,29.99,4.49,7/10,,minutes_x_rate_vs_line,,7,4.49

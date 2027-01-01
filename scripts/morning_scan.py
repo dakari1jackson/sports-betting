@@ -125,6 +125,13 @@ def main() -> int:
         except RuntimeError as exc:
             print(f"PrizePicks live board unavailable: {exc}")
             print("Scan will still emit mismatches without lines.")
+        try:
+            sys.path.insert(0, str(ROOT / "scripts"))
+            from fetch_books import snapshot as snapshot_books
+
+            snapshot_books(asof.isoformat())
+        except Exception as exc:  # noqa: BLE001
+            print(f"other-book snapshot unavailable: {exc}")
 
     if board is not None:
         board = filter_board_for_date(board, asof)

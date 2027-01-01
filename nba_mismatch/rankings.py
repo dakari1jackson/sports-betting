@@ -20,11 +20,26 @@ def qualify_players(players: pd.DataFrame, defaults: StrategyDefaults) -> pd.Dat
     return df
 
 
+def _missing_player_stat(players: pd.DataFrame, category: Category) -> bool:
+    needed: list[str] = []
+    if isinstance(category.player_stat, list):
+        needed.extend(category.player_stat)
+    elif category.player_stat:
+        needed.append(category.player_stat)
+    if category.player_formula:
+        needed.extend(part for part in ("PTS", "TRB", "AST", "BLK", "STL", "TOV") if part in category.player_formula)
+    return any(col not in players.columns for col in needed)
+
+
 def player_category_table(
     players: pd.DataFrame,
     category: Category,
     defaults: StrategyDefaults,
 ) -> pd.DataFrame:
+    if _missing_player_stat(players, category):
+        return pd.DataFrame(
+            columns=["category", "Player", "team_abbr", "G", "MP", "metric", "player_rank"]
+        )
     df = qualify_players(players, defaults).copy()
     values = [
         metric_value(

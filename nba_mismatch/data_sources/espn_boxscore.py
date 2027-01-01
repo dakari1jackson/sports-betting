@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import unicodedata
 from datetime import date
 
 import pandas as pd
@@ -109,11 +110,18 @@ CATEGORY_ACTUALS = {
 }
 
 
+def _norm_name(name: str) -> str:
+    s = unicodedata.normalize("NFKD", str(name))
+    s = "".join(c for c in s if not unicodedata.combining(c))
+    return s.casefold().replace(".", "").replace("'", "").replace("-", " ").strip()
+
+
 def actual_for(lines: pd.DataFrame, player: str, category: str) -> float | None:
     fn = CATEGORY_ACTUALS.get(category)
     if fn is None or lines.empty:
         return None
-    match = lines[lines["player"].str.casefold() == str(player).casefold()]
+    target = _norm_name(player)
+    match = lines[lines["player"].map(_norm_name) == target]
     if match.empty:
         return None
     row = match.iloc[0]

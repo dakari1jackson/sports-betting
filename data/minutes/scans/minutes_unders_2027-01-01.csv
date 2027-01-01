@@ -1,0 +1,8 @@
+asof,player,team,opponent,category,side,line,proj_minutes,base_minutes,minutes_bump,rate_per_min,proj_stat,edge,l10_hits,injury,reason,notes,hits,abs_edge
+2027-01-01,Naji Marshall,DAL,HOU,Pts+Rebs+Asts,UNDER,24.5,28.4,23.0,5.4,0.67,19.03,-5.47,9/10,,minutes_x_rate_vs_line,,9,5.47
+2027-01-01,Naji Marshall,DAL,HOU,Pts+Asts,UNDER,20.5,28.4,23.0,5.4,0.5542,15.74,-4.76,9/10,,minutes_x_rate_vs_line,,9,4.76
+2027-01-01,Bilal Coulibaly,WAS,SAS,Pts+Rebs+Asts,UNDER,14.5,25.0,25.0,0.0,0.4004,10.01,-4.49,9/10,,minutes_x_rate_vs_line,,9,4.49
+2027-01-01,Santi Aldama,DAL,HOU,Pts+Rebs+Asts,UNDER,25.5,30.4,25.0,5.4,0.7029,21.37,-4.13,8/10,,minutes_x_rate_vs_line,,8,4.13
+2027-01-01,Brice Sensabaugh,UTA,BOS,Pts+Rebs+Asts,UNDER,20.0,21.0,21.0,0.0,0.757,15.9,-4.1,7/10,,minutes_x_rate_vs_line,,7,4.1
+2027-01-01,Paul George,BOS,UTA,Pts+Asts,UNDER,26.5,33.0,33.0,0.0,0.6795,22.42,-4.08,7/10,,minutes_x_rate_vs_line,,7,4.08
+2027-01-01,Max Christie,DAL,HOU,Pts+Rebs+Asts,UNDER,17.5,27.4,22.0,5.4,0.4911,13.46,-4.04,9/10,,minutes_x_rate_vs_line,,9,4.04

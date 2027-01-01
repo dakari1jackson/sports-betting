@@ -1,0 +1,88 @@
+asof,player,team,opponent,category,side,line,proj_minutes,base_minutes,minutes_bump,rate_per_min,proj_stat,edge,l10_hits,injury,reason,notes
+2026-12-19,Rui Hachimura,DEN,LAL,Fantasy Score,OVER,22.5,35.2,30.0,5.2,0.8859,31.18,8.68,8/10,Day-To-Day,minutes_x_rate_vs_line,Hachimura (trade pending) is listed as questionable for Saturday's game against the Lakers.
+2026-12-19,Rui Hachimura,DEN,LAL,Pts+Rebs+Asts,OVER,17.5,35.2,30.0,5.2,0.737,25.94,8.44,8/10,Day-To-Day,minutes_x_rate_vs_line,Hachimura (trade pending) is listed as questionable for Saturday's game against the Lakers.
+2026-12-19,Derrick Jones Jr.,DEN,LAL,Pts+Rebs+Asts,OVER,13.5,35.2,30.0,5.2,0.6166,21.7,8.2,8/10,Day-To-Day,minutes_x_rate_vs_line,Jones (trade pending) is listed as questionable for Saturday's game against the Lakers.
+2026-12-19,Derrick Jones Jr.,DEN,LAL,Pts+Rebs,OVER,12.5,35.2,30.0,5.2,0.5762,20.28,7.78,6/10,Day-To-Day,minutes_x_rate_vs_line,Jones (trade pending) is listed as questionable for Saturday's game against the Lakers.
+2026-12-19,Rui Hachimura,DEN,LAL,Pts+Rebs,OVER,16.5,35.2,30.0,5.2,0.687,24.18,7.68,8/10,Day-To-Day,minutes_x_rate_vs_line,Hachimura (trade pending) is listed as questionable for Saturday's game against the Lakers.
+2026-12-19,Deni Avdija,POR,CHA,Pts+Rebs+Asts,OVER,38.5,40.0,36.0,6.0,1.1443,45.77,7.27,7/10,,minutes_x_rate_vs_line,
+2026-12-19,Caleb Martin,DAL,CHI,Fantasy Score,OVER,19.5,29.4,24.0,5.4,0.898,26.4,6.9,6/10,,minutes_x_rate_vs_line,
+2026-12-19,Derrick Jones Jr.,DEN,LAL,Pts+Asts,OVER,9.5,35.2,30.0,5.2,0.4563,16.06,6.56,7/10,Day-To-Day,minutes_x_rate_vs_line,Jones (trade pending) is listed as questionable for Saturday's game against the Lakers.
+2026-12-19,Toumani Camara,POR,CHA,Pts+Rebs,OVER,17.5,40.0,37.0,6.0,0.5914,23.66,6.16,6/10,,minutes_x_rate_vs_line,
+2026-12-19,Scoot Henderson,POR,CHA,Pts+Rebs+Asts,OVER,16.5,30.4,25.0,5.4,0.7438,22.61,6.11,6/10,,minutes_x_rate_vs_line,
+2026-12-19,Toumani Camara,POR,CHA,Pts+Rebs+Asts,OVER,19.5,40.0,37.0,6.0,0.6389,25.56,6.06,6/10,,minutes_x_rate_vs_line,
+2026-12-19,Deni Avdija,POR,CHA,Pts+Rebs,OVER,32.5,40.0,36.0,6.0,0.9636,38.54,6.04,6/10,,minutes_x_rate_vs_line,
+2026-12-19,Naji Marshall,DAL,CHI,Pts+Rebs+Asts,UNDER,19.5,21.9,19.0,2.9,0.6212,13.61,-5.89,7/10,,minutes_x_rate_vs_line,
+2026-12-19,Nikola Jokić,DEN,LAL,Fantasy Score,UNDER,57.5,38.0,34.0,5.2,1.3739,52.21,-5.29,8/10,,minutes_x_rate_vs_line,
+2026-12-19,Naz Reid,CHA,POR,Fantasy Score,UNDER,34.5,34.5,33.0,1.5,0.849,29.29,-5.21,6/10,,minutes_x_rate_vs_line,
+2026-12-19,Rui Hachimura,DEN,LAL,Points,OVER,11.5,35.2,30.0,5.2,0.4729,16.65,5.15,8/10,Day-To-Day,minutes_x_rate_vs_line,Hachimura (trade pending) is listed as questionable for Saturday's game against the Lakers.
+2026-12-19,Tre Jones,CHI,DAL,Pts+Asts,OVER,14.5,21.5,19.0,2.5,0.91,19.56,5.06,9/10,,minutes_x_rate_vs_line,
+2026-12-19,Rui Hachimura,DEN,LAL,Pts+Asts,OVER,13.5,35.2,30.0,5.2,0.523,18.41,4.91,8/10,Day-To-Day,minutes_x_rate_vs_line,Hachimura (trade pending) is listed as questionable for Saturday's game against the Lakers.
+2026-12-19,Naji Marshall,DAL,CHI,Pts+Asts,UNDER,16.5,21.9,19.0,2.9,0.5331,11.67,-4.83,8/10,,minutes_x_rate_vs_line,
+2026-12-19,Scoot Henderson,POR,CHA,Pts+Rebs,OVER,14.5,30.4,25.0,5.4,0.6357,19.32,4.82,7/10,,minutes_x_rate_vs_line,
+2026-12-19,Deni Avdija,POR,CHA,Rebs+Asts,OVER,13.5,40.0,36.0,6.0,0.4558,18.23,4.73,7/10,,minutes_x_rate_vs_line,
+2026-12-19,Austin Reaves,LAL,DEN,Fantasy Score,OVER,40.5,38.5,38.0,0.5,1.169,45.01,4.51,6/10,,minutes_x_rate_vs_line,
+2026-12-19,Deni Avdija,POR,CHA,Pts+Asts,OVER,30.5,40.0,36.0,6.0,0.8692,34.77,4.27,6/10,,minutes_x_rate_vs_line,
+2026-12-19,Deni Avdija,POR,CHA,FG Attempted,OVER,15.5,40.0,36.0,6.0,0.4923,19.69,4.19,6/10,,minutes_x_rate_vs_line,
+2026-12-19,Tristan da Silva,ORL,ATL,Points,OVER,13.5,38.0,32.0,6.0,0.4625,17.57,4.07,6/10,,minutes_x_rate_vs_line,
+2026-12-19,Wendell Carter Jr.,ORL,ATL,Fantasy Score,OVER,25.5,32.4,27.0,5.4,0.9108,29.51,4.01,6/10,Day-To-Day,minutes_x_rate_vs_line,Carter has been ruled out for Friday's game in Brooklyn due to a sprained left ankle.
+2026-12-19,Toumani Camara,POR,CHA,Points,OVER,13.5,40.0,37.0,6.0,0.4364,17.45,3.95,6/10,,minutes_x_rate_vs_line,
+2026-12-19,Toumani Camara,POR,CHA,Pts+Asts,OVER,15.5,40.0,37.0,6.0,0.4838,19.35,3.85,6/10,,minutes_x_rate_vs_line,
+2026-12-19,Grant Williams,CHA,POR,Pts+Rebs,UNDER,12.5,20.5,20.0,0.5,0.4257,8.73,-3.77,7/10,,minutes_x_rate_vs_line,
+2026-12-19,Naji Marshall,DAL,CHI,Pts+Rebs,UNDER,15.5,21.9,19.0,2.9,0.5379,11.78,-3.72,7/10,,minutes_x_rate_vs_line,
+2026-12-19,Tre Jones,CHI,DAL,Points,OVER,10.5,21.5,19.0,2.5,0.6495,13.96,3.46,8/10,,minutes_x_rate_vs_line,
+2026-12-19,Toumani Camara,POR,CHA,FG Attempted,OVER,11.0,40.0,37.0,6.0,0.3609,14.44,3.44,6/10,,minutes_x_rate_vs_line,
+2026-12-19,Ja Morant,POR,CHA,Points,OVER,19.5,38.0,34.0,6.0,0.6037,22.94,3.44,6/10,,minutes_x_rate_vs_line,
+2026-12-19,Isaac Okoro,CHI,DAL,Pts+Rebs,OVER,11.5,34.0,28.0,6.0,0.439,14.93,3.43,6/10,,minutes_x_rate_vs_line,
+2026-12-19,Rui Hachimura,DEN,LAL,Rebs+Asts,OVER,6.0,35.2,30.0,5.2,0.2641,9.3,3.3,6/10,Day-To-Day,minutes_x_rate_vs_line,Hachimura (trade pending) is listed as questionable for Saturday's game against the Lakers.
+2026-12-19,Naz Reid,CHA,POR,FG Attempted,UNDER,16.0,34.5,33.0,1.5,0.3692,12.74,-3.26,6/10,,minutes_x_rate_vs_line,
+2026-12-19,Wendell Carter Jr.,ORL,ATL,Pts+Rebs,OVER,18.5,32.4,27.0,5.4,0.669,21.68,3.18,6/10,Day-To-Day,minutes_x_rate_vs_line,Carter has been ruled out for Friday's game in Brooklyn due to a sprained left ankle.
+2026-12-19,Scoot Henderson,POR,CHA,FG Attempted,OVER,10.0,30.4,25.0,5.4,0.433,13.16,3.16,6/10,,minutes_x_rate_vs_line,
+2026-12-19,Deni Avdija,POR,CHA,Points,OVER,24.5,40.0,36.0,6.0,0.6885,27.54,3.04,6/10,,minutes_x_rate_vs_line,
+2026-12-19,Rui Hachimura,DEN,LAL,Rebounds,OVER,4.5,35.2,30.0,5.2,0.214,7.53,3.03,7/10,Day-To-Day,minutes_x_rate_vs_line,Hachimura (trade pending) is listed as questionable for Saturday's game against the Lakers.
+2026-12-19,Austin Reaves,LAL,DEN,Pts+Rebs,OVER,30.5,38.5,38.0,0.5,0.8702,33.5,3.0,6/10,,minutes_x_rate_vs_line,
+2026-12-19,Jock Landale,ATL,ORL,Rebounds,OVER,4.5,20.9,18.0,2.9,0.3589,7.5,3.0,7/10,,minutes_x_rate_vs_line,
+2026-12-19,Austin Reaves,LAL,DEN,Pts+Rebs+Asts,OVER,36.5,38.5,38.0,0.5,1.0242,39.43,2.93,6/10,,minutes_x_rate_vs_line,
+2026-12-19,Josh Giddey,CHI,DAL,FG Attempted,OVER,10.5,36.0,30.0,6.0,0.3728,13.42,2.92,6/10,,minutes_x_rate_vs_line,
+2026-12-19,Sidy Cissoko,POR,CHA,FG Attempted,OVER,5.5,32.4,27.0,5.4,0.2587,8.38,2.88,6/10,,minutes_x_rate_vs_line,
+2026-12-19,Naz Reid,CHA,POR,Points,UNDER,17.5,34.5,33.0,1.5,0.4248,14.65,-2.85,6/10,,minutes_x_rate_vs_line,
+2026-12-19,Jalen Smith,CHI,DAL,Rebs+Asts,OVER,8.5,28.6,24.0,4.6,0.3956,11.32,2.82,7/10,,minutes_x_rate_vs_line,
+2026-12-19,Naz Reid,CHA,POR,Pts+Rebs+Asts,UNDER,28.5,34.5,33.0,1.5,0.7454,25.72,-2.78,6/10,,minutes_x_rate_vs_line,
+2026-12-19,Grayson Allen,CHA,POR,Fantasy Score,UNDER,27.5,30.5,29.0,1.5,0.8105,24.72,-2.78,8/10,,minutes_x_rate_vs_line,
+2026-12-19,Anthony Black,ORL,ATL,Rebs+Asts,OVER,9.5,37.0,31.0,6.0,0.3303,12.22,2.72,6/10,,minutes_x_rate_vs_line,
+2026-12-19,Goga Bitadze,ORL,ATL,Rebounds,OVER,8.5,34.0,28.0,6.0,0.3298,11.21,2.71,7/10,,minutes_x_rate_vs_line,
+2026-12-19,Naji Marshall,DAL,CHI,Points,UNDER,12.5,21.9,19.0,2.9,0.4497,9.85,-2.65,6/10,,minutes_x_rate_vs_line,
+2026-12-19,Austin Reaves,LAL,DEN,Points,OVER,25.5,38.5,38.0,0.5,0.7301,28.11,2.61,6/10,,minutes_x_rate_vs_line,
+2026-12-19,Austin Reaves,LAL,DEN,Pts+Asts,OVER,31.5,38.5,38.0,0.5,0.8841,34.04,2.54,6/10,,minutes_x_rate_vs_line,
+2026-12-19,Isaac Okoro,CHI,DAL,Points,OVER,8.5,34.0,28.0,6.0,0.3223,10.96,2.46,6/10,,minutes_x_rate_vs_line,
+2026-12-19,Matas Buzelis,CHI,DAL,Pts+Rebs,OVER,19.5,30.6,26.0,4.6,0.7171,21.94,2.44,6/10,,minutes_x_rate_vs_line,
+2026-12-19,Nikola Jokić,DEN,LAL,Pts+Rebs+Asts,UNDER,46.5,38.0,34.0,5.2,1.1602,44.09,-2.41,7/10,,minutes_x_rate_vs_line,
+2026-12-19,Santi Aldama,DAL,CHI,Fantasy Score,UNDER,23.5,23.9,21.0,2.9,0.8835,21.12,-2.38,8/10,,minutes_x_rate_vs_line,
+2026-12-19,Jalen Smith,CHI,DAL,Pts+Rebs+Asts,OVER,20.5,28.6,24.0,4.6,0.7999,22.88,2.38,6/10,,minutes_x_rate_vs_line,
+2026-12-19,Nikola Jokić,DEN,LAL,Pts+Rebs,UNDER,37.5,38.0,34.0,5.2,0.9265,35.21,-2.29,7/10,,minutes_x_rate_vs_line,
+2026-12-19,Santi Aldama,DAL,CHI,FG Attempted,UNDER,9.0,23.9,21.0,2.9,0.2843,6.8,-2.2,9/10,,minutes_x_rate_vs_line,
+2026-12-19,Jamal Murray,DEN,LAL,FG Attempted,OVER,17.5,38.0,33.0,5.2,0.5175,19.67,2.17,6/10,,minutes_x_rate_vs_line,
+2026-12-19,Corey Kispert,ATL,ORL,Pts+Rebs,OVER,15.5,22.9,20.0,2.9,0.7713,17.66,2.16,6/10,,minutes_x_rate_vs_line,
+2026-12-19,Isaac Okoro,CHI,DAL,Rebs+Asts,OVER,4.5,34.0,28.0,6.0,0.1941,6.6,2.1,6/10,,minutes_x_rate_vs_line,
+2026-12-19,Dyson Daniels,ATL,ORL,Rebounds,OVER,8.5,38.0,35.0,6.0,0.2786,10.59,2.09,7/10,,minutes_x_rate_vs_line,
+2026-12-19,Matas Buzelis,CHI,DAL,Pts+Asts,OVER,17.5,30.6,26.0,4.6,0.6402,19.59,2.09,6/10,,minutes_x_rate_vs_line,
+2026-12-19,Wendell Carter Jr.,ORL,ATL,Rebounds,OVER,7.5,32.4,27.0,5.4,0.2939,9.52,2.02,6/10,Day-To-Day,minutes_x_rate_vs_line,Carter has been ruled out for Friday's game in Brooklyn due to a sprained left ankle.
+2026-12-19,Cooper Flagg,DAL,CHI,Rebs+Asts,OVER,16.0,40.0,39.0,6.0,0.4481,17.92,1.92,6/10,,minutes_x_rate_vs_line,
+2026-12-19,Quentin Grimes,LAL,DEN,Fantasy Score,UNDER,24.5,32.5,32.0,0.5,0.6951,22.59,-1.91,7/10,,minutes_x_rate_vs_line,
+2026-12-19,Josh Giddey,CHI,DAL,Rebounds,OVER,7.0,36.0,30.0,6.0,0.2474,8.91,1.91,6/10,,minutes_x_rate_vs_line,
+2026-12-19,Desmond Bane,ORL,ATL,Points,OVER,19.5,38.0,34.0,6.0,0.5627,21.38,1.88,6/10,,minutes_x_rate_vs_line,
+2026-12-19,Brandon Miller,CHA,POR,Rebs+Asts,OVER,7.5,33.5,32.0,1.5,0.2792,9.35,1.85,6/10,Day-To-Day,minutes_x_rate_vs_line,"Miller exited Friday's 121-109 win over the Thunder at halftime due to concussion-like symptoms, ending the game with seven points (2-9 FG, 1-6 3Pt, 2-2 FT), fi"
+2026-12-19,Anthony Black,ORL,ATL,Points,UNDER,14.5,37.0,31.0,6.0,0.3428,12.68,-1.82,9/10,,minutes_x_rate_vs_line,
+2026-12-19,Naz Reid,CHA,POR,FG Made,UNDER,6.5,34.5,33.0,1.5,0.1359,4.69,-1.81,7/10,,minutes_x_rate_vs_line,
+2026-12-19,Rui Hachimura,DEN,LAL,FG Made,OVER,4.5,35.2,30.0,5.2,0.1789,6.3,1.8,8/10,Day-To-Day,minutes_x_rate_vs_line,Hachimura (trade pending) is listed as questionable for Saturday's game against the Lakers.
+2026-12-19,Matas Buzelis,CHI,DAL,Pts+Rebs+Asts,OVER,22.5,30.6,26.0,4.6,0.7937,24.29,1.79,6/10,,minutes_x_rate_vs_line,
+2026-12-19,Corey Kispert,ATL,ORL,Pts+Rebs+Asts,OVER,17.5,22.9,20.0,2.9,0.8419,19.28,1.78,6/10,,minutes_x_rate_vs_line,
+2026-12-19,Matas Buzelis,CHI,DAL,Points,OVER,15.5,30.6,26.0,4.6,0.5636,17.25,1.75,6/10,,minutes_x_rate_vs_line,
+2026-12-19,Ryan Kalkbrenner,CHA,POR,Pts+Rebs,UNDER,11.5,18.5,18.0,0.5,0.5269,9.75,-1.75,7/10,,minutes_x_rate_vs_line,
+2026-12-19,Nikola Jokić,DEN,LAL,Pts+Asts,UNDER,35.5,38.0,34.0,5.2,0.8888,33.77,-1.73,7/10,,minutes_x_rate_vs_line,
+2026-12-19,Coby White,CHA,POR,FG Attempted,OVER,16.5,32.5,31.0,1.5,0.5593,18.18,1.68,6/10,,minutes_x_rate_vs_line,
+2026-12-19,Quentin Grimes,LAL,DEN,Pts+Rebs,UNDER,17.5,32.5,32.0,0.5,0.4871,15.83,-1.67,7/10,,minutes_x_rate_vs_line,
+2026-12-19,Tre Jones,CHI,DAL,Assists,OVER,4.0,21.5,19.0,2.5,0.2605,5.6,1.6,6/10,,minutes_x_rate_vs_line,
+2026-12-19,Dyson Daniels,ATL,ORL,Pts+Asts,UNDER,18.5,38.0,35.0,6.0,0.445,16.91,-1.59,6/10,,minutes_x_rate_vs_line,
+2026-12-19,Cooper Flagg,DAL,CHI,Assists,OVER,8.5,40.0,39.0,6.0,0.2523,10.09,1.59,6/10,,minutes_x_rate_vs_line,
+2026-12-19,Jalen Smith,CHI,DAL,Assists,OVER,1.5,28.6,24.0,4.6,0.1077,3.08,1.58,7/10,,minutes_x_rate_vs_line,
+2026-12-19,Anthony Black,ORL,ATL,Assists,OVER,4.5,37.0,31.0,6.0,0.1624,6.01,1.51,6/10,,minutes_x_rate_vs_line,

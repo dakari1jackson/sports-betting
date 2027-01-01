@@ -1,0 +1,73 @@
+asof,category,side,reason,player,team,opponent,player_metric,player_rank,opp_metric_allowed,opp_soft_rank,opp_tough_rank,strength,status,core_top5,injury,line,board_category,odds_type
+2026-12-21,3-PT Attempted,OVER,top_player_vs_soft_defense,James Harden,CLE,NY,7.1,24,39.3,4,27,9.0,candidate,False,,7.5,3-PT Attempted,standard
+2026-12-21,3-PT Made,OVER,top_player_vs_soft_defense,Luka Dončić,LAL,IND,4.8,1,14.1,6,25,30.0,candidate,False,,4.5,3-PT Made,standard
+2026-12-21,3-PT Made,OVER,top_player_vs_soft_defense,Darius Acuff Jr.,SAC,ORL,2.9,17,13.8,9,22,11.0,candidate,False,,2.5,3-PT Made,standard
+2026-12-21,Assists,OVER,top_player_vs_soft_defense,Davion Mitchell,MIA,CHI,8.9,1,27.6,7,24,29.0,candidate,False,,8.5,Assists,standard
+2026-12-21,Assists,OVER,top_player_vs_soft_defense,Nikola Jokić,DEN,LAC,8.7,3,27.1,10,21,24.0,candidate,False,,9.0,Assists,standard
+2026-12-21,Assists,OVER,top_player_vs_soft_defense,Andrew Nembhard,IND,LAL,7.5,10,27.4,8,23,19.0,candidate,False,,8.0,Assists,standard
+2026-12-21,Blks+Stls,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,MIL,5.1,1,14.3,3,28,33.0,candidate,True,,4.5,Blks+Stls,standard
+2026-12-21,Blks+Stls,OVER,top_player_vs_soft_defense,Giannis Antetokounmpo,MIA,CHI,2.4,18,14.1,8,23,11.0,candidate,False,,2.5,Blks+Stls,standard
+2026-12-21,Defensive Rebounds,OVER,top_player_vs_soft_defense,Walker Kessler,LAL,IND,7.2,9,33.7,3,28,25.0,candidate,False,,7.5,Defensive Rebounds,standard
+2026-12-21,FG Made,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,MIL,11.6,2,42.7,2,29,33.0,candidate,True,,10.0,FG Made,standard
+2026-12-21,FG Made,OVER,top_player_vs_soft_defense,Giannis Antetokounmpo,MIA,CHI,10.7,5,43.3,1,30,31.0,candidate,True,,11.5,FG Made,standard
+2026-12-21,Fantasy Score,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,MIL,64.65,1,248.64,1,30,35.0,candidate,True,,59.5,Fantasy Score,standard
+2026-12-21,Fantasy Score,OVER,top_player_vs_soft_defense,Giannis Antetokounmpo,MIA,CHI,55.08,3,241.5,3,28,31.0,candidate,True,,57.5,Fantasy Score,standard
+2026-12-21,Fantasy Score,OVER,top_player_vs_soft_defense,Karl-Anthony Towns,NY,CLE,45.14,13,234.97,8,23,16.0,candidate,False,,47.5,Fantasy Score,standard
+2026-12-21,Fantasy Score,OVER,top_player_vs_soft_defense,Bam Adebayo,MIA,CHI,41.04,17,241.5,3,28,17.0,candidate,False,,41.5,Fantasy Score,standard
+2026-12-21,Free Throws Attempted,OVER,top_player_vs_soft_defense,Giannis Antetokounmpo,MIA,CHI,9.3,2,25.4,8,23,27.0,candidate,False,,10.0,Free Throws Attempted,standard
+2026-12-21,Free Throws Attempted,OVER,top_player_vs_soft_defense,Deni Avdija,POR,BKN,8.7,3,26.9,6,25,28.0,candidate,False,,8.5,Free Throws Attempted,standard
+2026-12-21,Free Throws Attempted,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,MIL,8.2,5,26.0,7,24,25.0,candidate,False,,8.5,Free Throws Attempted,standard
+2026-12-21,Free Throws Attempted,OVER,top_player_vs_soft_defense,Bam Adebayo,MIA,CHI,7.1,13,25.4,8,23,16.0,candidate,False,,5.5,Free Throws Attempted,standard
+2026-12-21,Free Throws Attempted,OVER,top_player_vs_soft_defense,Julius Randle,BKN,POR,6.6,15,27.1,5,26,17.0,candidate,False,,6.0,Free Throws Attempted,standard
+2026-12-21,Free Throws Made,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,MIL,6.5,9,20.1,7,24,21.0,candidate,False,,6.5,Free Throws Made,standard
+2026-12-21,Free Throws Made,OVER,top_player_vs_soft_defense,Deni Avdija,POR,BKN,6.0,12,21.6,4,27,21.0,candidate,False,,6.0,Free Throws Made,standard
+2026-12-21,Free Throws Made,OVER,top_player_vs_soft_defense,Giannis Antetokounmpo,MIA,CHI,5.7,15,19.8,8,23,14.0,candidate,False,,6.0,Free Throws Made,standard
+2026-12-21,Free Throws Made,OVER,top_player_vs_soft_defense,Bam Adebayo,MIA,CHI,5.4,17,19.8,8,23,12.0,candidate,False,,4.0,Free Throws Made,standard
+2026-12-21,Free Throws Made,OVER,top_player_vs_soft_defense,Julius Randle,BKN,POR,5.4,18,21.6,5,26,14.0,candidate,False,,5.0,Free Throws Made,standard
+2026-12-21,Offensive Rebounds,OVER,top_player_vs_soft_defense,Rudy Gobert,MIN,PHX,3.3,11,13.5,1,30,25.0,candidate,False,,3.5,Offensive Rebounds,standard
+2026-12-21,Personal Fouls,UNDER,bottom_player_vs_tough_defense,Devin Vassell,SAS,MIL,1.5,232,19.1,30,1,35.0,candidate,False,,1.5,Personal Fouls,standard
+2026-12-21,Points,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,MIL,31.9,2,120.5,1,30,34.0,candidate,True,,30.5,Points,standard
+2026-12-21,Points,OVER,top_player_vs_soft_defense,Giannis Antetokounmpo,MIA,CHI,27.5,7,118.9,3,28,27.0,candidate,False,,29.5,Points,standard
+2026-12-21,Points,OVER,top_player_vs_soft_defense,Jamal Murray,DEN,LAC,26.0,10,115.7,8,23,19.0,candidate,False,,24.5,Points,standard
+2026-12-21,Points,OVER,top_player_vs_soft_defense,Nikola Jokić,DEN,LAC,24.0,19,115.7,8,23,10.0,candidate,False,,24.5,Points,standard
+2026-12-21,Points,OVER,top_player_vs_soft_defense,Deni Avdija,POR,BKN,23.7,20,115.6,10,21,7.0,candidate,False,,24.5,Points,standard
+2026-12-21,Points,UNDER,bottom_player_vs_tough_defense,Kentavious Caldwell-Pope,PHI,CHA,6.0,234,108.9,24,7,29.0,candidate,False,,4.5,Points,standard
+2026-12-21,Points,UNDER,bottom_player_vs_tough_defense,Yves Missi,NO,MEM,5.6,240,109.5,22,9,27.0,candidate,False,,4.5,Points,standard
+2026-12-21,Points,UNDER,bottom_player_vs_tough_defense,Dean Wade,PHI,CHA,4.6,243,108.9,24,7,29.0,candidate,False,,4.0,Points,standard
+2026-12-21,Pts+Asts,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,MIL,35.0,3,148.9,1,30,33.0,candidate,True,,33.5,Pts+Asts,standard
+2026-12-21,Pts+Asts,OVER,top_player_vs_soft_defense,Giannis Antetokounmpo,MIA,CHI,32.9,8,146.5,3,28,26.0,candidate,False,,34.5,Pts+Asts,standard
+2026-12-21,Pts+Asts,OVER,top_player_vs_soft_defense,Nikola Jokić,DEN,LAC,32.7,9,142.8,10,21,18.0,candidate,False,,33.5,Pts+Asts,standard
+2026-12-21,Pts+Asts,OVER,top_player_vs_soft_defense,Jamal Murray,DEN,LAC,31.5,13,142.8,10,21,14.0,candidate,False,,30.5,Pts+Asts,standard
+2026-12-21,Pts+Rebs,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,MIL,44.4,1,167.2,1,30,35.0,candidate,True,,42.5,Pts+Rebs,standard
+2026-12-21,Pts+Rebs,OVER,top_player_vs_soft_defense,Giannis Antetokounmpo,MIA,CHI,40.4,3,163.9,3,28,31.0,candidate,True,,42.5,Pts+Rebs,standard
+2026-12-21,Pts+Rebs,OVER,top_player_vs_soft_defense,Karl-Anthony Towns,NY,CLE,34.5,8,161.2,7,24,22.0,candidate,False,,36.5,Pts+Rebs,standard
+2026-12-21,Pts+Rebs,OVER,top_player_vs_soft_defense,Nikola Jokić,DEN,LAC,34.2,9,161.3,6,25,22.0,candidate,False,,35.5,Pts+Rebs,standard
+2026-12-21,Pts+Rebs,OVER,top_player_vs_soft_defense,Jamal Murray,DEN,LAC,30.5,15,161.3,6,25,16.0,candidate,False,,28.5,Pts+Rebs,standard
+2026-12-21,Pts+Rebs,OVER,top_player_vs_soft_defense,Bam Adebayo,MIA,CHI,28.6,24,163.9,3,28,10.0,candidate,False,,29.5,Pts+Rebs,standard
+2026-12-21,Pts+Rebs,UNDER,bottom_player_vs_tough_defense,Dean Wade,PHI,CHA,9.0,234,148.6,29,2,34.0,candidate,False,,8.5,Pts+Rebs,standard
+2026-12-21,Pts+Rebs+Asts,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,MIL,47.5,2,195.6,1,30,34.0,candidate,True,,45.5,Pts+Rebs+Asts,standard
+2026-12-21,Pts+Rebs+Asts,OVER,top_player_vs_soft_defense,Giannis Antetokounmpo,MIA,CHI,45.8,3,191.5,3,28,31.0,candidate,True,,47.5,Pts+Rebs+Asts,standard
+2026-12-21,Pts+Rebs+Asts,OVER,top_player_vs_soft_defense,Nikola Jokić,DEN,LAC,42.9,4,188.4,8,23,25.0,candidate,False,,45.5,Pts+Rebs+Asts,standard
+2026-12-21,Pts+Rebs+Asts,OVER,top_player_vs_soft_defense,Karl-Anthony Towns,NY,CLE,38.5,11,189.5,5,26,21.0,candidate,False,,40.5,Pts+Rebs+Asts,standard
+2026-12-21,Pts+Rebs+Asts,OVER,top_player_vs_soft_defense,Jamal Murray,DEN,LAC,36.0,16,188.4,8,23,13.0,candidate,False,,34.5,Pts+Rebs+Asts,standard
+2026-12-21,Pts+Rebs+Asts,UNDER,bottom_player_vs_tough_defense,Dean Wade,PHI,CHA,10.8,231,173.6,29,2,34.0,candidate,False,,9.5,Pts+Rebs+Asts,standard
+2026-12-21,Rebounds,OVER,top_player_vs_soft_defense,Giannis Antetokounmpo,MIA,CHI,12.9,3,45.0,7,24,27.0,candidate,False,,13.0,Rebounds,standard
+2026-12-21,Rebounds,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,MIL,12.5,4,46.7,1,30,32.0,candidate,True,,12.0,Rebounds,standard
+2026-12-21,Rebounds,OVER,top_player_vs_soft_defense,Walker Kessler,LAL,IND,11.1,6,44.8,8,23,23.0,candidate,False,,11.0,Rebounds,standard
+2026-12-21,Rebounds,OVER,top_player_vs_soft_defense,Moussa Diabaté,CHA,PHI,10.3,10,45.6,5,26,22.0,candidate,False,,10.0,Rebounds,standard
+2026-12-21,Rebounds,OVER,top_player_vs_soft_defense,Nikola Jokić,DEN,LAC,10.2,11,45.6,6,25,20.0,candidate,False,,11.0,Rebounds,standard
+2026-12-21,Rebounds,OVER,top_player_vs_soft_defense,Bam Adebayo,MIA,CHI,8.7,18,45.0,7,24,12.0,candidate,False,,9.0,Rebounds,standard
+2026-12-21,Rebounds,OVER,top_player_vs_soft_defense,Naz Reid,CHA,PHI,8.3,22,45.6,5,26,10.0,candidate,False,,8.5,Rebounds,standard
+2026-12-21,Rebs+Asts,OVER,top_player_vs_soft_defense,Nikola Jokić,DEN,LAC,18.9,1,72.7,5,26,31.0,candidate,True,,20.5,Rebs+Asts,standard
+2026-12-21,Rebs+Asts,OVER,top_player_vs_soft_defense,Giannis Antetokounmpo,MIA,CHI,18.3,2,72.6,6,25,29.0,candidate,False,,18.5,Rebs+Asts,standard
+2026-12-21,Rebs+Asts,OVER,top_player_vs_soft_defense,Karl-Anthony Towns,NY,CLE,17.2,4,71.9,9,22,24.0,candidate,False,,16.5,Rebs+Asts,standard
+2026-12-21,Rebs+Asts,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,MIL,15.6,6,75.1,2,29,29.0,candidate,False,,15.0,Rebs+Asts,standard
+2026-12-21,Rebs+Asts,OVER,top_player_vs_soft_defense,Josh Giddey,CHI,MIA,15.2,8,72.1,8,23,21.0,candidate,False,,14.5,Rebs+Asts,standard
+2026-12-21,Rebs+Asts,OVER,top_player_vs_soft_defense,Moussa Diabaté,CHA,PHI,12.5,25,72.4,7,24,5.0,candidate,False,,12.5,Rebs+Asts,standard
+2026-12-21,Steals,OVER,top_player_vs_soft_defense,Devin Vassell,SAS,MIL,1.7,9,9.0,7,24,21.0,candidate,False,,1.5,Steals,standard
+2026-12-21,Steals,UNDER,bottom_player_vs_tough_defense,Matas Buzelis,CHI,MIA,0.4,227,7.7,23,8,28.0,candidate,False,,0.5,Steals,standard
+2026-12-21,Turnovers,OVER,top_player_vs_soft_defense,Josh Giddey,CHI,MIA,3.1,21,16.3,7,24,9.0,candidate,False,,2.5,Turnovers,standard
+2026-12-21,Turnovers,UNDER,bottom_player_vs_tough_defense,Anfernee Simons,PHI,CHA,0.5,238,13.8,25,6,30.0,candidate,False,,0.5,Turnovers,standard
+2026-12-21,Turnovers,UNDER,bottom_player_vs_tough_defense,Sam Merrill,CLE,NY,0.5,243,13.3,30,1,35.0,candidate,False,,0.5,Turnovers,standard
+2026-12-21,Two Pointers Made,OVER,top_player_vs_soft_defense,Giannis Antetokounmpo,MIA,CHI,10.2,2,30.9,1,30,34.0,candidate,True,,11.0,Two Pointers Made,standard
+2026-12-21,Two Pointers Made,OVER,top_player_vs_soft_defense,Victor Wembanyama,SAS,MIL,9.5,3,27.7,9,22,25.0,candidate,False,,8.0,Two Pointers Made,standard
