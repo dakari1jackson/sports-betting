@@ -1,0 +1,13 @@
+captured_at_et,asof,book,market,event,player,side,line,price,open_line,open_price
+2027-01-01 06:13:43 EST,2027-01-01,DraftKings via ESPN,game_total,San Antonio Spurs at Washington Wizards,,Over,217.5,-114,o218.5,-110
+2027-01-01 06:13:43 EST,2027-01-01,DraftKings via ESPN,game_total,San Antonio Spurs at Washington Wizards,,Under,217.5,-106,u218.5,-110
+2027-01-01 06:13:43 EST,2027-01-01,DraftKings via ESPN,game_total,Orlando Magic at Detroit Pistons,,Over,211.5,-108,o210.5,-110
+2027-01-01 06:13:43 EST,2027-01-01,DraftKings via ESPN,game_total,Orlando Magic at Detroit Pistons,,Under,211.5,-112,u210.5,-110
+2027-01-01 06:13:43 EST,2027-01-01,DraftKings via ESPN,game_total,LA Clippers at Toronto Raptors,,Over,217.5,-110,o217.5,-114
+2027-01-01 06:13:43 EST,2027-01-01,DraftKings via ESPN,game_total,LA Clippers at Toronto Raptors,,Under,217.5,-110,u217.5,-106
+2027-01-01 06:13:43 EST,2027-01-01,DraftKings via ESPN,game_total,Philadelphia 76ers at Milwaukee Bucks,,Over,226.5,-108,o224.5,-110
+2027-01-01 06:13:43 EST,2027-01-01,DraftKings via ESPN,game_total,Philadelphia 76ers at Milwaukee Bucks,,Under,226.5,-112,u224.5,-110
+2027-01-01 06:13:43 EST,2027-01-01,DraftKings via ESPN,game_total,Dallas Mavericks at Houston Rockets,,Over,220.5,-112,o222.5,-110
+2027-01-01 06:13:43 EST,2027-01-01,DraftKings via ESPN,game_total,Dallas Mavericks at Houston Rockets,,Under,220.5,-108,u222.5,-110
+2027-01-01 06:13:43 EST,2027-01-01,DraftKings via ESPN,game_total,Boston Celtics at Utah Jazz,,Over,225.5,-107,o223.5,-110
+2027-01-01 06:13:43 EST,2027-01-01,DraftKings via ESPN,game_total,Boston Celtics at Utah Jazz,,Under,225.5,-113,u223.5,-110

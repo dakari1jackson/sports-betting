@@ -1,0 +1,28 @@
+asof,player,team,opponent,category,side,line,proj_minutes,base_minutes,minutes_bump,rate_per_min,proj_stat,edge,l10_hits,injury,reason,notes,hits,abs_edge
+2027-01-01,Nikola Vučević,ORL,DET,Pts+Rebs+Asts,OVER,18.5,31.4,26.0,5.4,0.8839,27.76,9.26,7/10,,minutes_x_rate_vs_line,,7,9.26
+2027-01-01,Kevin Porter Jr.,ORL,DET,Pts+Rebs,OVER,14.5,28.4,23.0,5.4,0.8203,23.3,8.8,7/10,,minutes_x_rate_vs_line,,7,8.8
+2027-01-01,Stephon Castle,SAS,WAS,Pts+Asts,OVER,24.5,38.0,33.0,6.0,0.8621,32.76,8.26,8/10,,minutes_x_rate_vs_line,,8,8.26
+2027-01-01,Nikola Vučević,ORL,DET,Pts+Rebs,OVER,16.5,31.4,26.0,5.4,0.763,23.96,7.46,7/10,,minutes_x_rate_vs_line,,7,7.46
+2027-01-01,Daniss Jenkins,DET,ORL,Pts+Rebs+Asts,OVER,21.5,38.0,33.0,6.0,0.7602,28.89,7.39,7/10,,minutes_x_rate_vs_line,,7,7.39
+2027-01-01,Daniss Jenkins,DET,ORL,Pts+Asts,OVER,18.5,38.0,33.0,6.0,0.6704,25.48,6.98,8/10,,minutes_x_rate_vs_line,,8,6.98
+2027-01-01,LeBron James,PHI,MIL,Pts+Rebs+Asts,OVER,29.5,35.0,32.0,3.0,1.0231,35.81,6.31,7/10,,minutes_x_rate_vs_line,,7,6.31
+2027-01-01,LeBron James,PHI,MIL,Pts+Rebs,OVER,22.5,35.0,32.0,3.0,0.8142,28.5,6.0,7/10,,minutes_x_rate_vs_line,,7,6.0
+2027-01-01,LeBron James,PHI,MIL,Pts+Asts,OVER,22.5,35.0,32.0,3.0,0.813,28.45,5.95,7/10,,minutes_x_rate_vs_line,,7,5.95
+2027-01-01,Jalen Suggs,ORL,DET,Rebs+Asts,OVER,9.5,38.0,32.0,6.0,0.398,15.12,5.62,8/10,,minutes_x_rate_vs_line,,8,5.62
+2027-01-01,Naji Marshall,DAL,HOU,Pts+Rebs+Asts,UNDER,24.5,28.4,23.0,5.4,0.67,19.03,-5.47,9/10,,minutes_x_rate_vs_line,,9,5.47
+2027-01-01,Tari Eason,HOU,DAL,Pts+Rebs+Asts,OVER,15.5,26.0,26.0,0.0,0.806,20.95,5.45,8/10,Day-To-Day,minutes_x_rate_vs_line,Eason (thigh) is listed as questionable for Friday's game against the Rockets.,8,5.45
+2027-01-01,Daniss Jenkins,DET,ORL,Points,OVER,13.5,38.0,33.0,6.0,0.4975,18.9,5.4,7/10,,minutes_x_rate_vs_line,,7,5.4
+2027-01-01,Desmond Bane,ORL,DET,Pts+Asts,OVER,21.5,35.0,29.0,6.0,0.7601,26.6,5.1,8/10,,minutes_x_rate_vs_line,,8,5.1
+2027-01-01,Kevin Huerter,DET,ORL,Points,OVER,8.5,30.4,25.0,5.4,0.4428,13.46,4.96,7/10,,minutes_x_rate_vs_line,,7,4.96
+2027-01-01,Tari Eason,HOU,DAL,Pts+Rebs,OVER,14.5,26.0,26.0,0.0,0.7446,19.36,4.86,8/10,Day-To-Day,minutes_x_rate_vs_line,Eason (thigh) is listed as questionable for Friday's game against the Rockets.,8,4.86
+2027-01-01,Naji Marshall,DAL,HOU,Pts+Asts,UNDER,20.5,28.4,23.0,5.4,0.5542,15.74,-4.76,9/10,,minutes_x_rate_vs_line,,9,4.76
+2027-01-01,Desmond Bane,ORL,DET,Pts+Rebs,OVER,21.5,35.0,29.0,6.0,0.7438,26.03,4.53,7/10,,minutes_x_rate_vs_line,,7,4.53
+2027-01-01,Bilal Coulibaly,WAS,SAS,Pts+Rebs+Asts,UNDER,14.5,25.0,25.0,0.0,0.4004,10.01,-4.49,9/10,,minutes_x_rate_vs_line,,9,4.49
+2027-01-01,Desmond Bane,ORL,DET,Points,OVER,18.5,35.0,29.0,6.0,0.6544,22.9,4.4,7/10,,minutes_x_rate_vs_line,,7,4.4
+2027-01-01,Tari Eason,HOU,DAL,Points,OVER,8.5,26.0,26.0,0.0,0.4926,12.81,4.31,9/10,Day-To-Day,minutes_x_rate_vs_line,Eason (thigh) is listed as questionable for Friday's game against the Rockets.,9,4.31
+2027-01-01,Alperen Şengün,HOU,DAL,Pts+Asts,OVER,29.5,36.0,36.0,0.0,0.936,33.69,4.19,7/10,,minutes_x_rate_vs_line,,7,4.19
+2027-01-01,Santi Aldama,DAL,HOU,Pts+Rebs+Asts,UNDER,25.5,30.4,25.0,5.4,0.7029,21.37,-4.13,8/10,,minutes_x_rate_vs_line,,8,4.13
+2027-01-01,Brice Sensabaugh,UTA,BOS,Pts+Rebs+Asts,UNDER,20.0,21.0,21.0,0.0,0.757,15.9,-4.1,7/10,,minutes_x_rate_vs_line,,7,4.1
+2027-01-01,Victor Wembanyama,SAS,WAS,Rebounds,OVER,11.5,38.0,34.0,6.0,0.4102,15.59,4.09,9/10,,minutes_x_rate_vs_line,,9,4.09
+2027-01-01,Paul George,BOS,UTA,Pts+Asts,UNDER,26.5,33.0,33.0,0.0,0.6795,22.42,-4.08,7/10,,minutes_x_rate_vs_line,,7,4.08
+2027-01-01,Max Christie,DAL,HOU,Pts+Rebs+Asts,UNDER,17.5,27.4,22.0,5.4,0.4911,13.46,-4.04,9/10,,minutes_x_rate_vs_line,,9,4.04
